@@ -70,30 +70,7 @@ export default function TraceAct() {
 
         <section className="docsec callsec pad" id="take-action">
           <div className="docinner">
-            <p className="idx">→ take action</p>
-            <h2 className="dochead">Sign, then call your US Rep.</h2>
-            <InlineEmailCta title="Start with your email." button="Take action →" targetTab="federal" />
-          </div>
-        </section>
-
-        <section className="docsec pad" id="save-weights">
-          <div className="docinner">
-            <p className="idx">→ offline backup</p>
-            <h2 className="dochead">Keep your own copy of open weights.</h2>
-            <p className="docbody">
-              Calling Congress fights the bill. Keeping an offline copy of the open models you are
-              licensed to use protects your work today, whatever happens next.
-            </p>
-            <p className="docbody">
-              A starter 500 GB drive costs about $35 to $52. A 1 TB drive ($68 to $120) is a tight
-              fit for DeepSeek-V4.1-Flash-1017, Qwen4-35B-A3B-FP8, and GLM-5.3-Flash; a 2 TB drive
-              ($121 to $133) fits all three comfortably with room for more.
-            </p>
-            <div className="docacts">
-              <Link className="cta" to={GUIDE_PATH}>
-                Open the Save the Weights guide →
-              </Link>
-            </div>
+            <InlineEmailCta title="Take action." button="Take action →" targetTab="federal" />
           </div>
         </section>
 
@@ -165,7 +142,7 @@ export default function TraceAct() {
                 Save the Weights guide →
               </Link>
               <Link className="actlink" to={BILLS_PATH}>
-                See all tracked bills →
+                All tracked bills →
               </Link>
             </div>
           </div>

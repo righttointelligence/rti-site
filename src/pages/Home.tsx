@@ -7,13 +7,9 @@ import SignupForm from "../components/SignupForm";
 import LiveCounter from "../components/LiveCounter";
 import USMap from "../components/USMap";
 import UrgencyBanner from "../components/UrgencyBanner";
-import BillCard from "../components/BillCard";
 import { BILLS_PATH, GUIDE_PATH } from "../data/pageMeta";
-import { URGENT_BILLS } from "../data/traceAct";
 import { fetchCount } from "../lib/signup";
 import { useStats } from "../lib/useStats";
-
-const HOME_BILLS = URGENT_BILLS.slice(0, 4);
 
 const BEATS = [
   {
@@ -153,10 +149,9 @@ export default function Home() {
           <h1>Protect your right to run local&nbsp;AI.</h1>
           <div className="divider" />
           <p className="subcopy">
-            A new federal bill, H.R. 11301, would put identity checks on downloading covered open
-            models. Urgent bills in New York and California could push open models off the sites
-            that host them.{" "}
-            <b>Add your name, then call your lawmakers with a short script.</b>
+            A new federal bill, H.R. 11301, puts identity and registration checks on covered open
+            AI models. State bills in New York and California could push open models off hosting
+            sites.
           </p>
           <SignupForm />
           {isMobile && (
@@ -169,30 +164,20 @@ export default function Home() {
       </header>
 
       <main>
-        <section className="billstrip pad" id="bills">
-          <div className="billstripinner">
-            <p className="idx">→ live bills + deadlines</p>
-            <p className="big">What's moving, and when.</p>
-            <p className="body">Active federal and state bills affecting open-weight AI.</p>
-            <div className="billgrid">
-              {HOME_BILLS.map((bill) => (
-                <BillCard bill={bill} deep={false} key={bill.id} />
-              ))}
-            </div>
-            <div className="billstripfoot">
-              <Link className="cta billstripcta" to={BILLS_PATH}>
-                All {URGENT_BILLS.length} bills &amp; deadlines →
-              </Link>
-              <Link className="guidecard" to={GUIDE_PATH}>
-                <span className="guidecardk">→ offline backup</span>
-                <b className="guidecardhead">Save the weights.</b>
-                <span className="guidecardbody">
-                  Keep a verified offline copy of open models you are licensed to use. A starter
-                  drive costs about $35.
-                </span>
-                <span className="actlink">Open the guide →</span>
-              </Link>
-            </div>
+        <section className="guideband pad" id="save-the-weights">
+          <div className="guidebandinner">
+            <Link className="guidecard" to={GUIDE_PATH}>
+              <span className="guidecardk">→ offline backup</span>
+              <b className="guidecardhead">Save the weights.</b>
+              <span className="guidecardbody">
+                Keep a verified offline copy of open models you are licensed to use. A starter
+                drive costs about $35.
+              </span>
+              <span className="actlink">Open the guide →</span>
+            </Link>
+            <Link className="actlink" to={BILLS_PATH}>
+              See tracked bills →
+            </Link>
           </div>
         </section>
 

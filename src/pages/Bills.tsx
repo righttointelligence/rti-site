@@ -2,10 +2,9 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import Nav from "../components/Nav";
 import Footer from "../components/Footer";
-import BillCard from "../components/BillCard";
 import { InlineEmailCta } from "../components/SignupForm";
-import { GUIDE_PATH, TRACE_PATH } from "../data/pageMeta";
-import { URGENT_BILLS, type UrgentBillItem } from "../data/traceAct";
+import { GUIDE_PATH } from "../data/pageMeta";
+import { URGENT_BILLS, billPath, type UrgentBillItem } from "../data/traceAct";
 
 type Filter = "all" | "federal" | "ny" | "ca" | "other";
 
@@ -36,23 +35,15 @@ export default function Bills() {
           <div className="docinner">
             <p className="idx">→ bill tracker · verified dec 10, 2026</p>
             <h1 className="doctitle">Open AI bills and deadlines.</h1>
-            <p className="docbody">Active federal and state bills affecting open-weight AI models, with deadlines.</p>
-            <Link className="guidecard" to={TRACE_PATH}>
-              <span className="guidecardk">→ most urgent</span>
-              <b className="guidecardhead">H.R. 11301, the TRACE Act.</b>
-              <span className="guidecardbody">
-                New federal bill puts ID and registration checks on covered open AI models. Read
-                what it says and take action.
-              </span>
-              <span className="actlink">Open the H.R. 11301 page →</span>
-            </Link>
+            <p className="docbody">
+              Federal and state bills that affect open AI models, most urgent first. Open any bill to
+              see what it does, why it hurts open models, and how to act.
+            </p>
           </div>
         </header>
 
         <section className="docsec pad" id="bills">
           <div className="docinner">
-            <p className="idx">→ every bill we are tracking</p>
-            <h2 className="dochead">Federal and state bills.</h2>
             <div className="pills" role="tablist" aria-label="Filter bills">
               {FILTERS.map(([key, label]) => (
                 <button
@@ -71,28 +62,38 @@ export default function Bills() {
               ))}
             </div>
             <div className="billlist">
-              {bills.map((bill) => (
-                <BillCard bill={bill} key={bill.id} />
-              ))}
+              {bills.map((bill) => {
+                const top = bill === URGENT_BILLS[0];
+                return (
+                  <Link className={`billcard${top ? " top" : ""}`} to={billPath(bill)} key={bill.id}>
+                    <span className="billtags">
+                      {top && <span className="billdue">MOST URGENT</span>}
+                      <span className="billjur">{bill.jurisdiction}</span>
+                      <span className={top ? "billjur" : "billdue"}>{bill.urgencyBadge}</span>
+                    </span>
+                    <h2 className="billname">
+                      <span className="billnum">{bill.billNumber}</span> {bill.name}
+                    </h2>
+                    <p className="billone">{bill.level1OneLiner}</p>
+                    <p className="billdeadline">
+                      <b>Deadline:</b> {bill.deadlineDate}
+                    </p>
+                    <span className="actlink billmore">Read bill →</span>
+                  </Link>
+                );
+              })}
             </div>
           </div>
         </section>
 
         <section className="docsec pad">
           <div className="docinner">
-            <InlineEmailCta
-              idx="→ take action"
-              title="Get a heads-up when the next vote is close."
-              lede="Add your email. We find your lawmakers and give you a short call script."
-            />
+            <InlineEmailCta title="Take action." button="Take action →" />
             <Link className="guidecard wide" to={GUIDE_PATH}>
               <span className="guidecardk">→ offline backup</span>
               <b className="guidecardhead">Save the weights.</b>
-              <span className="guidecardbody">
-                Keep a verified offline copy of open models you are licensed to use. A starter drive
-                costs about $35.
-              </span>
-              <span className="actlink">Open the guide →</span>
+              <span className="guidecardbody">Keep an offline copy of open models.</span>
+              <span className="actlink">Open guide →</span>
             </Link>
           </div>
         </section>

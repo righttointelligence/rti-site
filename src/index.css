@@ -738,12 +738,6 @@ h1 {
 .actsignup .signuprow {
   margin-top: 14px;
 }
-.actsignuplede {
-  font-size: 14.5px;
-  color: var(--gray);
-  line-height: 1.65;
-  margin: 8px 0 0;
-}
 .signupdonehead {
   font-family: var(--display);
   font-weight: 700;
@@ -1654,9 +1648,7 @@ footer {
 /* ======================================================================
    Shared section kicker + headline for the new doc surfaces.
    ====================================================================== */
-.billstrip .idx,
-.doc .idx,
-.inlinecta .idx {
+.doc .idx {
   font-family: var(--display);
   font-weight: 700;
   font-size: 14px;
@@ -1665,49 +1657,27 @@ footer {
 }
 
 /* ======================================================================
-   Homepage "live bills + deadlines" strip.
+   Homepage "Save the weights" band.
    ====================================================================== */
-.billstrip {
+.guideband {
   border-top: 1px solid var(--line);
-  padding-top: clamp(56px, 8vh, 88px);
-  padding-bottom: clamp(56px, 8vh, 88px);
+  padding-top: clamp(40px, 6vh, 64px);
+  padding-bottom: clamp(40px, 6vh, 64px);
 }
-.billstripinner {
+.guidebandinner {
   max-width: 1160px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px 32px;
 }
-.billstrip .big {
-  font-family: var(--display);
-  font-weight: 700;
-  font-size: clamp(28px, 4.4vw, 52px);
-  line-height: 1.05;
-  margin: 0;
+.guidebandinner .guidecard {
+  flex: 1 1 0;
+  min-width: min(100%, 320px);
+  max-width: 640px;
 }
-.billstrip .body {
-  font-family: var(--sans);
-  font-size: var(--fs-body);
-  line-height: 1.65;
-  color: var(--gray);
-  max-width: 58ch;
-  margin: 16px 0 0;
-}
-.billgrid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-  margin-top: 32px;
-  align-items: start;
-}
-.billstripfoot {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  gap: 16px;
-  align-items: stretch;
-  margin-top: 16px;
-}
-.billstripcta {
-  height: auto;
-  min-height: 60px;
-  align-self: start;
+.guidebandinner > .actlink {
+  font-size: var(--fs-small);
 }
 .guidecard {
   display: flex;
@@ -1742,29 +1712,26 @@ footer {
   color: var(--gray);
   line-height: 1.65;
 }
-@media (max-width: 820px) {
-  .billgrid,
-  .billstripfoot {
-    grid-template-columns: minmax(0, 1fr);
-  }
-  .billstripcta {
-    width: 100%;
-    justify-content: center;
-  }
-}
 
 /* ======================================================================
-   Bill card: level 1 always on, level 2 and 3 one tap each.
+   Bill registry card: the whole card links to the bill's page.
    ====================================================================== */
 .billcard {
+  display: block;
   border: 1px solid var(--line);
   background: #fff;
-  padding: 18px 20px 16px;
-  scroll-margin-top: 76px;
+  padding: 22px 24px 20px;
   min-width: 0;
+  color: inherit;
+  text-decoration: none;
+  transition: box-shadow 0.15s, border-color 0.15s;
 }
-.billcard.open {
-  border-color: var(--ink);
+.billcard:hover {
+  border-color: var(--accent);
+  box-shadow: 0 6px 22px var(--accent-glow);
+}
+.billcard.top {
+  border: 1.5px solid var(--ink);
 }
 .billtags {
   display: flex;
@@ -1789,9 +1756,9 @@ footer {
 }
 .billname {
   font-family: var(--display);
-  font-size: 18px;
+  font-size: clamp(19px, 1.6vw, 22px);
   line-height: 1.3;
-  margin: 12px 0 0;
+  margin: 14px 0 0;
 }
 .billnum {
   color: var(--accent);
@@ -1834,15 +1801,11 @@ footer {
 .billtoggle:hover {
   color: var(--ink);
 }
-.billtoggle.sub {
-  margin-top: 16px;
-}
 .billl2 {
   margin-top: 10px;
   padding-top: 14px;
   border-top: 1px dotted var(--line);
 }
-.billmeaning,
 .asks,
 .bluf,
 .stepnotes ul {
@@ -1855,13 +1818,11 @@ footer {
   max-width: var(--measure);
   color: var(--ink);
 }
-.billmeaning li,
 .asks li,
 .bluf li,
 .stepnotes li {
   margin-top: 8px;
 }
-.billmeaning li::marker,
 .asks li::marker,
 .bluf li::marker,
 .stepnotes li::marker {
@@ -1877,28 +1838,6 @@ footer {
 .billdeadline b {
   color: var(--ink);
 }
-.billdo {
-  margin-top: 14px;
-  border: 1.5px solid var(--accent);
-  background: rgba(22, 163, 74, 0.05);
-  padding: 14px 16px 12px;
-}
-.billdok {
-  font-family: var(--display);
-  font-weight: 700;
-  font-size: 13px;
-  color: var(--accent);
-  margin: 0;
-}
-.billdotext {
-  font-family: var(--sans);
-  font-size: var(--fs-body);
-  line-height: 1.65;
-  max-width: var(--measure);
-  margin: 6px 0 0;
-}
-.billcta,
-.billstripcta,
 .inlinectabtn,
 .zipbtn,
 .docacts .cta {
@@ -1910,32 +1849,25 @@ footer {
   text-align: center;
   justify-content: center;
 }
-.billcta {
-  margin-top: 12px;
+.billtitle {
+  max-width: 24ch;
+  overflow-wrap: anywhere;
 }
-.billsign {
-  display: block;
-  margin-top: 10px;
-  padding: 0;
-  background: none;
-  border: 0;
-  font-family: var(--mono);
-  font-size: 15px;
-  color: var(--accent);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  cursor: pointer;
-  text-align: left;
+.docback {
+  display: inline-block;
+  margin-bottom: 22px;
 }
-.billsign:hover {
+.whybody {
+  font-family: var(--sans);
+  font-size: clamp(18px, 1.5vw, 19px);
+  line-height: 1.7;
   color: var(--ink);
+  max-width: var(--measure);
+  margin: 18px 0 0;
 }
 .billmore {
   display: inline-block;
   margin-top: 14px;
-}
-.billl3 {
-  margin-top: 6px;
 }
 .clause {
   margin: 12px 0 0;
@@ -1958,7 +1890,6 @@ footer {
   margin: 4px 0 0;
   overflow-wrap: anywhere;
 }
-.billsources,
 .sourcestack {
   display: grid;
   gap: 8px;
@@ -1980,13 +1911,6 @@ footer {
   font-size: clamp(20px, 2.6vw, 26px);
   line-height: 1.2;
   margin: 0;
-}
-.inlinectalede {
-  font-family: var(--sans);
-  font-size: var(--fs-body);
-  color: var(--gray);
-  line-height: 1.65;
-  margin: 8px 0 0;
 }
 .inlinecta .signuprow {
   margin-top: 16px;
@@ -2287,16 +2211,17 @@ footer {
   border-color: var(--accent);
 }
 .pill.on {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: var(--paper);
+  background: var(--cta);
+  border-color: var(--accent);
+  color: var(--ink);
+  font-weight: 700;
 }
 .pillcount {
   color: var(--faint);
   margin-left: 2px;
 }
 .pill.on .pillcount {
-  color: var(--cta);
+  color: #14532d;
 }
 .billlist {
   display: grid;
@@ -2432,25 +2357,27 @@ footer {
   gap: 4px;
   min-height: 58px;
   padding: 10px 12px;
-  border: 1.5px solid rgba(26, 26, 24, 0.25);
+  border: 1.5px solid var(--line);
   background: #fff;
   font-family: var(--mono);
   font-size: 13.5px;
   color: var(--ink);
   text-align: left;
   cursor: pointer;
-  transition: border-color 0.12s, background 0.12s;
+  transition: border-color 0.12s, background 0.12s, box-shadow 0.12s;
 }
 .tierpill:hover {
   border-color: var(--accent);
 }
 .tierpill.top {
-  border-color: var(--accent);
+  border-color: rgba(22, 163, 74, 0.45);
 }
 .tierpill.on {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: var(--paper);
+  background: var(--cta);
+  border-color: var(--accent);
+  color: var(--ink);
+  font-weight: 700;
+  box-shadow: 0 4px 16px var(--accent-glow);
 }
 .toppick {
   font-size: 11px;
@@ -2459,7 +2386,7 @@ footer {
   font-weight: 700;
 }
 .tierpill.on .toppick {
-  color: var(--cta);
+  color: #14532d;
 }
 .tiercard {
   margin-top: 14px;
@@ -2472,6 +2399,18 @@ footer {
   font-size: clamp(19px, 2.2vw, 24px);
   line-height: 1.2;
   margin: 0;
+}
+.tierdrive {
+  margin: 10px 0 0;
+  font-size: 15.5px;
+}
+.tierfit {
+  font-family: var(--sans);
+  font-size: var(--fs-body);
+  line-height: 1.6;
+  color: var(--gray);
+  max-width: var(--measure);
+  margin: 4px 0 22px;
 }
 .tierfacts {
   display: flex;
@@ -2546,6 +2485,17 @@ footer {
   background: rgba(22, 163, 74, 0.06);
   border-left: 3px solid var(--accent);
   padding: 10px 14px;
+}
+.tiernext {
+  margin: 16px 0 0;
+  padding: 10px 14px;
+  background: rgba(22, 163, 74, 0.06);
+  border-left: 3px solid var(--accent);
+  font-weight: 700;
+}
+.tiercard .secondary {
+  max-width: none;
+  margin: 12px 0 0;
 }
 .basegrid {
   display: grid;

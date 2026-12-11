@@ -20,6 +20,8 @@ export type BudgetTier = {
   id: "tier-50" | "tier-1tb" | "tier-2tb" | "tier-8tb" | "tier-24tb";
   badge: string;
   title: string;
+  drivePick: string;
+  fitSummary: string;
   budgetRange: string;
   usableCapacity: string;
   whatItBuys: string;
@@ -86,9 +88,9 @@ export type TorrentIndex = {
 export const GUIDE_HERO = {
   eyebrow: "→ field guide · verified dec 11, 2026",
   title: "Save the weights.",
-  lede: "You do not need a $400 drive to start preserving open-weight AI. Keeping a verified copy of a model you are licensed to use is ordinary personal archiving, just like keeping a Linux ISO. Start with what you can afford (even $35-$52), pick the strongest permissive training bases, verify SHA-256 hashes, run offline once, and get ready to seed later.",
+  lede: "Keep a verified offline copy of open AI models you are licensed to use. Pick a drive size below to see what fits.",
   principleBox:
-    "Lawful ownership, plain and simple: read each model's LICENSE file, keep the license and notice files with your copy, share only what the license allows, and follow the law where you live. Your ability to run a lawful tool should not depend on one website staying online.",
+    "Keep each model's LICENSE file with your copy, share only what the license allows, and follow the law where you live.",
 };
 
 export const PRIORITY_BASE_PICKS: PriorityBasePick[] = [
@@ -148,7 +150,9 @@ export const BUDGET_TIERS: BudgetTier[] = [
   {
     id: "tier-50",
     badge: "~$35-$52",
-    title: "Around $50: 500 GB Starter Drive",
+    title: "500 GB Starter Drive",
+    drivePick: "500 GB portable USB HDD or SSD · $34-$52",
+    fitSummary: "Fits Qwen4, Qwen3.8, Qwen3.5 bases, Gemma 4, gpt-oss, and ready-to-run GGUFs (~465 GB usable).",
     budgetRange: "$34-$52 (Dec 10, 2026)",
     usableCapacity: "~465 GB usable",
     whatItBuys:
@@ -174,7 +178,9 @@ export const BUDGET_TIERS: BudgetTier[] = [
   {
     id: "tier-1tb",
     badge: "1 TB · $68-$120",
-    title: "1 TB Drive: Tight Fit for All Three (Use FP8 Qwen)",
+    title: "1 TB Drive (Tight Fit)",
+    drivePick: "1 TB portable USB drive · $68-$120",
+    fitSummary: "Tight fit for DeepSeek-V4.1-Flash-1017, Qwen4 (FP8), and GLM-5.3-Flash (~931 GiB usable).",
     budgetRange: "$67.49-$119.99 (Dec 10, 2026)",
     usableCapacity: "~931 GiB (~1,000 GB decimal before formatting overhead)",
     whatItBuys:
@@ -196,7 +202,9 @@ export const BUDGET_TIERS: BudgetTier[] = [
   {
     id: "tier-2tb",
     badge: "2 TB · $121-$133",
-    title: "2 TB Drive: Comfortable Fit for All Three + Room for More",
+    title: "2 TB Drive (Comfortable)",
+    drivePick: "Seagate Portable or WD My Passport 2 TB · $121-$133",
+    fitSummary: "Fits all three in full weights plus Qwen3.8, Gemma 4, gpt-oss, and GGUFs (~1,862 GiB usable).",
     budgetRange: "$120.58-$132.90 (Dec 10, 2026)",
     usableCapacity: "~1,862 GiB (~2,000 GB decimal before formatting overhead)",
     whatItBuys:
@@ -226,7 +234,9 @@ export const BUDGET_TIERS: BudgetTier[] = [
   {
     id: "tier-8tb",
     badge: "8 TB · $249-$330",
-    title: "8 TB Drive: Serious Training & Frontier Seeder",
+    title: "8 TB CMR Archive",
+    drivePick: "8 TB external USB or CMR NAS drive · $249-$330",
+    fitSummary: "Full 100% permissive training and frontier seeder archive (~7.28 TB usable).",
     budgetRange: "$249.00-$329.99 (Dec 10, 2026)",
     usableCapacity: "~7,275 GB usable (~7.28 TB)",
     whatItBuys:
@@ -255,7 +265,9 @@ export const BUDGET_TIERS: BudgetTier[] = [
   {
     id: "tier-24tb",
     badge: "20-24 TB · $500-$790",
-    title: "20-24 TB Enterprise CMR: Everything / Full Frontier Ladder",
+    title: "20-24 TB Enterprise CMR",
+    drivePick: "WD Ultrastar HC560 20 TB or HC580 24 TB recertified CMR · $500-$790",
+    fitSummary: "Full frontier ladder including 1T-2.4T flagships (~18.2 to 21.8 TB usable).",
     budgetRange: "$499.95-$789.95 recertified CMR ($649.99 cold external; $830-$999 new OEM)",
     usableCapacity: "~18.19 TB (20 TB) / ~21.83 TB (24 TB)",
     whatItBuys:

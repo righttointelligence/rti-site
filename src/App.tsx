@@ -8,6 +8,7 @@ import Privacy from "./pages/Privacy";
 import SaveWeights from "./pages/SaveWeights";
 import TraceAct from "./pages/TraceAct";
 import Bills from "./pages/Bills";
+import BillDetail from "./pages/BillDetail";
 import { SignupProvider } from "./components/SignupForm";
 import { BILLS_PATH, GUIDE_PATH, TRACE_PATH, metaForPath } from "./data/pageMeta";
 
@@ -54,8 +55,7 @@ function ScrollMemory() {
 // defaults mirror index.html (the first page loaded may be a ROUTE_META page,
 // so they cannot be read back from the document).
 const DEFAULT_TITLE = "Right to Intelligence";
-const DEFAULT_DESCRIPTION =
-  "Protect your right to run local AI. Add your name and call your lawmakers.";
+const DEFAULT_DESCRIPTION = "Protect your right to run local AI.";
 function DocumentMeta() {
   const { pathname } = useLocation();
   useLayoutEffect(() => {
@@ -101,6 +101,7 @@ function AppRoutes() {
         <Route path={GUIDE_PATH} element={<SaveWeights />} />
         <Route path={TRACE_PATH} element={<TraceAct />} />
         <Route path={BILLS_PATH} element={<Bills />} />
+        <Route path={`${BILLS_PATH}/:id`} element={<BillDetail />} />
         <Route
           path="/about"
           element={

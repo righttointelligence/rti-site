@@ -41,8 +41,10 @@ export type UrgentBillItem = {
   billNumber: string;
   name: string;
   urgencyBadge: string;
+  status: string;
   deadlineDate: string;
   level1OneLiner: string;
+  whyItHurtsOpenModels: string;
   level2PlainMeaning: string[];
   level2WhatYouCanDo: string;
   ctaLabel: string;
@@ -51,6 +53,10 @@ export type UrgentBillItem = {
   level3Sources: Array<{ label: string; url: string; date: string }>;
 };
 
+export function billPath(bill: Pick<UrgentBillItem, "id">): string {
+  return bill.id === "hr-11301-trace" ? "/trace-act" : `/bills/${bill.id}`;
+}
+
 export const URGENT_BILLS: UrgentBillItem[] = [
   {
     id: "hr-11301-trace",
@@ -58,9 +64,12 @@ export const URGENT_BILLS: UrgentBillItem[] = [
     billNumber: "H.R. 11301",
     name: "TRACE Act",
     urgencyBadge: "FEDERAL · INTRODUCED DEC 9",
+    status: "Introduced in US House; referred to Energy and Commerce Committee",
     deadlineDate: "Expires Jan 3, 2027 (likely reintroduced in 120th Congress)",
     level1OneLiner:
       "Requires sites like Hugging Face and GitHub to collect identity registration to download covered foreign-origin AI models and every community quant or fine-tune, plus government IDs to upload.",
+    whyItHurtsOpenModels:
+      "Stopping cybercriminals makes sense, but this bill punishes ordinary people who run AI locally while leaving cloud APIs untouched. Because it covers every community quantization and fine-tune and hits hosts with $50,000 fines per violation, sites have a strong incentive to simply delete open-weight repos instead of building an ID and two-year IP-logging system.",
     level2PlainMeaning: [
       "Covers models from China, Russia, Iran, and North Korea (Qwen, DeepSeek, GLM, Kimi, MiniMax) AND every fine-tune, merge, distillation, or GGUF quant made from them.",
       "Downloaders must give name, country, affiliation, verified email, and phone (not a gov ID). Uploaders must give a government ID (or org beneficial owners).",
@@ -112,12 +121,15 @@ export const URGENT_BILLS: UrgentBillItem[] = [
     billNumber: "S6954B & A6578B",
     name: "Stop Deepfakes Act & Training Data Transparency",
     urgencyBadge: "URGENT VETO WINDOW · DEC 31",
+    status: "Passed both chambers; awaiting Gov. Kathy Hochul signature or veto",
     deadlineDate: "Gov. Kathy Hochul sign/veto deadline: Dec 31, 2026",
     level1OneLiner:
       "Passed both chambers: S6954B bans online repositories from hosting GenAI models without C2PA provenance data (up to $100,000/violation); A6578B mandates training-data disclosures on any public fine-tune.",
+    whyItHurtsOpenModels:
+      "What the bill says: S6954B passed both chambers and awaits a decision by December 31. It defines any online repository or website that makes a GenAI system available in New York as a hosting platform, with $50,000 to $100,000 penalties per violation if hosted models lack C2PA provenance disclosures. Companion bill A6578B requires training-data disclosures on any public model or fine-tune. The effect we expect: stopping nonconsensual deepfakes is a good goal, but open-weight files run on your own computer after download, so a hosting site cannot force watermarks onto them. Facing $100,000 fines, sites like Hugging Face or GitHub would likely block New York users or pull open models offline, while A6578B leaves no safe harbor for students, researchers, or hobbyists.",
     level2PlainMeaning: [
       "S6954B defines a GenAI hosting platform as any online repository or website making a GenAI system available to a New York resident, free or paid.",
-      "Because open-weight model files cannot force end users to attach C2PA watermarks after download, repositories face $50,000 to $100,000 penalties per violation unless they geoblock or delist open models.",
+      "S6954B sets $50,000 to $100,000 penalties per violation for hosting GenAI models without required C2PA provenance disclosures.",
       "A6578B applies to any developer who publishes a GenAI model or fine-tune publicly, with no small-developer or hobbyist safe harbor.",
     ],
     level2WhatYouCanDo:
@@ -156,9 +168,12 @@ export const URGENT_BILLS: UrgentBillItem[] = [
     billNumber: "AB 853 + SB 1000",
     name: "California AI Transparency Act Hosting Ban",
     urgencyBadge: "TAKES EFFECT JAN 1, 2027",
+    status: "Signed into law; hosting ban becomes operative Jan 1, 2027",
     deadlineDate: "Operative January 1, 2027 (22 days)",
     level1OneLiner:
       "Already signed into law: removes the 1M-user floor and bans GenAI hosting platforms from making non-compliant image, video, or audio model weights downloadable in California ($5,000/day).",
+    whyItHurtsOpenModels:
+      "Transparency labels on big cloud services are one thing, but California removed the 1-million-user threshold and extended the hosting ban directly to websites that distribute open source code or model weights for download. Because static open-weight image, audio, and video models cannot guarantee downstream watermarks once downloaded, open repositories face $5,000-a-day fines unless they geoblock California or drop open creative models. It also requires labs to report licensees to the Attorney General within 96 hours if disclosures are modified.",
     level2PlainMeaning: [
       "SB 1000 (signed Sept 30, 2026) deleted the 1,000,000 monthly user threshold, sweeping in small creators and open projects.",
       "AB 853 adds Cal. Bus. & Prof. Code § 22757.3.2, operative Jan 1, 2027, barring any website that makes model weights or source code available for download from hosting systems without required provenance disclosures.",
@@ -200,9 +215,12 @@ export const URGENT_BILLS: UrgentBillItem[] = [
     billNumber: "SB 21, SB 6, SB 8, AB 1, AB 24",
     name: "California Dec 7 Urgent AI Bill Wave",
     urgencyBadge: "NEW DEC 7 · URGENCY BILLS",
+    status: "Introduced Dec 7, 2026 for 2027-2028 session; urgency bills eligible Jan 7",
     deadlineDate: "Eligible for committee hearings Jan 7, 2027",
     level1OneLiner:
       "Five major new California bills introduced Dec 7 target weight-modified open models (SB 21), agent principal IDs & OS bans (SB 8), felony control mandates (SB 6), strict developer liability (AB 24), and 10^25 FLOPs embedded evaluators (AB 1).",
+    whyItHurtsOpenModels:
+      "Taken together, these five bills make building, modifying, or running open AI tools legally dangerous. SB 21 blocks mid-size and large companies from using any model whose weights were modified without expensive state-backed certification. SB 8 bans operating systems and platforms from hosting local AI agents without a verifiable principal ID attached. SB 6 creates a vague felony for developing a model potentially incapable of remote disable or revert, which conflicts directly with downloaded open weights. AB 24 makes open-source developers strictly liable for what third parties do with their models.",
     level2PlainMeaning: [
       "SB 21 bars >$25M businesses from commercially using any AI model without state-IVO safety certification that explicitly checks whether refusal behavior was changed via model weights ($1M-$3M fines).",
       "SB 8 forces every agentic AI to carry a unique verifiable identifier linked to its principal and bans OS providers and large platforms from hosting non-compliant agents.",
@@ -258,9 +276,12 @@ export const URGENT_BILLS: UrgentBillItem[] = [
     billNumber: "SAFE AI Act",
     name: "Bipartisan Frontier AI Discussion Draft",
     urgencyBadge: "OPEN FOR FEEDBACK · 2027",
+    status: "Unintroduced bipartisan discussion draft; open for public feedback",
     deadlineDate: "Unintroduced draft; feedback open before early 2027 filing",
     level1OneLiner:
       "108-page bipartisan draft (Reps. Jacobs, Maloy, Beyer) lets CAISI freeze irreversible open-weight releases and holds upstream labs strictly liable for third-party fine-tunes.",
+    whyItHurtsOpenModels:
+      "Even though this draft aims at the largest frontier labs, two clauses would chill open-weight releases across the board. Sec. 703 lets a federal office block any model release that cannot be recalled after publication, which describes every open-weight download. Sec. 801 and 802 leave the original lab strictly liable when an outside developer fine-tunes or modifies its weights, giving labs a massive legal reason to keep future models locked behind closed APIs.",
     level2PlainMeaning: [
       "Covers models at >= 10^26 FLOPs and developers spending >= $100M/year ($10M for modified/distilled derivatives). Presumes every fine-tune, quant, or merge of a frontier model is also a frontier model.",
       "Imposes a 30-to-60-day pre-release notice period and lets CAISI freeze an irreversible open-weight release after a findings letter (Sec. 703).",
@@ -293,13 +314,15 @@ export const URGENT_BILLS: UrgentBillItem[] = [
   {
     id: "va-ma-mo-states",
     jurisdiction: "VA · MA · MO",
-    stateSlug: "virginia",
     billNumber: "VA Package · MA S.3228 · MO SB 226 & 54",
     name: "Three More High-Impact State Fronts",
     urgencyBadge: "DEC 10 - JAN 13 WINDOWS",
+    status: "Active state deadlines across Massachusetts (Jan 5), Missouri (Jan 6), and Virginia (Jan 13)",
     deadlineDate: "MA Jan 5 · MO Jan 6 · VA Jan 13, 2027",
     level1OneLiner:
       "Virginia announced Dec 10 criminal penalties for stripping open-weight safeguards; Massachusetts has a Jan 5 conference deadline on S.3228; Missouri pre-filed direct open-weight release and product-liability bills (SB 226, SB 54).",
+    whyItHurtsOpenModels:
+      "Each of these three state proposals targets open weights directly. Missouri SB 54 treats free downloadable model weights as a strict-liability product, which would make releasing open models legally toxic for researchers and small teams. Missouri SB 226 restricts releasing frontier weights unless they stay locked even after someone fine-tunes them, which is mathematically impossible for open weights. Virginia's announced package proposes new criminal penalties tied to modifying open-weight safeguards, and Massachusetts S.3228 could impose 120-day third-party audit gates before release.",
     level2PlainMeaning: [
       "Virginia (Gov. Spanberger / Del. Kirk McPike, announced Dec 10): proposes criminal penalties for stripping open-weight safeguards plus emergency compute cutoffs ($1M/day fine). No text filed yet; convenes Jan 13.",
       "Massachusetts (S.3228 inside H.5576): 120-day third-party frontier evals in live 6-member Conference Committee with a hard Jan 5, 2027 deadline.",
@@ -344,10 +367,10 @@ export const URGENT_BILLS: UrgentBillItem[] = [
 export const URGENCY_BANNER = {
   items: [
     "NEW BILL: H.R. 11301 (TRACE Act) puts ID and registration checks on covered open AI models",
-    "Read what H.R. 11301 does, call your rep, and learn how to save your weights offline →",
+    "Read H.R. 11301 and take action →",
   ],
   ariaLabel:
-    "New bill: H.R. 11301 (TRACE Act) puts ID and registration checks on covered open AI models. Read the bill and learn how to save your weights offline.",
+    "New bill: H.R. 11301 (TRACE Act) puts ID and registration checks on covered open AI models. Read the bill and take action.",
 };
 
 export const TRACE_SUMMARY = {

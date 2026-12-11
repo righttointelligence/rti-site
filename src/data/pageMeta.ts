@@ -2,6 +2,8 @@
 // Changing GUIDE_SLUG or TRACE_SLUG updates React routes, internal links,
 // and build-time static HTML Open Graph / Twitter metadata together.
 
+import { URGENT_BILLS, billPath } from "./traceAct";
+
 export const SITE_ORIGIN = "https://righttointelligence.org";
 
 export const GUIDE_SLUG = "save-the-weights";
@@ -20,6 +22,14 @@ export type PageMeta = {
   ogImage: string;
   ogImageAlt: string;
 };
+
+const BILL_DETAIL_META: PageMeta[] = URGENT_BILLS.filter((b) => billPath(b) !== TRACE_PATH).map((b) => ({
+  path: billPath(b),
+  title: `${b.billNumber} (${b.name}): What It Does and Why It Matters | Right to Intelligence`,
+  description: b.level1OneLiner,
+  ogImage: `${SITE_ORIGIN}/og-trace-act.png`,
+  ogImageAlt: `${b.billNumber} ${b.name} summary and action guide by Right to Intelligence`,
+}));
 
 export const ROUTE_META: PageMeta[] = [
   {
@@ -46,6 +56,7 @@ export const ROUTE_META: PageMeta[] = [
     ogImage: `${SITE_ORIGIN}/og-trace-act.png`,
     ogImageAlt: "Open-weight AI federal and state bill tracker by Right to Intelligence",
   },
+  ...BILL_DETAIL_META,
 ];
 
 export function metaForPath(pathname: string): PageMeta | undefined {

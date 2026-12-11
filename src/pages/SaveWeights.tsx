@@ -216,14 +216,10 @@ export default function SaveWeights() {
 
         <section className="docsec endcta pad" id="act">
           <div className="docinner">
-            <InlineEmailCta
-              idx="→ 05 / take action"
-              title="Now protect your right to keep them."
-              lede="Add your email. We find your lawmakers and give you a short call script."
-            />
+            <InlineEmailCta title="Take action." button="Take action →" />
             <p className="actnote">
               <Link className="actlink" to={TRACE_PATH}>
-                Read H.R. 11301 (TRACE Act) →
+                Read H.R. 11301 →
               </Link>
             </p>
           </div>
@@ -254,22 +250,18 @@ function BudgetPicker() {
               onClick={() => setTierId(t.id)}
             >
               <b>{t.badge}</b>
-              {t.id === TOP_PICK && <span className="toppick">top pick · DeepSeek + Qwen4 + GLM-Flash</span>}
+              {t.id === TOP_PICK && <span className="toppick">top pick</span>}
             </button>
           ))}
         </div>
 
         <div className="tiercard" role="tabpanel" key={tier.id}>
           <h3 className="tiertitle">{tier.title}</h3>
-          <dl className="tierfacts">
-            <div><dt>price</dt><dd>{tier.budgetRange}</dd></div>
-            <div><dt>usable</dt><dd>{tier.usableCapacity}</dd></div>
-          </dl>
-          <p className="tierbuys">{tier.whatItBuys}</p>
-          <a className="actlink" href={tier.priceSource.url} rel="noreferrer" target="_blank">
-            Price source: {tier.priceSource.label} →
-          </a>
-          <p className="fedlabel">save in this order</p>
+          <p className="tierdrive">
+            <strong>{tier.drivePick}</strong>
+          </p>
+          <p className="tierfit">{tier.fitSummary}</p>
+          <p className="fedlabel">what fits</p>
           <ol className="modellist">
             {tier.models.map((m, i) => (
               <li key={m.repo}>
@@ -285,9 +277,29 @@ function BudgetPicker() {
           <p className="tiertotal">
             <span>total</span> <b>{tier.totalSavedGb}</b>
           </p>
-          <p className="tiertip">
-            <b>Tip:</b> {tier.smartTip}
+          <p className="tiernext">
+            <a className="actlink" href="#steps">
+              Download & verify steps ↓
+            </a>
           </p>
+          <details className="secondary">
+            <summary>Drive options & price sources</summary>
+            <div className="secondarybody">
+              <dl className="tierfacts">
+                <div><dt>price</dt><dd>{tier.budgetRange}</dd></div>
+                <div><dt>usable</dt><dd>{tier.usableCapacity}</dd></div>
+              </dl>
+              <p className="tierbuys">{tier.whatItBuys}</p>
+              <p className="tiertip">
+                <b>Tip:</b> {tier.smartTip}
+              </p>
+              <p className="rv">
+                <a className="actlink" href={tier.priceSource.url} rel="noreferrer" target="_blank">
+                  Price source: {tier.priceSource.label} →
+                </a>
+              </p>
+            </div>
+          </details>
         </div>
       </div>
     </section>

@@ -17,7 +17,7 @@ import { saveZip, submitSignup } from "../lib/signup";
 type Step = "email" | "place" | "zip" | "done";
 
 export type LaunchOpts = { email?: string; stateKey?: string; targetTab?: "federal" | "state" };
-type SignupCtx = { launch: (opts?: LaunchOpts) => void; step: Step; stateKey: string };
+type SignupCtx = { launch: (opts?: LaunchOpts) => void; step: Step };
 
 export const isEmail = (value: string) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(value.trim());
 const Ctx = createContext<SignupCtx | null>(null);
@@ -132,7 +132,7 @@ export function SignupProvider({ children }: { children: ReactNode }) {
     e.preventDefault();
     setError(null);
     if (!isEmail(email)) {
-      setError("That email doesn't look right — double check it?");
+      setError("That email doesn't look right. Double check it?");
       return;
     }
     setStep("place");
@@ -143,7 +143,7 @@ export function SignupProvider({ children }: { children: ReactNode }) {
     if (busy) return;
     setError(null);
     if (zip.trim() !== "" && !/^\d{5}(-\d{4})?$/.test(zip.trim())) {
-      setError("Zip looks off — 5 digits, or just leave it blank.");
+      setError("ZIP looks off. Use 5 digits, or leave it blank.");
       return;
     }
     setBusy(true);
@@ -160,7 +160,7 @@ export function SignupProvider({ children }: { children: ReactNode }) {
     } catch (err) {
       setError(
         err instanceof Error && err.message === "verification_failed"
-          ? "Couldn't verify you're human — give it another try."
+          ? "Couldn't verify you're human. Give it another try."
           : "Something broke on our end. Give it a minute and try again.",
       );
     } finally {
@@ -175,7 +175,7 @@ export function SignupProvider({ children }: { children: ReactNode }) {
     if (busy) return;
     setError(null);
     if (!countryKey) {
-      setError("Pick your country — your signature counts globally.");
+      setError("Pick your country.");
       return;
     }
     setBusy(true);
@@ -191,7 +191,7 @@ export function SignupProvider({ children }: { children: ReactNode }) {
     } catch (err) {
       setError(
         err instanceof Error && err.message === "verification_failed"
-          ? "Couldn't verify you're human — give it another try."
+          ? "Couldn't verify you're human. Give it another try."
           : "Something broke on our end. Give it a minute and try again.",
       );
     } finally {
@@ -224,8 +224,8 @@ export function SignupProvider({ children }: { children: ReactNode }) {
 
           {step === "email" && (
             <form className="signup sgbody" onSubmit={nextFromEmail}>
-              <p className="idx signupidx">01 / your email</p>
-              <p className="sghead">Add your name to the count.</p>
+              <p className="idx signupidx">01 / email</p>
+              <p className="sghead">Take action.</p>
               <div className="signuprow">
                 <input
                   ref={emailRef}
@@ -245,10 +245,8 @@ export function SignupProvider({ children }: { children: ReactNode }) {
               </button>
               {error && <p className="signuperror">{error}</p>}
               <p className="signupnote">
-                No spam, ever. Just a heads-up when your state needs you. Never sold, never
-                shared —{" "}
                 <Link className="actlink" to="/privacy" target="_blank">
-                  how we handle your info →
+                  Privacy →
                 </Link>
               </p>
             </form>
@@ -265,14 +263,14 @@ export function SignupProvider({ children }: { children: ReactNode }) {
                 e.preventDefault();
                 setError(null);
                 if (!stateKey) {
-                  setError("Pick your state — it's where your signature counts.");
+                  setError("Pick your state.");
                   return;
                 }
                 setStep("zip");
               }}
             >
-              <p className="idx signupidx">02 / where are you?</p>
-              <p className="sghead">Where does your signature count?</p>
+              <p className="idx signupidx">02 / location</p>
+              <p className="sghead">Where are you?</p>
               <div className="sgseg" role="tablist" aria-label="Where are you signing from?">
                 <button
                   type="button"
@@ -361,25 +359,22 @@ export function SignupProvider({ children }: { children: ReactNode }) {
                 <button type="button" className="signupback" onClick={() => setStep("email")}>
                   ← back
                 </button>
-                {intl
-                  ? "This fight is global — your signature joins the worldwide count."
-                  : "Your state is where your signature counts."}
               </p>
             </form>
           )}
 
           {step === "zip" && (
             <form className="signup sgbody" onSubmit={finish}>
-              <p className="idx signupidx">03 / your zip — optional</p>
-              <p className="sghead">Want us to find your exact offices?</p>
+              <p className="idx signupidx">03 / zip (optional)</p>
+              <p className="sghead">Your ZIP code</p>
               <div className="signuprow">
                 <input
                   className="signupinput"
                   type="text"
                   inputMode="numeric"
                   autoComplete="postal-code"
-                  placeholder="Zip (optional)"
-                  aria-label="Zip code (optional)"
+                  placeholder="ZIP"
+                  aria-label="ZIP code (optional)"
                   autoFocus
                   value={zip}
                   onChange={(e) => setZip(e.target.value)}
@@ -397,15 +392,13 @@ export function SignupProvider({ children }: { children: ReactNode }) {
                 name="website"
               />
               <button className="cta signupcta" type="submit" disabled={busy}>
-                {busy ? "Signing…" : zip.trim() ? "Count me in →" : "Skip — count me in →"}
+                {busy ? "Signing…" : zip.trim() ? "Continue →" : "Finish without ZIP →"}
               </button>
               {error && <p className="signuperror">{error}</p>}
               <p className="signupnote">
                 <button type="button" className="signupback" onClick={() => setStep("place")}>
                   ← back
                 </button>
-                Zip lets us point you at your exact state offices if you choose to call. Stays on
-                your device + your signature — never shared.
               </p>
             </form>
           )}
@@ -413,11 +406,7 @@ export function SignupProvider({ children }: { children: ReactNode }) {
           {step === "done" && stateKey && (
             <div className="signupdone sgdone" role="status">
               <p className="signupdonehead">You're in. ✓</p>
-              <p className="signupdonebody">
-                Your signature just joined the count. Now the move that actually flips votes:{" "}
-                <b>a short call to your lawmakers.</b> We find your exact offices and hand you
-                the script.
-              </p>
+              <p className="signupdonebody">Your lawmakers and script are ready.</p>
               <Link
                 className="cta signupdonecta"
                 to={`/action/${slugForAbbr(actionState || stateKey)}${targetTab === "state" ? "?tab=state" : ""}`}
@@ -427,7 +416,7 @@ export function SignupProvider({ children }: { children: ReactNode }) {
               </Link>
               <p className="signupnote">
                 <button type="button" className="signupback" onClick={() => setOpen(false)}>
-                  maybe later — close
+                  close
                 </button>
               </p>
             </div>
@@ -436,11 +425,7 @@ export function SignupProvider({ children }: { children: ReactNode }) {
           {step === "done" && !stateKey && (
             <div className="signupdone sgdone" role="status">
               <p className="signupdonehead">You're in. ✓</p>
-              <p className="signupdonebody">
-                Your signature just joined the worldwide count. The strongest thing you can do
-                next: <b>send this to someone in the US</b> — their call to a state office is
-                where the votes flip.
-              </p>
+              <p className="signupdonebody">You joined the worldwide count.</p>
               <Link className="cta signupdonecta" to="/stats" onClick={() => setOpen(false)}>
                 Watch the count grow →
               </Link>
@@ -457,7 +442,7 @@ export function SignupProvider({ children }: { children: ReactNode }) {
     );
 
   return (
-    <Ctx.Provider value={{ launch, step, stateKey }}>
+    <Ctx.Provider value={{ launch, step }}>
       {children}
       {modal}
     </Ctx.Provider>
@@ -469,20 +454,15 @@ export function SignupProvider({ children }: { children: ReactNode }) {
 // call?" reveals a state picker in place and routes straight to that state's
 // action page — no signature required to call.
 export default function SignupForm() {
-  const { launch, step, stateKey } = useSignup();
+  const { launch, step } = useSignup();
   const navigate = useNavigate();
   const [callPick, setCallPick] = useState(false);
   return (
     <div className="signup">
       <button className="cta signupcta" type="button" onClick={() => launch()}>
-        {step !== "done"
-          ? "Sign to protect local AI →"
-          : stateKey
-            ? "You're in ✓ — make the call →"
-            : "You're in ✓ — signed worldwide"}
+        {step !== "done" ? "Take action →" : "You're in ✓ →"}
       </button>
       <p className="signupnote">
-        Email and your state, nothing else.{" "}
         {callPick ? (
           <span className="picker callpick">
             <select
@@ -517,19 +497,15 @@ export default function SignupForm() {
 // Inline email box for the end of a page or a bill card. It only collects the
 // email, then hands off to the one signup modal at the state + zip step.
 export function InlineEmailCta({
-  title,
-  lede,
-  button = "Find my reps →",
+  title = "Take action.",
+  button = "Take action →",
   stateKey,
   targetTab,
-  idx,
 }: {
-  title: string;
-  lede?: string;
+  title?: string;
   button?: string;
   stateKey?: string;
   targetTab?: LaunchOpts["targetTab"];
-  idx?: string;
 }) {
   const { launch, step } = useSignup();
   const [email, setEmail] = useState("");
@@ -538,10 +514,9 @@ export function InlineEmailCta({
   if (step === "done") {
     return (
       <div className="inlinecta" role="status">
-        {idx && <p className="idx">{idx}</p>}
-        <p className="inlinectahead">You're signed. Now make the call.</p>
+        <p className="inlinectahead">You're in. ✓</p>
         <button className="cta inlinectabtn" type="button" onClick={() => launch({ stateKey, targetTab })}>
-          Find my reps →
+          Take action →
         </button>
       </div>
     );
@@ -560,9 +535,7 @@ export function InlineEmailCta({
         launch({ email, stateKey, targetTab });
       }}
     >
-      {idx && <p className="idx">{idx}</p>}
       <p className="inlinectahead">{title}</p>
-      {lede && <p className="inlinectalede">{lede}</p>}
       <div className="signuprow">
         <input
           className="signupinput"
@@ -581,7 +554,6 @@ export function InlineEmailCta({
       </div>
       {error && <p className="signuperror">{error}</p>}
       <p className="signupnote">
-        Next we ask for your state and ZIP to find your reps. No spam, never sold.{" "}
         <Link className="actlink" to="/privacy">
           Privacy →
         </Link>

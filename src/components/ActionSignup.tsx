@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { hasSigned, submitSignup } from "../lib/signup";
 
 // Catches people who came straight to the call page (state picker, shared
@@ -19,7 +20,7 @@ export default function ActionSignup({ stateKey, stateName }: { stateKey: string
     if (busy) return;
     setError(null);
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.trim())) {
-      setError("That email doesn't look right — double check it?");
+      setError("That email doesn't look right. Double check it?");
       return;
     }
     setBusy(true);
@@ -47,10 +48,7 @@ export default function ActionSignup({ stateKey, stateName }: { stateKey: string
 
   return (
     <form className="actsignup" onSubmit={submit}>
-      <p className="actk">haven't signed yet?</p>
-      <p className="actsignuplede">
-        Calls move votes, signatures prove numbers. Add your email to join the {stateName} count.
-      </p>
+      <p className="actk">Add your name</p>
       <div className="signuprow">
         <input
           className="signupinput"
@@ -79,7 +77,11 @@ export default function ActionSignup({ stateKey, stateName }: { stateKey: string
         name="website"
       />
       {error && <p className="signuperror">{error}</p>}
-      <p className="actnote">No spam, ever. Just a heads-up when {stateName} needs you.</p>
+      <p className="actnote">
+        <Link className="actlink" to="/privacy">
+          Privacy →
+        </Link>
+      </p>
     </form>
   );
 }
