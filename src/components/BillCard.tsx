@@ -1,20 +1,22 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { TRACE_PATH } from "../data/pageMeta";
+import { BILLS_PATH, TRACE_PATH } from "../data/pageMeta";
 import type { UrgentBillItem } from "../data/traceAct";
 import { abbrForSlug } from "../lib/stateSlug";
 import { useSignup } from "./SignupForm";
+
+const TRACE_ID = "hr-11301-trace";
 
 // One bill, three levels deep. Level 1 is always visible: where, when, what.
 // Level 2 (one tap): plain meaning plus the action to take now.
 // Level 3 (one more tap, full tracker only): exact quoted text and sources.
 export default function BillCard({ bill, deep = true }: { bill: UrgentBillItem; deep?: boolean }) {
-  const { pathname, hash } = useLocation();
+  const { hash } = useLocation();
   const { launch } = useSignup();
   const [open, setOpen] = useState(hash === `#${bill.id}`);
   const [text, setText] = useState(false);
   const stateKey = bill.stateSlug ? (abbrForSlug(bill.stateSlug) ?? undefined) : undefined;
-  const ctaTo = bill.ctaHref.startsWith("#") ? `${TRACE_PATH}${bill.ctaHref}` : bill.ctaHref;
+  const isTrace = bill.id === TRACE_ID;
 
   return (
     <article className={`billcard${open ? " open" : ""}`} id={bill.id}>
@@ -32,7 +34,7 @@ export default function BillCard({ bill, deep = true }: { bill: UrgentBillItem; 
         aria-expanded={open}
         onClick={() => setOpen((v) => !v)}
       >
-        {open ? "Hide details" : "What does this mean?"}
+        {open ? "Show less" : "What it does"}
       </button>
 
       {open && (
@@ -48,20 +50,18 @@ export default function BillCard({ bill, deep = true }: { bill: UrgentBillItem; 
           <div className="billdo">
             <p className="billdok">what you can do right now</p>
             <p className="billdotext">{bill.level2WhatYouCanDo}</p>
-            <Link
+            <button
               className="cta billcta"
-              to={ctaTo}
-              onClick={() => {
-                if (ctaTo.startsWith(`${pathname}#`)) {
-                  document.getElementById(ctaTo.split("#")[1])?.scrollIntoView();
-                }
-              }}
+              type="button"
+              onClick={() => launch({ stateKey, targetTab: stateKey ? "state" : "federal" })}
             >
               {bill.ctaLabel} →
-            </Link>
-            <button className="billsign" type="button" onClick={() => launch({ stateKey })}>
-              or sign, and we find your reps by ZIP →
             </button>
+            {isTrace && (
+              <Link className="billsign" to={TRACE_PATH}>
+                Read H.R. 11301 →
+              </Link>
+            )}
           </div>
 
           {deep ? (
@@ -72,7 +72,7 @@ export default function BillCard({ bill, deep = true }: { bill: UrgentBillItem; 
                 aria-expanded={text}
                 onClick={() => setText((v) => !v)}
               >
-                {text ? "Hide the exact text" : "Read the exact text + sources"}
+                {text ? "Hide bill text" : "Exact text and sources"}
               </button>
               {text && (
                 <div className="billl3">
@@ -94,8 +94,11 @@ export default function BillCard({ bill, deep = true }: { bill: UrgentBillItem; 
               )}
             </>
           ) : (
-            <Link className="actlink billmore" to={`${TRACE_PATH}#${bill.id}`}>
-              Exact text + sources →
+            <Link
+              className="actlink billmore"
+              to={isTrace ? TRACE_PATH : `${BILLS_PATH}#${bill.id}`}
+            >
+              Read bill text and sources →
             </Link>
           )}
         </div>

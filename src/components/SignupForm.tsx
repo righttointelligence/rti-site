@@ -16,7 +16,7 @@ import { saveZip, submitSignup } from "../lib/signup";
 // a "rti:total" window event so live counters update instantly.
 type Step = "email" | "place" | "zip" | "done";
 
-export type LaunchOpts = { email?: string; stateKey?: string };
+export type LaunchOpts = { email?: string; stateKey?: string; targetTab?: "federal" | "state" };
 type SignupCtx = { launch: (opts?: LaunchOpts) => void; step: Step; stateKey: string };
 
 export const isEmail = (value: string) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(value.trim());
@@ -36,6 +36,8 @@ export function SignupProvider({ children }: { children: ReactNode }) {
   const [step, setStep] = useState<Step>("email");
   const [email, setEmail] = useState("");
   const [stateKey, setStateKey] = useState("");
+  const [actionState, setActionState] = useState("");
+  const [targetTab, setTargetTab] = useState<"federal" | "state">("federal");
   const [countryKey, setCountryKey] = useState("");
   const [intl, setIntl] = useState(false);
   const [zip, setZip] = useState("");
@@ -108,9 +110,12 @@ export function SignupProvider({ children }: { children: ReactNode }) {
 
   // launch() opens at the email step. launch({ email }) with a valid email
   // skips straight to state + zip, so an inline email box anywhere on the site
-  // hands off into this one flow. A finished signup stays on its done screen.
+  // hands off into this one flow. A finished signup stays on its done screen,
+  // but its call link still follows the latest launch's targetTab.
   const launch = (opts?: LaunchOpts) => {
     setError(null);
+    setTargetTab(opts?.targetTab ?? "federal");
+    setActionState(opts?.stateKey ?? "");
     if (step !== "done") {
       if (opts?.stateKey) {
         setIntl(false);
@@ -410,12 +415,12 @@ export function SignupProvider({ children }: { children: ReactNode }) {
               <p className="signupdonehead">You're in. ✓</p>
               <p className="signupdonebody">
                 Your signature just joined the count. Now the move that actually flips votes:{" "}
-                <b>a two-minute call to your lawmakers.</b> We find your exact offices and hand you
+                <b>a short call to your lawmakers.</b> We find your exact offices and hand you
                 the script.
               </p>
               <Link
                 className="cta signupdonecta"
-                to={`/action/${slugForAbbr(stateKey)}`}
+                to={`/action/${slugForAbbr(actionState || stateKey)}${targetTab === "state" ? "?tab=state" : ""}`}
                 onClick={() => setOpen(false)}
               >
                 Make the call →
@@ -477,7 +482,7 @@ export default function SignupForm() {
             : "You're in ✓ — signed worldwide"}
       </button>
       <p className="signupnote">
-        Ten seconds. Email + your state, nothing else.{" "}
+        Email and your state, nothing else.{" "}
         {callPick ? (
           <span className="picker callpick">
             <select
@@ -516,12 +521,14 @@ export function InlineEmailCta({
   lede,
   button = "Find my reps →",
   stateKey,
+  targetTab,
   idx,
 }: {
   title: string;
   lede?: string;
   button?: string;
   stateKey?: string;
+  targetTab?: LaunchOpts["targetTab"];
   idx?: string;
 }) {
   const { launch, step } = useSignup();
@@ -533,7 +540,7 @@ export function InlineEmailCta({
       <div className="inlinecta" role="status">
         {idx && <p className="idx">{idx}</p>}
         <p className="inlinectahead">You're signed. Now make the call.</p>
-        <button className="cta inlinectabtn" type="button" onClick={() => launch()}>
+        <button className="cta inlinectabtn" type="button" onClick={() => launch({ stateKey, targetTab })}>
           Find my reps →
         </button>
       </div>
@@ -550,7 +557,7 @@ export function InlineEmailCta({
           return;
         }
         setError(null);
-        launch({ email, stateKey });
+        launch({ email, stateKey, targetTab });
       }}
     >
       {idx && <p className="idx">{idx}</p>}
@@ -574,7 +581,7 @@ export function InlineEmailCta({
       </div>
       {error && <p className="signuperror">{error}</p>}
       <p className="signupnote">
-        Next: your state and ZIP, then your exact reps and a script. No spam, never sold.{" "}
+        Next we ask for your state and ZIP to find your reps. No spam, never sold.{" "}
         <Link className="actlink" to="/privacy">
           Privacy →
         </Link>

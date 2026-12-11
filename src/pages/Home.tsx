@@ -8,7 +8,7 @@ import LiveCounter from "../components/LiveCounter";
 import USMap from "../components/USMap";
 import UrgencyBanner from "../components/UrgencyBanner";
 import BillCard from "../components/BillCard";
-import { GUIDE_PATH, TRACE_PATH } from "../data/pageMeta";
+import { BILLS_PATH, GUIDE_PATH } from "../data/pageMeta";
 import { URGENT_BILLS } from "../data/traceAct";
 import { fetchCount } from "../lib/signup";
 import { useStats } from "../lib/useStats";
@@ -156,7 +156,7 @@ export default function Home() {
             A new federal bill, H.R. 11301, would put identity checks on downloading covered open
             models. Urgent bills in New York and California could push open models off the sites
             that host them.{" "}
-            <b>Signing takes ten seconds. If you're down to do more, we've got a call script ready.</b>
+            <b>Add your name, then call your lawmakers with a short script.</b>
           </p>
           <SignupForm />
           {isMobile && (
@@ -173,20 +173,18 @@ export default function Home() {
           <div className="billstripinner">
             <p className="idx">→ live bills + deadlines</p>
             <p className="big">What's moving, and when.</p>
-            <p className="body">
-              One line each. Tap a bill to see what it means and the one thing to do about it.
-            </p>
+            <p className="body">Active federal and state bills affecting open-weight AI.</p>
             <div className="billgrid">
               {HOME_BILLS.map((bill) => (
                 <BillCard bill={bill} deep={false} key={bill.id} />
               ))}
             </div>
             <div className="billstripfoot">
-              <Link className="cta billstripcta" to={TRACE_PATH}>
-                All {URGENT_BILLS.length} bills + call Congress →
+              <Link className="cta billstripcta" to={BILLS_PATH}>
+                All {URGENT_BILLS.length} bills &amp; deadlines →
               </Link>
               <Link className="guidecard" to={GUIDE_PATH}>
-                <span className="guidecardk">→ second action</span>
+                <span className="guidecardk">→ offline backup</span>
                 <b className="guidecardhead">Save the weights.</b>
                 <span className="guidecardbody">
                   Keep a verified offline copy of open models you are licensed to use. A starter

@@ -49,8 +49,7 @@ export default function ActionSignup({ stateKey, stateName }: { stateKey: string
     <form className="actsignup" onSubmit={submit}>
       <p className="actk">haven't signed yet?</p>
       <p className="actsignuplede">
-        Calls move votes, signatures prove numbers. Drop your email and you're counted with{" "}
-        {stateName} — takes five seconds.
+        Calls move votes, signatures prove numbers. Add your email to join the {stateName} count.
       </p>
       <div className="signuprow">
         <input

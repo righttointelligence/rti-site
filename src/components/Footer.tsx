@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { GUIDE_PATH, TRACE_PATH } from "../data/pageMeta";
+import { BILLS_PATH, GUIDE_PATH, TRACE_PATH } from "../data/pageMeta";
 import {
   fetchCivicDataFreshness,
   formatCivicDataFreshness,
@@ -28,7 +28,8 @@ export default function Footer() {
   return (
     <footer className="pad">
       <div className="footlinks">
-        <Link to={TRACE_PATH}>TRACE Act</Link>
+        <Link to={TRACE_PATH}>H.R. 11301</Link>
+        <Link to={BILLS_PATH}>All Bills</Link>
         <Link to={GUIDE_PATH}>Save the Weights</Link>
         <Link to="/stats">Stats</Link>
         <Link to="/privacy">Privacy</Link>

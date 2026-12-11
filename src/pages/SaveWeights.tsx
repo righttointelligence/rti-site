@@ -27,7 +27,7 @@ const JUMPS: Array<[string, string]> = [
   ["#budget", "Budget"],
   ["#bases", "Models"],
   ["#steps", "Steps"],
-  ["#deep-dive", "Deep dive"],
+  ["#deep-dive", "Drives & sizes"],
   ["#act", "Take action"],
 ];
 
@@ -63,7 +63,7 @@ export default function SaveWeights() {
           <div className="docinner">
             <p className="idx">→ 02 / save these first</p>
             <h2 className="dochead">Four training bases, in priority order.</h2>
-            <p className="docbody">Tap a model for why it matters, its exact version, and its license.</p>
+            <p className="docbody">Why each model matters, its version, and its license.</p>
             <div className="basegrid">
               {PRIORITY_BASE_PICKS.map((pick) => (
                 <BaseCard pick={pick} key={pick.rank} />
@@ -74,7 +74,7 @@ export default function SaveWeights() {
 
         <section className="docsec pad" id="steps">
           <div className="docinner">
-            <p className="idx">→ 03 / step by step</p>
+            <p className="idx">→ 03 / how to back up</p>
             <h2 className="dochead">Download, verify, run offline, back up, seed.</h2>
             <div className="acttrack guidetrack">
               {STEP_BY_STEP.map((step) => (
@@ -87,9 +87,7 @@ export default function SaveWeights() {
                   ))}
                   {step.notes.length > 0 && (
                     <details className="stepnotes">
-                      <summary>
-                        {step.notes.length} more {step.notes.length === 1 ? "note" : "notes"}
-                      </summary>
+                      <summary>Notes</summary>
                       <ul>
                         {step.notes.map((n) => (
                           <li key={n}>{n}</li>
@@ -105,19 +103,18 @@ export default function SaveWeights() {
 
         <section className="docsec pad" id="deep-dive">
           <div className="docinner">
-            <p className="idx">→ 04 / deep dive</p>
-            <h2 className="dochead">The details, when you want them.</h2>
-            <p className="docbody">Every drawer is closed until you open it.</p>
+            <p className="idx">→ 04 / reference</p>
+            <h2 className="dochead">Drives, sizes, and seeding.</h2>
             <div className="drawers">
               <details className="secondary">
-                <summary>A. Size of every model class: original, Q8_0, Q4</summary>
+                <summary>Model sizes: original, Q8_0, and Q4</summary>
                 <div className="secondarybody">
                   <ModelLadder />
                 </div>
               </details>
 
               <details className="secondary">
-                <summary>B. Why save original weights + a clean folder layout</summary>
+                <summary>Why save original weights, and folder layout</summary>
                 <div className="secondarybody">
                   <p className="rv">
                     <b>{WHY_ORIGINALS.heading}</b>
@@ -136,7 +133,7 @@ export default function SaveWeights() {
               </details>
 
               <details className="secondary">
-                <summary>C. Hard drives, CMR vs SMR, and multi-bay enclosures</summary>
+                <summary>Hard drives, CMR vs SMR, and enclosures</summary>
                 <div className="secondarybody">
                   <p className="rv">{DRIVE_GUIDE_INTRO}</p>
                   <div className="warnbox">
@@ -196,7 +193,7 @@ export default function SaveWeights() {
               </details>
 
               <details className="secondary">
-                <summary>D. Seeding to each other + community torrent indexes</summary>
+                <summary>Seeding and community torrent indexes</summary>
                 <div className="secondarybody">
                   <p className="rv">
                     Byte-identical folders join the same swarm. Step 05 above shows how to make a
@@ -220,14 +217,13 @@ export default function SaveWeights() {
         <section className="docsec endcta pad" id="act">
           <div className="docinner">
             <InlineEmailCta
-              idx="→ 05 / you saved the weights"
+              idx="→ 05 / take action"
               title="Now protect your right to keep them."
-              lede="Enter your email. Next you pick your state and ZIP, and we show your exact US Rep and state lawmakers with a short call script."
+              lede="Add your email. We find your lawmakers and give you a short call script."
             />
             <p className="actnote">
-              Rather call first?{" "}
-              <Link className="actlink" to={`${TRACE_PATH}#call-congress`}>
-                Find your US Rep on the H.R. 11301 page →
+              <Link className="actlink" to={TRACE_PATH}>
+                Read H.R. 11301 (TRACE Act) →
               </Link>
             </p>
           </div>
@@ -246,7 +242,7 @@ function BudgetPicker() {
       <div className="docinner">
         <p className="idx">→ 01 / start with your budget</p>
         <h2 className="dochead">What fits on the drive you can afford.</h2>
-        <p className="docbody">Pick a budget. Prices and sizes were checked December 10, 2026.</p>
+        <p className="docbody">Prices and file sizes checked December 10, 2026.</p>
         <div className="tierpills" role="tablist" aria-label="Budget">
           {BUDGET_TIERS.map((t) => (
             <button
@@ -290,7 +286,7 @@ function BudgetPicker() {
             <span>total</span> <b>{tier.totalSavedGb}</b>
           </p>
           <p className="tiertip">
-            <b>Smart tip:</b> {tier.smartTip}
+            <b>Tip:</b> {tier.smartTip}
           </p>
         </div>
       </div>
@@ -310,7 +306,7 @@ function BaseCard({ pick }: { pick: PriorityBasePick }) {
         <span className="billjur">{pick.originalSizeGb}</span>
       </div>
       <button className="billtoggle" type="button" aria-expanded={open} onClick={() => setOpen((v) => !v)}>
-        {open ? "Hide notes" : "Why this one + version notes"}
+        {open ? "Show less" : "About this model"}
       </button>
       {open && (
         <div className="billl2">

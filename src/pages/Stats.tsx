@@ -9,6 +9,7 @@ import { STATE_OPTIONS } from "../data/states";
 import { slugForAbbr } from "../lib/stateSlug";
 import { TRACE_PATH } from "../data/pageMeta";
 import MapTip, { type Tip } from "../components/MapTip";
+import { useSignup } from "../components/SignupForm";
 
 // The live stats page. Full-screen split hero (workbench v3): totals stacked
 // huge on the left, the interactive map bleeding off the right. Two views:
@@ -27,8 +28,6 @@ type View = "us" | "world";
 
 // DC is on the map but has no state action pack; its call is federal.
 const NAME_OF: Record<string, string> = { ...Object.fromEntries(STATE_OPTIONS), DC: "Washington, DC" };
-const actionPathFor = (abbr: string) =>
-  abbr === "DC" ? `${TRACE_PATH}#call-congress` : `/action/${slugForAbbr(abbr)}`;
 const COUNTRY_NAME_OF: Record<string, string> = Object.fromEntries(COUNTRY_OPTIONS);
 
 // The world map path data is the single heaviest asset in the app (~120KB of
@@ -68,6 +67,7 @@ const fmt = (n: number) => n.toLocaleString("en-US");
 let lastStats: Stats | null = null;
 
 export default function StatsPage() {
+  const { launch } = useSignup();
   const [stats, setStatsState] = useState<Stats | null>(lastStats);
   const setStats = (s: Stats) => {
     lastStats = s;
@@ -240,13 +240,23 @@ export default function StatsPage() {
                 <p className="statsnote">
                   {sel.signups + sel.calls > 0
                     ? `${sel.name} is on the board. Every new name makes the next meeting with a lawmaker heavier.`
-                    : `${sel.name} hasn't shown up yet. Be the first — takes ten seconds.`}
+                    : `${sel.name} hasn't shown up yet. Be the first to sign.`}
                 </p>
                 <div className="statsactions">
                   {view === "us" ? (
-                    <Link className="cta statscta" to={actionPathFor(sel.abbr)}>
-                      {sel.abbr === "DC" ? "Call Congress from DC →" : `Take action in ${sel.name} →`}
-                    </Link>
+                    sel.abbr === "DC" ? (
+                      <Link className="cta statscta" to={`${TRACE_PATH}#take-action`}>
+                        Call Congress from DC →
+                      </Link>
+                    ) : (
+                      <button
+                        className="cta statscta"
+                        type="button"
+                        onClick={() => launch({ stateKey: sel.abbr })}
+                      >
+                        Take action in {sel.name} →
+                      </button>
+                    )
                   ) : (
                     <Link className="cta statscta" to="/">
                       Sign from anywhere →
@@ -277,7 +287,7 @@ export default function StatsPage() {
                 </span>
                 <p className="statsnote statshint">
                   {view === "us"
-                    ? "Tap any state for its exact numbers, or scroll for all 50."
+                    ? "Select a state to see its numbers."
                     : "Tap any country for its numbers. The US push is the main front — the world stands with it."}
                 </p>
               </>

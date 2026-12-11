@@ -10,6 +10,9 @@ export const GUIDE_PATH = `/${GUIDE_SLUG}`;
 export const TRACE_SLUG = "trace-act";
 export const TRACE_PATH = `/${TRACE_SLUG}`;
 
+export const BILLS_SLUG = "bills";
+export const BILLS_PATH = `/${BILLS_SLUG}`;
+
 export type PageMeta = {
   path: string;
   title: string;
@@ -29,11 +32,19 @@ export const ROUTE_META: PageMeta[] = [
   },
   {
     path: TRACE_PATH,
-    title: "H.R. 11301 (TRACE Act): What It Says and Who to Call | Right to Intelligence",
+    title: "H.R. 11301 (TRACE Act): What It Says and How to Act | Right to Intelligence",
     description:
-      "Congress introduced H.R. 11301 on Dec 9, 2026, requiring identity checks to download or upload covered open-weight models and community quants. Read the exact text and call your representative.",
+      "Congress introduced H.R. 11301 on Dec 9, 2026, requiring identity checks to download or upload covered open-weight models and community quants. Read the exact text and take action.",
     ogImage: `${SITE_ORIGIN}/og-trace-act.png`,
-    ogImageAlt: "H.R. 11301 TRACE Act plain-English summary and call guide by Right to Intelligence",
+    ogImageAlt: "H.R. 11301 TRACE Act plain-English summary and action guide by Right to Intelligence",
+  },
+  {
+    path: BILLS_PATH,
+    title: "Open-Weight AI Bills & Deadlines | Right to Intelligence",
+    description:
+      "Track urgent federal and state bills affecting open-weight AI models, including H.R. 11301, New York S6954B, California AB 853, and 2027 state filings.",
+    ogImage: `${SITE_ORIGIN}/og-trace-act.png`,
+    ogImageAlt: "Open-weight AI federal and state bill tracker by Right to Intelligence",
   },
 ];
 

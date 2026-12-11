@@ -68,8 +68,8 @@ export const URGENT_BILLS: UrgentBillItem[] = [
     ],
     level2WhatYouCanDo:
       "Call your US House Representative right now (especially if they sit on House Energy & Commerce) and call incoming Chair Rep. Frank Pallone (202-225-4671) and Ranking Member Rep. Brett Guthrie (202-225-3501).",
-    ctaLabel: "Find & call your US Rep",
-    ctaHref: "#call-congress",
+    ctaLabel: "Take action on H.R. 11301",
+    ctaHref: "/trace-act",
     level3Clauses: [
       {
         section: "Sec. 2(a)(1) Downloader KYC",
@@ -210,7 +210,7 @@ export const URGENT_BILLS: UrgentBillItem[] = [
     ],
     level2WhatYouCanDo:
       "Most are 2/3-vote urgency bills eligible Jan 7. California constituents calling their Assemblymember and State Senator right now can stop bad clauses before spring committee votes.",
-    ctaLabel: "Call California lawmakers",
+    ctaLabel: "Take action in California",
     ctaHref: "/action/california?tab=state",
     level3Clauses: [
       {
@@ -268,8 +268,8 @@ export const URGENT_BILLS: UrgentBillItem[] = [
     ],
     level2WhatYouCanDo:
       "Because this is still an open discussion draft, polite builder feedback to Reps. Beyer (202-225-4376), Jacobs (202-225-2040), and Maloy (202-225-9730) can fix Sec. 4, 703, and 802 before introduction.",
-    ctaLabel: "Call Congress on federal AI bills",
-    ctaHref: "#call-congress",
+    ctaLabel: "Take action on federal bills",
+    ctaHref: "/trace-act",
     level3Clauses: [
       {
         section: "Sec. 703 Release of Model Weights Pending Remediation",
@@ -307,7 +307,7 @@ export const URGENT_BILLS: UrgentBillItem[] = [
     ],
     level2WhatYouCanDo:
       "Pick Virginia, Massachusetts, or Missouri on our action page to get the exact state bill script and call your lawmakers before January deadlines hit.",
-    ctaLabel: "Open Virginia action page",
+    ctaLabel: "Take action in Virginia",
     ctaHref: "/action/virginia?tab=state",
     level3Clauses: [
       {
@@ -342,13 +342,12 @@ export const URGENT_BILLS: UrgentBillItem[] = [
 ];
 
 export const URGENCY_BANNER = {
-  eyebrow: "FEDERAL ALERT · H.R. 11301 · INTRODUCED DEC 9, 2026",
-  headline:
-    "Congress just introduced H.R. 11301 (TRACE Act): identity checks to download or upload covered open-weight AI models and community quants.",
-  subline:
-    "Platforms face $50,000 fines per violation and can delist models instead of gating them. Call your US Representative in two minutes, or back up open weights offline today.",
-  primaryCta: "Read the bill & call Congress",
-  secondaryCta: "Save the weights guide",
+  items: [
+    "NEW BILL: H.R. 11301 (TRACE Act) puts ID and registration checks on covered open AI models",
+    "Read what H.R. 11301 does, call your rep, and learn how to save your weights offline →",
+  ],
+  ariaLabel:
+    "New bill: H.R. 11301 (TRACE Act) puts ID and registration checks on covered open AI models. Read the bill and learn how to save your weights offline.",
 };
 
 export const TRACE_SUMMARY = {
@@ -547,18 +546,6 @@ export const TRACE_SOURCES: PrimarySource[] = [
     url: "https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21284",
     date: "2026-12-07",
     note: "Official Energy and Commerce press release confirming 120th Ranking Member.",
-  },
-  {
-    label: "SAFE AI Act Discussion Draft (Related Dec 2, 2026 Proposal)",
-    url: "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-    date: "2026-12-02",
-    note: "Unintroduced bipartisan frontier AI draft affecting open-weight releases and developer liability.",
-  },
-  {
-    label: "Congress.gov: H.R. 10362 (Stop Rogue AI Act Clarification)",
-    url: "https://www.congress.gov/bill/119th-congress/house-bill/10362",
-    date: "2026-09-14",
-    note: "Federal procurement AI-agent standards only. Not a model-download KYC bill.",
   },
 ];
 

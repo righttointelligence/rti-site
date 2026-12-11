@@ -1,27 +1,33 @@
 import { Link } from "react-router-dom";
-import { GUIDE_PATH, TRACE_PATH } from "../data/pageMeta";
+import { TRACE_PATH } from "../data/pageMeta";
 import { URGENCY_BANNER } from "../data/traceAct";
 
-// Federal alert strip under the homepage nav: what happened, what is at
-// stake, and the two things to do about it.
+// Each group holds the items three times so one group is wider than any screen.
+const ITEMS = [...URGENCY_BANNER.items, ...URGENCY_BANNER.items, ...URGENCY_BANNER.items];
+const FIRST_PASS = URGENCY_BANNER.items.length;
+
+// Green ticker under the homepage nav; the whole bar links to the bill page.
+// The track holds two identical groups and slides by exactly one group (-50%),
+// so the loop has no seam.
 export default function UrgencyBanner() {
   return (
-    <aside className="urgency pad" aria-label="Federal alert">
-      <div className="urgencyinner">
-        <p className="urgencyeyebrow">
-          <span className="livedot" /> {URGENCY_BANNER.eyebrow}
-        </p>
-        <p className="urgencyhead">{URGENCY_BANNER.headline}</p>
-        <p className="urgencysub">{URGENCY_BANNER.subline}</p>
-        <div className="urgencyacts">
-          <Link className="urgencybtn primary" to={`${TRACE_PATH}#call-congress`}>
-            {URGENCY_BANNER.primaryCta} →
-          </Link>
-          <Link className="urgencybtn" to={GUIDE_PATH}>
-            Save the weights →
-          </Link>
-        </div>
-      </div>
-    </aside>
+    <Link className="urgency" to={TRACE_PATH} aria-label={URGENCY_BANNER.ariaLabel}>
+      <span className="tickertrack">
+        <TickerGroup />
+        <TickerGroup hidden />
+      </span>
+    </Link>
+  );
+}
+
+function TickerGroup({ hidden }: { hidden?: boolean }) {
+  return (
+    <span className="tickergroup" aria-hidden={hidden || undefined}>
+      {ITEMS.map((text, i) => (
+        <span className={`tickeritem${i >= FIRST_PASS ? " repeat" : ""}`} key={i}>
+          {text}
+        </span>
+      ))}
+    </span>
   );
 }

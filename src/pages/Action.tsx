@@ -242,8 +242,8 @@ export default function Action() {
             )}
             {fed.status === "failed" && <p className="actnote errorline">{fed.error}</p>}
             <p className="actnote">
-              One ZIP finds your US Representative and your {state.name} lawmakers. RTI does not
-              store it; your browser remembers it for next time.
+              One ZIP finds your US Representative and your {state.name} lawmakers. Your ZIP
+              lookup stays in this browser to find your offices.
             </p>
           </div>
 
@@ -289,7 +289,7 @@ export default function Action() {
                 <ScriptBox script={federalScriptFor(rep, state.name)} />
                 <p className="actnote">
                   <Link className="actlink" to={TRACE_PATH}>
-                    What H.R. 11301 says, in plain English →
+                    Read H.R. 11301 →
                   </Link>
                 </p>
               </div>
@@ -435,7 +435,7 @@ export default function Action() {
         <ActionSignup stateKey={abbr} stateName={state.name} />
 
         <Link className="guidecard wide actguide" to={GUIDE_PATH}>
-          <span className="guidecardk">→ second action</span>
+          <span className="guidecardk">→ offline backup</span>
           <b className="guidecardhead">Save the weights.</b>
           <span className="guidecardbody">
             Keep a verified offline copy of open models you are licensed to use.
@@ -444,7 +444,7 @@ export default function Action() {
         </Link>
 
         <details className="secondary">
-          <summary>why this recommendation + sources</summary>
+          <summary>Sources and official contacts</summary>
           <div className="secondarybody">
             <p className="actk" style={{ marginTop: 16 }}>the ask</p>
             <p className="rv">{action.ask}</p>
