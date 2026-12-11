@@ -8,11 +8,12 @@
     "dev:api": "bun run build && wrangler d1 migrations apply rti_actions --local && wrangler dev --local --port 8787",
     "dev:worker": "bun run build && wrangler d1 migrations apply rti_actions --local && wrangler dev --local",
     "data:legislators": "bun run tools/civic-data/import-openstates-legislators.ts",
+    "data:congress": "bun run tools/civic-data/import-congress.ts",
     "data:boundaries:manifest": "bun run tools/civic-data/write-census-boundary-manifest.ts",
     "data:boundaries": "bun run tools/civic-data/build-census-districts.ts",
     "data:runtime-assets": "bun run tools/civic-data/copy-runtime-assets.ts",
     "data:verify:openstates": "bun run tools/civic-data/verify-openstates-geo.ts",
-    "build": "tsc -b && vite build && bun run data:runtime-assets",
+    "build": "tsc -b && vite build && bun run data:runtime-assets && bun run tools/build-route-meta.ts",
     "preview": "vite preview",
     "deploy": "bun run build && wrangler deploy",
     "cf-typegen": "wrangler types"

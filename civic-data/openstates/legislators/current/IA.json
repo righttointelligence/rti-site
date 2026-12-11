@@ -3,10 +3,10 @@
   "name": "Iowa",
   "sourceUrl": "https://data.openstates.org/people/current/ia.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
-  "count": 150,
-  "upperCount": 50,
-  "lowerCount": 100,
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
+  "count": 148,
+  "upperCount": 49,
+  "lowerCount": 99,
   "legislators": [
     {
       "id": "ocd-person/c29c02a4-8429-4846-bc19-817f545f3935",
@@ -23,6 +23,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Adam_Zabner",
+        "https://en.wikipedia.org/wiki/Adam_Zabner",
         "https://www.legis.iowa.gov/legislators/house",
         "https://www.legis.iowa.gov/legislators/legislator?ga=90&personID=33993",
         "https://www.legis.iowa.gov/legislators/legislator?personID=33993",
@@ -201,7 +202,6 @@
       "party": "Democratic",
       "email": "art.staed@legis.iowa.gov",
       "links": [
-        "https://eepurl.com/gXSMIH",
         "https://www.legis.iowa.gov/legislators/legislator?ga=88&personID=10743",
         "https://www.legis.iowa.gov/legislators/legislator?ga=89&personID=10743",
         "https://www.legis.iowa.gov/legislators/legislator?personID=10743"
@@ -346,6 +346,7 @@
       "sources": [
         "https://ballotpedia.org/Blaine_Watkins",
         "https://en.wikipedia.org/wiki/Blaine_Watkins",
+        "https://justfacts.votesmart.org/candidate/220933/blaine-watkins",
         "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=28966",
         "https://www.legis.iowa.gov/legislators/legislator?personID=28966",
         "https://www.linkedin.com/in/blaine-watkins-b92692275"
@@ -596,6 +597,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/Chad_Behn",
+        "https://en.wikipedia.org/wiki/Chad_Behn",
+        "https://justfacts.votesmart.org/candidate/190924/chad-behn",
         "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37384",
         "https://www.legis.iowa.gov/legislators/legislator?personID=37384"
       ]
@@ -641,6 +644,7 @@
       "sources": [
         "https://ballotpedia.org/Charley_Thomson",
         "https://en.wikipedia.org/wiki/Charley_Thomson",
+        "https://justfacts.votesmart.org/candidate/191002/charley-thomson",
         "https://www.legis.iowa.gov/legislators/house",
         "https://www.legis.iowa.gov/legislators/legislator?ga=90&personID=33983",
         "https://www.legis.iowa.gov/legislators/legislator?personID=33983"
@@ -655,8 +659,10 @@
       "party": "Republican",
       "email": "charlie.mcclintock@legis.iowa.gov",
       "links": [
+        "https://gmail.us7.list-manage.com/subscribe?u=042fc53ef84961eacea578a65&id=5c8a12c5c7",
         "https://iowasenaterepublicans.com/senators/charlie-mcclintock/",
         "https://www.iowasenaterepublicans.com/senators/charlie-mcclintock/",
+        "https://www.legis.iowa.gov/legislators/legislator?ga=89&personID=30657",
         "https://www.legis.iowa.gov/legislators/legislator?ga=90&personID=30657",
         "https://www.legis.iowa.gov/legislators/legislator?personID=30657"
       ],
@@ -664,6 +670,9 @@
         "https://ballotpedia.org/Charlie_McClintock",
         "https://en.wikipedia.org/wiki/Charlie_McClintock",
         "https://iowasenaterepublicans.com/senators/charlie-mcclintock",
+        "https://justfacts.votesmart.org/candidate/biography/191062/charlie-mcclintock",
+        "https://www.legis.iowa.gov/legislators/house",
+        "https://www.legis.iowa.gov/legislators/legislator?ga=89&personID=30657",
         "https://www.legis.iowa.gov/legislators/legislator?ga=90&personID=30657",
         "https://www.legis.iowa.gov/legislators/legislator?personID=30657",
         "https://www.legis.iowa.gov/legislators/senate"
@@ -922,6 +931,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Dave_Sires",
+        "https://en.wikipedia.org/wiki/Dave_Sires",
         "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37464",
         "https://www.legis.iowa.gov/legislators/legislator?personID=37464"
       ]
@@ -940,6 +950,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/David_Blom",
+        "https://en.wikipedia.org/wiki/David_Blom",
         "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=25125",
         "https://www.legis.iowa.gov/legislators/legislator?personID=25125"
       ]
@@ -962,6 +973,7 @@
         "https://ballotpedia.org/Dave_Rowley",
         "https://en.wikipedia.org/wiki/Dave_Rowley",
         "https://iowasenaterepublicans.com/senators/dave-rowley",
+        "https://justfacts.votesmart.org/candidate/biography/200628/dave-rowley",
         "https://www.legis.iowa.gov/legislators/legislator?ga=89&personID=32458",
         "https://www.legis.iowa.gov/legislators/legislator?ga=90&personID=32458",
         "https://www.legis.iowa.gov/legislators/legislator?personID=32458",
@@ -1173,6 +1185,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Doug_Campbell_(Iowa)",
+        "https://en.wikipedia.org/wiki/Doug_Campbell_(Iowa_politician)",
         "https://iowasenaterepublicans.com/senators/doug-campbell",
         "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37463",
         "https://www.legis.iowa.gov/legislators/legislator?personID=37463"
@@ -1445,6 +1458,7 @@
       "sources": [
         "https://ballotpedia.org/Izaah_Knox",
         "https://en.wikipedia.org/wiki/Izaah_Knox",
+        "https://justfacts.votesmart.org/candidate/biography/203905/izaah-knox",
         "https://www.legis.iowa.gov/legislators/legislator?ga=90&personID=34010",
         "https://www.legis.iowa.gov/legislators/legislator?personID=34010",
         "https://www.legis.iowa.gov/legislators/senate",
@@ -1492,6 +1506,7 @@
         "https://ballotpedia.org/Jack_Whitver",
         "https://en.wikipedia.org/wiki/Jack_Whitver",
         "https://iowasenaterepublicans.com/senators/jack-whitver",
+        "https://justfacts.votesmart.org/candidate/biography/68976/jack-whitver",
         "https://www.legis.iowa.gov/legislators/legislator?ga=88&personID=9768",
         "https://www.legis.iowa.gov/legislators/legislator?ga=89&personID=9768",
         "https://www.legis.iowa.gov/legislators/legislator?ga=90&personID=9768",
@@ -1519,6 +1534,7 @@
       "sources": [
         "https://ballotpedia.org/Jacob_Bossman",
         "https://en.wikipedia.org/wiki/Jacob_Bossman",
+        "https://justfacts.votesmart.org/candidate/key-votes/168689/jacob-bossman",
         "https://www.legis.iowa.gov/legislators/house",
         "https://www.legis.iowa.gov/legislators/legislator?ga=88&personID=25497",
         "https://www.legis.iowa.gov/legislators/legislator?ga=89&personID=25497",
@@ -1599,6 +1615,7 @@
         "https://ballotpedia.org/Janice_Weiner",
         "https://en.wikipedia.org/wiki/Janice_Weiner",
         "https://iowasenatedemocrats.com/senator-janice-weiner",
+        "https://justfacts.votesmart.org/candidate/biography/180166/janice-weiner",
         "https://www.legis.iowa.gov/legislators/legislator?ga=90&personID=34011",
         "https://www.legis.iowa.gov/legislators/legislator?personID=34011",
         "https://www.legis.iowa.gov/legislators/senate",
@@ -1620,6 +1637,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Jason_Gearhart",
+        "https://en.wikipedia.org/wiki/Jason_Gearhart",
         "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37388",
         "https://www.legis.iowa.gov/legislators/legislator?personID=37388",
         "https://www.linkedin.com/in/jason-gearhart-4634381b7"
@@ -1743,6 +1761,7 @@
         "https://ballotpedia.org/Jeff_Taylor_(Iowa)",
         "https://en.wikipedia.org/wiki/Jeff_Taylor_(politician)",
         "https://iowasenaterepublicans.com/senators/jeff-taylor",
+        "https://justfacts.votesmart.org/candidate/biography/190900/jeff-taylor",
         "https://www.dordt.edu/people/jeff-taylor",
         "https://www.legis.iowa.gov/legislators/legislator?ga=89&personID=30544",
         "https://www.legis.iowa.gov/legislators/legislator?ga=90&personID=30544",
@@ -1788,6 +1807,7 @@
       "sources": [
         "https://ballotpedia.org/Jennifer_Smith_(Iowa)",
         "https://en.wikipedia.org/wiki/Jennifer_Smith_(Iowa_politician)",
+        "https://justfacts.votesmart.org/candidate/190943/jennifer-smith",
         "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37389",
         "https://www.legis.iowa.gov/legislators/legislator?personID=37389"
       ]
@@ -1836,7 +1856,8 @@
         "https://www.legis.iowa.gov/legislators/legislator?ga=89&personID=30546",
         "https://www.legis.iowa.gov/legislators/legislator?ga=90&personID=30546",
         "https://www.legis.iowa.gov/legislators/legislator?personID=30546",
-        "https://www.legis.iowa.gov/legislators/senate"
+        "https://www.legis.iowa.gov/legislators/senate",
+        "https://www.linkedin.com/in/jesse-green-96986b115"
       ]
     },
     {
@@ -1857,37 +1878,13 @@
       "sources": [
         "https://ballotpedia.org/John_H._Wills",
         "https://en.wikipedia.org/wiki/John_Wills_(Iowa_politician)",
+        "https://en.wikipedia.org/wiki/John_Wills_(politician)",
         "https://www.legis.iowa.gov/legislators/house",
         "https://www.legis.iowa.gov/legislators/legislator?ga=88&personID=13794",
         "https://www.legis.iowa.gov/legislators/legislator?ga=89&personID=13794",
         "https://www.legis.iowa.gov/legislators/legislator?ga=90&personID=13794",
         "https://www.legis.iowa.gov/legislators/legislator?personID=13794",
         "https://www.linkedin.com/in/john-wills-506a3451"
-      ]
-    },
-    {
-      "id": "ocd-person/7a97018b-eb0e-46cf-8bd8-26520ff0d1e0",
-      "name": "Jon Dunwell",
-      "state": "IA",
-      "chamber": "lower",
-      "district": "38",
-      "party": "Republican",
-      "email": "jon.dunwell@legis.iowa.gov",
-      "links": [
-        "https://iowahouserepublicans.nationbuilder.com/reps",
-        "https://mailchi.mp/6f5fef3ed848/untitled-page",
-        "https://www.legis.iowa.gov/legislators/legislator?ga=89&personID=32165",
-        "https://www.legis.iowa.gov/legislators/legislator?personID=32165"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Jon_Dunwell",
-        "https://en.wikipedia.org/wiki/Jon_Dunwell",
-        "https://justfacts.votesmart.org/candidate/biography/190976/jon-dunwell",
-        "https://www.legis.iowa.gov/legislators/house",
-        "https://www.legis.iowa.gov/legislators/legislator?ga=89&personID=32165",
-        "https://www.legis.iowa.gov/legislators/legislator?ga=90&personID=32165",
-        "https://www.legis.iowa.gov/legislators/legislator?personID=32165",
-        "https://www.linkedin.com/in/jon-dunwell-b5423447"
       ]
     },
     {
@@ -1954,33 +1951,6 @@
       ]
     },
     {
-      "id": "ocd-person/67f25420-8ea1-49d1-aa86-488136b5f9f5",
-      "name": "Julian Garrett",
-      "state": "IA",
-      "chamber": "upper",
-      "district": "11",
-      "party": "Republican",
-      "email": "julian.garrett@legis.iowa.gov",
-      "links": [
-        "https://www.iowasenaterepublicans.com/senators/julian-garrett/",
-        "https://www.iowasenaterepublicans.com/senators/julian.garrett/",
-        "https://www.legis.iowa.gov/legislators/legislator?ga=88&personID=9404",
-        "https://www.legis.iowa.gov/legislators/legislator?ga=89&personID=9404",
-        "https://www.legis.iowa.gov/legislators/legislator?personID=9404"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Julian_B._Garrett",
-        "https://en.wikipedia.org/wiki/Julian_Garrett",
-        "https://iowasenaterepublicans.com/senators/julian.garrett",
-        "https://justfacts.votesmart.org/candidate/biography/57126/julian-garrett",
-        "https://www.legis.iowa.gov/legislators/legislator?ga=88&personID=9404",
-        "https://www.legis.iowa.gov/legislators/legislator?ga=89&personID=9404",
-        "https://www.legis.iowa.gov/legislators/legislator?ga=90&personID=9404",
-        "https://www.legis.iowa.gov/legislators/legislator?personID=9404",
-        "https://www.legis.iowa.gov/legislators/senate"
-      ]
-    },
-    {
       "id": "ocd-person/ef7b8c3c-3cd0-4f95-8b4f-9e4daa061479",
       "name": "Kara Warme",
       "state": "IA",
@@ -1994,6 +1964,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Kara_Warme",
+        "https://en.wikipedia.org/wiki/Kara_Warme",
         "https://justfacts.votesmart.org/candidate/biography/215553/kara-warme",
         "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37462",
         "https://www.legis.iowa.gov/legislators/legislator?personID=37462",
@@ -2016,6 +1987,7 @@
       "sources": [
         "https://ballotpedia.org/Ken_Croken",
         "https://en.wikipedia.org/wiki/Ken_Croken",
+        "https://justfacts.votesmart.org/candidate/187399/ken-croken",
         "https://www.legis.iowa.gov/legislators/house",
         "https://www.legis.iowa.gov/legislators/legislator?ga=90&personID=33997",
         "https://www.legis.iowa.gov/legislators/legislator?personID=33997"
@@ -2039,6 +2011,7 @@
         "https://ballotpedia.org/Ken_Rozenboom",
         "https://en.wikipedia.org/wiki/Ken_Rozenboom",
         "https://iowasenaterepublicans.com/senators/ken-rozenboom",
+        "https://justfacts.votesmart.org/candidate/biography/134145/ken-rozenboom",
         "https://www.legis.iowa.gov/legislators/legislator?ga=88&personID=10731",
         "https://www.legis.iowa.gov/legislators/legislator?ga=89&personID=10731",
         "https://www.legis.iowa.gov/legislators/legislator?ga=90&personID=10731",
@@ -2168,7 +2141,6 @@
       "party": "Democratic",
       "email": "liz.bennett@legis.iowa.gov",
       "links": [
-        "https://eepurl.com/gXSfzr",
         "https://www.legis.iowa.gov/legislators/legislator?ga=88&personID=14806",
         "https://www.legis.iowa.gov/legislators/legislator?ga=89&personID=14806",
         "https://www.legis.iowa.gov/legislators/legislator?ga=90&personID=34000",
@@ -2223,7 +2195,6 @@
       "party": "Republican",
       "email": "mark.cisneros@legis.iowa.gov",
       "links": [
-        "https://gmail.us7.list-manage.com/subscribe?u=85fcfa7dcbbb7c52a233de778&id=e13efc9ee4",
         "https://iowahouserepublicans.nationbuilder.com/reps",
         "https://www.legis.iowa.gov/legislators/legislator?ga=89&personID=30656",
         "https://www.legis.iowa.gov/legislators/legislator?personID=30656"
@@ -2348,6 +2319,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Matt_Blake_(Iowa)",
+        "https://en.wikipedia.org/wiki/Matt_Blake_(politician)",
         "https://www.dickinsonbradshaw.com/attorney-profiles/matthew-d-blake",
         "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37460",
         "https://www.legis.iowa.gov/legislators/legislator?personID=37460",
@@ -2396,6 +2368,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Matthew_Rinker",
+        "https://ballotpedia.org/Matthew_Rinker_(Iowa)",
         "https://en.wikipedia.org/wiki/Matthew_Rinker",
         "https://www.legis.iowa.gov/legislators/house",
         "https://www.legis.iowa.gov/legislators/legislator?ga=90&personID=33998",
@@ -2543,6 +2516,7 @@
       "sources": [
         "https://ballotpedia.org/Mike_Pike",
         "https://en.wikipedia.org/wiki/Mike_Pike",
+        "https://justfacts.votesmart.org/candidate/biography/215546/mike-pike",
         "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37458",
         "https://www.legis.iowa.gov/legislators/legislator?personID=37458"
       ]
@@ -2595,7 +2569,6 @@
       "party": "Democratic",
       "email": "molly.donahue@legis.iowa.gov",
       "links": [
-        "https://eepurl.com/gXN_ff",
         "https://www.legis.iowa.gov/legislators/legislator?ga=88&personID=27031",
         "https://www.legis.iowa.gov/legislators/legislator?ga=89&personID=27031",
         "https://www.legis.iowa.gov/legislators/legislator?ga=90&personID=27031",
@@ -2676,7 +2649,6 @@
       "party": "Republican",
       "email": "pat.grassley@legis.iowa.gov",
       "links": [
-        "https://iowahouserepublicans.com/members/pat-grassley",
         "https://iowahouserepublicans.nationbuilder.com/Grassley",
         "https://iowahouserepublicans.nationbuilder.com/reps",
         "https://mailchi.mp/78e98d00d91a/sign-up-for-my-newsletter",
@@ -2867,6 +2839,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Ryan_Weldon",
+        "https://en.wikipedia.org/wiki/Ryan_Weldon",
         "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37382",
         "https://www.legis.iowa.gov/legislators/legislator?personID=37382",
         "https://www.linkedin.com/in/ryan-weldon-b90b0b7"
@@ -2962,6 +2935,7 @@
         "https://ballotpedia.org/Sarah_Garriott",
         "https://en.wikipedia.org/wiki/Sarah_Trone_Garriott",
         "https://iowasenatedemocrats.com/senator-sarah-trone-garriott",
+        "https://justfacts.votesmart.org/candidate/biography/190923/sarah-trone-garriott",
         "https://www.legis.iowa.gov/legislators/legislator?ga=89&personID=30551",
         "https://www.legis.iowa.gov/legislators/legislator?ga=90&personID=30551",
         "https://www.legis.iowa.gov/legislators/legislator?personID=30551",
@@ -3003,7 +2977,6 @@
       "party": "Democratic",
       "email": "sean.bagniewski@legis.iowa.gov",
       "links": [
-        "https://eepurl.com/ihfkvX",
         "https://eepurl.com/ihS4LT",
         "https://www.legis.iowa.gov/legislators/legislator?ga=90&personID=33975",
         "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=33975",
@@ -3084,6 +3057,7 @@
       "sources": [
         "https://ballotpedia.org/Skyler_Wheeler",
         "https://en.wikipedia.org/wiki/Skyler_Wheeler",
+        "https://justfacts.votesmart.org/candidate/168685/skyler-wheeler",
         "https://www.legis.iowa.gov/legislators/house",
         "https://www.legis.iowa.gov/legislators/legislator?ga=88&personID=18040",
         "https://www.legis.iowa.gov/legislators/legislator?ga=89&personID=18040",
@@ -3163,7 +3137,8 @@
         "https://www.legis.iowa.gov/legislators/house",
         "https://www.legis.iowa.gov/legislators/legislator?ga=90&personID=27618",
         "https://www.legis.iowa.gov/legislators/legislator?personID=27618",
-        "https://www.linkedin.com/in/rep-elect-taylor-collins-mpa-4234bb126"
+        "https://www.linkedin.com/in/rep-elect-taylor-collins-mpa-4234bb126",
+        "https://www.linkedin.com/in/rep-taylor-collins-mba-mpa"
       ]
     },
     {
@@ -3361,6 +3336,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Thomas_Townsend",
+        "https://en.wikipedia.org/wiki/Thomas_Townsend_(Iowa_politician)",
         "https://justfacts.votesmart.org/candidate/biography/215558/thomas-townsend",
         "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37465",
         "https://www.legis.iowa.gov/legislators/legislator?personID=37465",
@@ -3414,6 +3390,7 @@
         "https://ballotpedia.org/Tracy_Ehlert",
         "https://en.wikipedia.org/wiki/Tracy_Ehlert",
         "https://justfacts.votesmart.org/candidate/biography/180257/tracy-ehlert",
+        "https://sites.google.com/site/portfoliooftracyaehlert/home",
         "https://www.legis.iowa.gov/legislators/house",
         "https://www.legis.iowa.gov/legislators/legislator?ga=88&personID=27032",
         "https://www.legis.iowa.gov/legislators/legislator?ga=89&personID=27032",

@@ -3,7 +3,7 @@
   "name": "Montana",
   "sourceUrl": "https://data.openstates.org/people/current/mt.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
   "count": 150,
   "upperCount": 50,
   "lowerCount": 100,
@@ -97,6 +97,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Anthony_Nicastro",
+        "https://en.wikipedia.org/wiki/Anthony_Nicastro",
         "https://legislators.legmt.gov/#/legislator/200",
         "https://www.legmt.gov/legislators/1411",
         "https://www.linkedin.com/in/anthony-nicastro-15a7804"
@@ -238,7 +239,6 @@
       "links": [
         "https://leg.mt.gov/legislator-information/roster/individual/7618",
         "https://legislators.legmt.gov/#/legislator/83",
-        "https://mtgop.org/leaders/brad-barker/",
         "https://www.legmt.gov/legislators/1300/"
       ],
       "sources": [
@@ -958,7 +958,6 @@
       "party": "Democratic",
       "email": "emma.kc@legmt.gov",
       "links": [
-        "https://leg.mt.gov/legislator-information/roster/individual/5007",
         "https://leg.mt.gov/legislator-information/roster/individual/5108",
         "https://leg.mt.gov/legislator-information/roster/individual/6860",
         "https://leg.mt.gov/legislator-information/roster/individual/7541",
@@ -986,8 +985,6 @@
       "district": "28",
       "party": "Republican",
       "email": "eric.albus@legmt.gov",
-      "phone": "406-648-7494",
-      "districtPhone": "406-648-7494",
       "links": [
         "https://legislators.legmt.gov/#/legislator/186",
         "https://www.legmt.gov/legislators/1293/"
@@ -1079,6 +1076,8 @@
       "party": "Republican",
       "email": "forrest.mandeville@legmt.gov",
       "links": [
+        "https://leg.mt.gov/legislator-information/roster/individual/4799",
+        "https://leg.mt.gov/legislator-information/roster/individual/5116",
         "https://leg.mt.gov/legislator-information/roster/individual/7635",
         "https://legislators.legmt.gov/#/legislator/29",
         "https://www.legmt.gov/legislators/1263/"
@@ -1087,15 +1086,19 @@
         "https://ballotpedia.org/Forrest_Mandeville",
         "https://en.wikipedia.org/wiki/Forrest_Mandeville",
         "https://justfacts.votesmart.org/candidate/biography/149244/forrest-mandeville",
+        "https://leg.mt.gov/legislator-information/?session_select=111",
+        "https://leg.mt.gov/legislator-information/?session_select=113",
+        "https://leg.mt.gov/legislator-information/roster/individual/5116",
         "https://leg.mt.gov/legislator-information/roster/individual/7635",
         "https://legislators.legmt.gov/#/legislator/29",
         "https://www.legmt.gov/legislators/1263",
+        "https://www.linkedin.com/in/forrest-mandeville-1748793",
         "https://www.linkedin.com/in/forrest-mandeville-aicp-1748793"
       ]
     },
     {
       "id": "ocd-person/e9b6d4cf-9585-4cc4-8802-598065431e0e",
-      "name": "Frank Smith",
+      "name": "Frank J. Smith",
       "state": "MT",
       "chamber": "lower",
       "district": "31",
@@ -1584,7 +1587,8 @@
         "https://leg.mt.gov/legislator-information/roster/individual/7601",
         "https://legislators.legmt.gov/#/legislator/28",
         "https://www.legmt.gov/legislators/1254",
-        "https://www.linkedin.com/in/jeremy-trebas-0a999612"
+        "https://www.linkedin.com/in/jeremy-trebas-0a999612",
+        "https://www.linkedin.com/in/jeremy-trebas-cpa-0a999612"
       ]
     },
     {
@@ -2495,7 +2499,8 @@
         "https://leg.mt.gov/legislator-information/roster/individual/7642",
         "https://legislators.legmt.gov/#/legislator/116",
         "https://www.legmt.gov/legislators/1429",
-        "https://www.linkedin.com/in/melissa-romano-b79a1579"
+        "https://www.linkedin.com/in/melissa-romano-b79a1579",
+        "https://www.linkedin.com/in/melissa-romano-nbct-b79a1579"
       ]
     },
     {
@@ -3429,12 +3434,14 @@
       "party": "Republican",
       "email": "tony.tezak@legmt.gov",
       "links": [
+        "https://legislators.legmt.gov/#/legislator/155",
         "https://legislators.legmt.gov/#/legislator/1606",
         "https://www.legmt.gov/legislators/1277/"
       ],
       "sources": [
         "https://ballotpedia.org/Tony_Tezak",
         "https://en.wikipedia.org/wiki/Tony_Tezak",
+        "https://legislators.legmt.gov/#/legislator/155",
         "https://legislators.legmt.gov/#/legislator/1606",
         "https://www.legmt.gov/legislators/1277"
       ]

@@ -3,14 +3,14 @@
   "name": "Arizona",
   "sourceUrl": "https://data.openstates.org/people/current/az.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
   "count": 90,
   "upperCount": 30,
   "lowerCount": 60,
   "legislators": [
     {
       "id": "ocd-person/c6a181c7-b58e-4c2a-aa2d-9ca31fc6548f",
-      "name": "Aaron Marquez",
+      "name": "Aaron Márquez",
       "state": "AZ",
       "chamber": "lower",
       "district": "5",
@@ -21,6 +21,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/Aaron_Marquez",
+        "https://en.wikipedia.org/wiki/Aaron_M%C3%A1rquez",
+        "https://justfacts.votesmart.org/candidate/biography/153823/aaron-marquez",
         "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2355",
         "https://www.linkedin.com/in/aaronmarquez"
       ]
@@ -248,12 +250,15 @@
       "links": [
         "https://www.azleg.gov/senate-member/?legislature=56&legislator=2138",
         "https://www.azleg.gov/senate-member/?legislature=57&legislator=2392",
+        "https://www.azleg.gov/Senate/Senate-member/?legislature=53&session=119&legislator=1800",
         "https://www.azleg.gov/Senate/Senate-member/?legislature=56&session=127&legislator=2138",
         "https://www.azleg.gov/Senate/Senate-member/?legislature=56&session=128&legislator=2138"
       ],
       "sources": [
         "https://ballotpedia.org/Catherine_Miranda",
         "https://en.wikipedia.org/wiki/Catherine_Miranda",
+        "https://justfacts.votesmart.org/candidate/biography/123736/catherine-miranda",
+        "https://www.azleg.gov/MemberRoster/?body=S",
         "https://www.azleg.gov/memberroster/?body=S",
         "https://www.azleg.gov/senate-member/?legislature=56&legislator=2138",
         "https://www.azleg.gov/senate-member/?legislature=57&legislator=2392",
@@ -297,6 +302,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/Chris_Lopez_(Arizona)",
+        "https://en.wikipedia.org/wiki/Chris_Lopez",
+        "https://justfacts.votesmart.org/candidate/biography/216893/chris-lopez",
         "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2364"
       ]
     },
@@ -318,6 +325,7 @@
       "sources": [
         "https://ballotpedia.org/Christopher_Mathis",
         "https://en.wikipedia.org/wiki/Christopher_Mathis",
+        "https://justfacts.votesmart.org/candidate/biography/200881/christopher-mathis",
         "https://www.azleg.gov/house-member/?legislature=55&session=123&legislator=2103",
         "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2322",
         "https://www.azleg.gov/memberroster/?body=H",
@@ -338,6 +346,7 @@
       "sources": [
         "https://ballotpedia.org/Cody_Reim",
         "https://en.wikipedia.org/wiki/Cody_Reim",
+        "https://justfacts.votesmart.org/candidate/biography/239864/cody-reim",
         "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2417",
         "https://www.linkedin.com/in/cody-r-224540115"
       ]
@@ -358,6 +367,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/Consuelo_Hernandez",
+        "https://en.wikipedia.org/wiki/Consuelo_Hernandez_(politician)",
+        "https://justfacts.votesmart.org/candidate/biography/205621/consuelo-hernandez",
         "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2169",
         "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2313",
         "https://www.azleg.gov/memberroster/?body=H",
@@ -399,16 +410,22 @@
       "links": [
         "https://www.azleg.gov/senate-member/?legislature=55&legislator=1968",
         "https://www.azleg.gov/senate-member/?legislature=57&legislator=2382",
+        "https://www.azleg.gov/Senate/Senate-member/?legislature=54&session=122&legislator=1930",
+        "https://www.azleg.gov/Senate/Senate-member/?legislature=55&session=123&legislator=1968",
+        "https://www.azleg.gov/Senate/Senate-member/?legislature=55&session=125&legislator=1968",
         "https://www.azleg.gov/Senate/Senate-member/?legislature=56&session=127&legislator=2127",
         "https://www.azleg.gov/Senate/Senate-member/?legislature=56&session=128&legislator=2127"
       ],
       "sources": [
         "https://ballotpedia.org/David_Gowan",
+        "https://en.wikipedia.org/wiki/David_Gowan",
         "https://en.wikipedia.org/wiki/David_Gowan_(politician)",
         "https://justfacts.votesmart.org/candidate/biography/28241/david-gowan-sr",
+        "https://www.azleg.gov/MemberRoster/?body=S",
         "https://www.azleg.gov/memberroster/?body=S",
         "https://www.azleg.gov/senate-member/?legislature=55&legislator=1968",
         "https://www.azleg.gov/senate-member/?legislature=57&legislator=2382",
+        "https://www.linkedin.com/in/david-gowan-0a177333",
         "https://www.linkedin.com/in/david-gowan-912b2518"
       ]
     },
@@ -466,7 +483,9 @@
       ],
       "sources": [
         "https://ballotpedia.org/Denise_Epstein",
+        "https://ballotpedia.org/Mitzi_Epstein",
         "https://en.wikipedia.org/wiki/Denise_Epstein",
+        "https://en.wikipedia.org/wiki/Mitzi_Epstein",
         "https://justfacts.votesmart.org/candidate/biography/153884/mitzi-epstein",
         "https://www.azleg.gov/MemberRoster/?body=H",
         "https://www.azleg.gov/memberroster/?body=H",
@@ -491,6 +510,7 @@
       "sources": [
         "https://ballotpedia.org/Elda_Luna-N%C3%A1jera",
         "https://en.wikipedia.org/wiki/Elda_Luna-N%C3%A1jera",
+        "https://justfacts.votesmart.org/candidate/biography/214999/elda-luna-najera",
         "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2281",
         "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2349"
       ]
@@ -512,6 +532,7 @@
       "sources": [
         "https://ballotpedia.org/Eva_Diaz",
         "https://en.wikipedia.org/wiki/Eva_Diaz_(Arizona_politician)",
+        "https://justfacts.votesmart.org/candidate/biography/210928/eva-diaz",
         "https://www.azleg.gov/memberroster/?body=S",
         "https://www.azleg.gov/senate-member/?legislature=56&legislator=2121",
         "https://www.azleg.gov/senate-member/?legislature=57&legislator=2376"
@@ -536,6 +557,7 @@
         "https://ballotpedia.org/Flavio_Bravo",
         "https://en.wikipedia.org/wiki/Flavio_Bravo",
         "https://justfacts.votesmart.org/candidate/biography/205633/flavio-bravo",
+        "https://nhcsl.org/members/biography/sen_flavio_bravo",
         "https://www.azleg.gov/memberroster/?body=H",
         "https://www.azleg.gov/memberroster/?body=S",
         "https://www.azleg.gov/senate-member/?legislature=56&legislator=2271",
@@ -663,6 +685,7 @@
       "sources": [
         "https://ballotpedia.org/James_Taylor_(Arizona)",
         "https://en.wikipedia.org/wiki/James_Taylor_(Arizona_politician)",
+        "https://justfacts.votesmart.org/candidate/biography/219503/james-taylor",
         "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2370"
       ]
     },
@@ -780,9 +803,12 @@
       ],
       "sources": [
         "https://ballotpedia.org/John_Gillette",
+        "https://en.wikipedia.org/wiki/John_Gillette",
+        "https://justfacts.votesmart.org/candidate/biography/205641/john-gillette",
         "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2161",
         "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2306",
-        "https://www.azleg.gov/memberroster/?body=H"
+        "https://www.azleg.gov/memberroster/?body=H",
+        "https://www.linkedin.com/in/john-gillette-2b7314237"
       ]
     },
     {
@@ -867,12 +893,16 @@
       "party": "Republican",
       "email": "jolson@azleg.gov",
       "links": [
-        "https://www.azleg.gov/house-member/?legislature=57&legislator=2359"
+        "https://www.azleg.gov/house-member/?legislature=57&legislator=2359",
+        "https://www.azleg.gov/MembersPage.asp?Member_ID=78&Legislature=52&Session_ID=115"
       ],
       "sources": [
         "https://ballotpedia.org/Justin_Olson",
+        "https://ballotpedia.org/Justin_Olson_(Arizona)",
         "https://en.wikipedia.org/wiki/Justin_Olson",
+        "https://justfacts.votesmart.org/candidate/biography/123766/justin-olson",
         "https://www.azleg.gov/house-member/?legislature=57&legislator=2359",
+        "https://www.azleg.gov/MemberRoster.asp?Session_ID=115&body=H",
         "https://www.linkedin.com/in/justin-olson-3938585a"
       ]
     },
@@ -895,6 +925,7 @@
       "sources": [
         "https://ballotpedia.org/Justin_Wilmeth",
         "https://en.wikipedia.org/wiki/Justin_Wilmeth",
+        "https://justfacts.votesmart.org/candidate/biography/192543/justin-wilmeth",
         "https://www.azleg.gov/house-member/?legislature=55&legislator=2068",
         "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2342",
         "https://www.azleg.gov/MemberRoster/?body=H",
@@ -943,6 +974,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/Kevin_Volk",
+        "https://en.wikipedia.org/wiki/Kevin_Volk",
+        "https://justfacts.votesmart.org/candidate/biography/216894/kevin-volk",
         "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2365",
         "https://www.linkedin.com/in/kevinvolk"
       ]
@@ -980,6 +1013,7 @@
       "sources": [
         "https://ballotpedia.org/Kiana_Sears",
         "https://en.wikipedia.org/wiki/Kiana_Sears",
+        "https://justfacts.votesmart.org/candidate/biography/222460/kiana-sears",
         "https://www.azleg.gov/senate-member/?legislature=57&legislator=2415",
         "https://www.linkedin.com/in/kiana-maria-sears"
       ]
@@ -1039,6 +1073,9 @@
       "links": [
         "https://www.azleg.gov/senate-member/?legislature=55&legislator=1978",
         "https://www.azleg.gov/senate-member/?legislature=57&legislator=2371",
+        "https://www.azleg.gov/Senate/Senate-member/?legislature=54&session=122&legislator=1940",
+        "https://www.azleg.gov/Senate/Senate-member/?legislature=55&session=123&legislator=1978",
+        "https://www.azleg.gov/Senate/Senate-member/?legislature=55&session=125&legislator=1978",
         "https://www.azleg.gov/Senate/Senate-member/?legislature=56&session=127&legislator=2116",
         "https://www.azleg.gov/Senate/Senate-member/?legislature=56&session=128&legislator=2116"
       ],
@@ -1046,6 +1083,7 @@
         "https://ballotpedia.org/Lela_Alston",
         "https://en.wikipedia.org/wiki/Lela_Alston",
         "https://justfacts.votesmart.org/candidate/biography/123722/lela-alston",
+        "https://www.azleg.gov/MemberRoster/?body=S",
         "https://www.azleg.gov/memberroster/?body=S",
         "https://www.azleg.gov/senate-member/?legislature=55&legislator=1978",
         "https://www.azleg.gov/senate-member/?legislature=57&legislator=2371"
@@ -1194,6 +1232,7 @@
       "sources": [
         "https://ballotpedia.org/Lydia_Hernandez",
         "https://en.wikipedia.org/wiki/Lydia_Hernandez",
+        "https://justfacts.votesmart.org/candidate/biography/123714/lydia-hernandez",
         "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2170",
         "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2314",
         "https://www.azleg.gov/memberroster/?body=H",
@@ -1287,6 +1326,7 @@
       "sources": [
         "https://ballotpedia.org/Matt_Gress",
         "https://en.wikipedia.org/wiki/Matt_Gress",
+        "https://justfacts.votesmart.org/candidate/biography/205578/matt-gress",
         "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2163",
         "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2308",
         "https://www.azleg.gov/memberroster/?body=H",
@@ -1328,6 +1368,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/Michael_Way",
+        "https://en.wikipedia.org/wiki/Michael_Way_(politician)",
+        "https://justfacts.votesmart.org/candidate/biography/216890/michael-way",
         "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2363",
         "https://www.linkedin.com/in/michael-way-783066a1"
       ]
@@ -1349,6 +1391,7 @@
       "sources": [
         "https://ballotpedia.org/Michele_Pena",
         "https://en.wikipedia.org/wiki/Michele_Pena",
+        "https://justfacts.votesmart.org/candidate/biography/210264/michele-pena",
         "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2189",
         "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2331",
         "https://www.azleg.gov/memberroster/?body=H"
@@ -1444,6 +1487,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/Nick_Kupper",
+        "https://en.wikipedia.org/wiki/Nick_Kupper",
+        "https://justfacts.votesmart.org/candidate/biography/216912/nickolas-kupper",
         "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2367",
         "https://www.legistorm.com/bo.php/core_person/edit/core_person_id/517293",
         "https://www.linkedin.com/in/nick-kupper"
@@ -1515,7 +1560,8 @@
         "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2157",
         "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2302",
         "https://www.azleg.gov/memberroster/?body=H",
-        "https://www.linkedin.com/in/patty-contreras-71ba62178"
+        "https://www.linkedin.com/in/patty-contreras-71ba62178",
+        "https://www.linkedin.com/in/patty-contreras-for-az"
       ]
     },
     {
@@ -1643,8 +1689,11 @@
       "party": "Democratic",
       "email": "rgabaldon@azleg.gov",
       "links": [
+        "https://www.azleg.gov/House/House-member/?legislature=54&session=122&legislator=1867",
         "https://www.azleg.gov/senate-member/?legislature=55&legislator=1956",
         "https://www.azleg.gov/senate-member/?legislature=57&legislator=2380",
+        "https://www.azleg.gov/Senate/Senate-member/?legislature=55&session=123&legislator=1956",
+        "https://www.azleg.gov/Senate/Senate-member/?legislature=55&session=125&legislator=1956",
         "https://www.azleg.gov/Senate/Senate-member/?legislature=56&session=127&legislator=2125",
         "https://www.azleg.gov/Senate/Senate-member/?legislature=56&session=128&legislator=2125"
       ],
@@ -1652,6 +1701,8 @@
         "https://ballotpedia.org/Rosanna_Gabaldon",
         "https://en.wikipedia.org/wiki/Rosanna_Gabald%C3%B3n",
         "https://justfacts.votesmart.org/candidate/biography/141336/rosanna-gabaldon",
+        "https://www.azleg.gov/MemberRoster/?body=H",
+        "https://www.azleg.gov/MemberRoster/?body=S",
         "https://www.azleg.gov/memberroster/?body=S",
         "https://www.azleg.gov/senate-member/?legislature=55&legislator=1956",
         "https://www.azleg.gov/senate-member/?legislature=57&legislator=2380",
@@ -1697,13 +1748,16 @@
       "email": "sliguori@azleg.gov",
       "links": [
         "https://www.azleg.gov/house-member/?legislature=56&session=128&legislator=2279",
-        "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2347"
+        "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2347",
+        "https://www.azleg.gov/House/House-member/?legislature=55&session=125&legislator=2090"
       ],
       "sources": [
         "https://ballotpedia.org/Sarah_Liguori",
         "https://en.wikipedia.org/wiki/Sarah_Liguori",
+        "https://justfacts.votesmart.org/candidate/biography/200339/sarah-liguori",
         "https://www.azleg.gov/house-member/?legislature=56&session=128&legislator=2279",
         "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2347",
+        "https://www.azleg.gov/memberroster/?body=H",
         "https://www.linkedin.com/in/sarah-liguori-b1aa58b"
       ]
     },
@@ -1764,6 +1818,9 @@
       "party": "Republican",
       "email": "sbolick@azleg.gov",
       "links": [
+        "https://www.azleg.gov/House/House-member/?legislature=54&session=122&legislator=1905",
+        "https://www.azleg.gov/House/House-member/?legislature=55&session=123&legislator=2045",
+        "https://www.azleg.gov/House/House-member/?legislature=55&session=125&legislator=2045",
         "https://www.azleg.gov/senate-member/?legislature=56&legislator=2273",
         "https://www.azleg.gov/senate-member/?legislature=57&legislator=2400",
         "https://www.azleg.gov/Senate/Senate-member/?legislature=56&session=128&legislator=2273"
@@ -1772,9 +1829,12 @@
         "https://ballotpedia.org/Shawnna_Bolick",
         "https://en.wikipedia.org/wiki/Shawnna_Bolick",
         "https://justfacts.votesmart.org/candidate/biography/123699/shawnna-bolick",
+        "https://www.azleg.gov/MemberRoster/?body=H",
+        "https://www.azleg.gov/memberroster/?body=H",
         "https://www.azleg.gov/memberroster/?body=S",
         "https://www.azleg.gov/senate-member/?legislature=56&legislator=2273",
-        "https://www.azleg.gov/senate-member/?legislature=57&legislator=2400"
+        "https://www.azleg.gov/senate-member/?legislature=57&legislator=2400",
+        "https://www.linkedin.com/in/sbolick"
       ]
     },
     {
@@ -1794,6 +1854,7 @@
       "sources": [
         "https://ballotpedia.org/Anastasia_Travers",
         "https://en.wikipedia.org/wiki/Stacey_Travers",
+        "https://justfacts.votesmart.org/candidate/biography/205596/stacey-travers",
         "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2203",
         "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2340",
         "https://www.azleg.gov/memberroster/?body=H",
@@ -1844,6 +1905,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/Stephanie_Simacek",
+        "https://en.wikipedia.org/wiki/Stephanie_Simacek",
+        "https://justfacts.votesmart.org/candidate/biography/216814/stephanie-simacek",
         "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2353"
       ]
     },
@@ -1866,6 +1929,7 @@
       "sources": [
         "https://ballotpedia.org/Steve_B._Montenegro",
         "https://en.wikipedia.org/wiki/Steve_Montenegro",
+        "https://justfacts.votesmart.org/candidate/biography/106507/steve-montenegro",
         "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2183",
         "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2325",
         "https://www.azleg.gov/MemberRoster.asp?Session_ID=115&body=H",
@@ -1958,6 +2022,8 @@
       "email": "tshope@azleg.gov",
       "links": [
         "https://www.azleg.gov/House/House-member/?legislature=54&session=122&legislator=1871",
+        "https://www.azleg.gov/MembersPage.asp?Member_ID=36&Legislature=52&Session_ID=115",
+        "https://www.azleg.gov/MembersPage.asp?Member_ID=81&Legislature=51&Session_ID=110",
         "https://www.azleg.gov/senate-member/?legislature=56&legislator=2142",
         "https://www.azleg.gov/senate-member/?legislature=57&legislator=2396",
         "https://www.azleg.gov/Senate/Senate-member/?legislature=55&session=123&legislator=1962",
@@ -1970,6 +2036,8 @@
         "https://ballotpedia.org/T.J._Shope",
         "https://en.wikipedia.org/wiki/T._J._Shope",
         "https://justfacts.votesmart.org/candidate/biography/141366/tj-shope",
+        "https://www.azleg.gov/MemberRoster.asp?Session_ID=110&body=H",
+        "https://www.azleg.gov/MemberRoster.asp?Session_ID=115&body=H",
         "https://www.azleg.gov/MemberRoster/?body=H",
         "https://www.azleg.gov/MemberRoster/?body=S",
         "https://www.azleg.gov/memberroster/?body=S",
@@ -2079,8 +2147,11 @@
       "party": "Republican",
       "email": "wpetersen@azleg.gov",
       "links": [
+        "https://www.azleg.gov/House/House-member/?legislature=54&session=122&legislator=1914",
         "https://www.azleg.gov/senate-member/?legislature=55&legislator=1966",
         "https://www.azleg.gov/senate-member/?legislature=57&legislator=2393",
+        "https://www.azleg.gov/Senate/Senate-member/?legislature=55&session=123&legislator=1966",
+        "https://www.azleg.gov/Senate/Senate-member/?legislature=55&session=125&legislator=1966",
         "https://www.azleg.gov/Senate/Senate-member/?legislature=56&session=127&legislator=2139",
         "https://www.azleg.gov/Senate/Senate-member/?legislature=56&session=128&legislator=2139"
       ],
@@ -2088,10 +2159,13 @@
         "https://ballotpedia.org/Warren_Petersen",
         "https://en.wikipedia.org/wiki/Warren_Petersen",
         "https://justfacts.votesmart.org/candidate/biography/141381/warren-petersen",
+        "https://www.azleg.gov/MemberRoster/?body=H",
+        "https://www.azleg.gov/MemberRoster/?body=S",
         "https://www.azleg.gov/memberroster/?body=S",
         "https://www.azleg.gov/senate-member/?legislature=55&legislator=1966",
         "https://www.azleg.gov/senate-member/?legislature=57&legislator=2393",
-        "https://www.linkedin.com/in/warren-petersen-68487425"
+        "https://www.linkedin.com/in/warren-petersen-68487425",
+        "https://www.linkedin.com/in/warrenpetersen4az"
       ]
     },
     {

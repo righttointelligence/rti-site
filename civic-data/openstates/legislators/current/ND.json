@@ -3,10 +3,10 @@
   "name": "North Dakota",
   "sourceUrl": "https://data.openstates.org/people/current/nd.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
-  "count": 140,
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
+  "count": 141,
   "upperCount": 47,
-  "lowerCount": 93,
+  "lowerCount": 94,
   "legislators": [
     {
       "id": "ocd-person/3735ca02-1a6a-4f2f-b13b-1a5118d78ae2",
@@ -15,8 +15,13 @@
       "chamber": "lower",
       "district": "11",
       "party": "Democratic",
-      "links": [],
+      "email": "agoldwyn@ndlegis.gov",
+      "links": [
+        "https://ndlegis.gov/biography/adam-goldwyn"
+      ],
       "sources": [
+        "https://ballotpedia.org/Adam_Goldwyn",
+        "https://ndlegis.gov/biography/adam-goldwyn",
         "https://sites.google.com/view/adamgoldwyn/home",
         "https://www.linkedin.com/in/adam-goldwyn-a66b09291"
       ]
@@ -372,6 +377,7 @@
         "https://www.linkedin.com/in/brandy-pyle-6799494b",
         "https://www.ndlegis.gov/assembly/68-2023/regular/members?combine=&field_legis_chamber_target_id=All&field_legis_district_target_id=All&field_legislator_party_target_id=All&page=6",
         "https://www.ndlegis.gov/assembly/68-2023/regular/members?page=6",
+        "https://www.ndlegis.gov/biography/brandy-l-pyle",
         "https://www.ndlegis.gov/biography/brandy-pyle"
       ]
     },
@@ -667,6 +673,8 @@
         "https://ndlegis.gov/biography/dave-rustebakke"
       ],
       "sources": [
+        "https://ballotpedia.org/Dave_Rustebakke",
+        "https://en.wikipedia.org/wiki/Dave_Rustebakke",
         "https://ndlegis.gov/biography/dave-rustebakke"
       ]
     },
@@ -842,7 +850,8 @@
       "sources": [
         "https://ballotpedia.org/Dennis_Nehring",
         "https://en.wikipedia.org/wiki/Dennis_Nehring",
-        "https://ndlegis.gov/biography/dennis-nehring"
+        "https://ndlegis.gov/biography/dennis-nehring",
+        "https://www.linkedin.com/in/dennis-nehring-0187b871"
       ]
     },
     {
@@ -1192,6 +1201,7 @@
         "https://www.linkedin.com/in/eric-murphy-8470b746",
         "https://www.ndlegis.gov/assembly/68-2023/regular/members?combine=&field_legis_chamber_target_id=All&field_legis_district_target_id=All&field_legislator_party_target_id=All&page=5",
         "https://www.ndlegis.gov/assembly/68-2023/regular/members?page=5",
+        "https://www.ndlegis.gov/biography/eric-j-murphy",
         "https://www.ndlegis.gov/biography/eric-james-murphy"
       ]
     },
@@ -1267,7 +1277,8 @@
         "https://www.linkedin.com/in/greg-stemen-5a59027",
         "https://www.ndlegis.gov/assembly/68-2023/regular/members?combine=&field_legis_chamber_target_id=All&field_legis_district_target_id=All&field_legislator_party_target_id=All&page=7",
         "https://www.ndlegis.gov/assembly/68-2023/regular/members?page=7",
-        "https://www.ndlegis.gov/biography/greg-stemen"
+        "https://www.ndlegis.gov/biography/greg-stemen",
+        "https://www.ndlegis.gov/biography/gregory-stemen"
       ]
     },
     {
@@ -1298,6 +1309,25 @@
         "https://www.ndlegis.gov/assembly/68-2023/regular/members?page=1",
         "https://www.ndlegis.gov/biography/gretchen-dobervich",
         "https://www.ndsu.edu/centers/american_indian_health/staff/gretchen_dobervich"
+      ]
+    },
+    {
+      "id": "ocd-person/b6b20b68-a6e2-4d3a-abf1-84a019c197d9",
+      "name": "Jamie Selzler",
+      "state": "ND",
+      "chamber": "upper",
+      "district": "44",
+      "party": "Democratic",
+      "email": "jselzler@ndlegis.gov",
+      "links": [
+        "https://ndlegis.gov/biography/jamie-selzler"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Jamie_Selzler",
+        "https://en.wikipedia.org/wiki/Jamie_Selzler",
+        "https://jamieselzler.com",
+        "https://ndlegis.gov/biography/jamie-selzler",
+        "https://www.linkedin.com/in/jamieselzler"
       ]
     },
     {
@@ -1451,7 +1481,8 @@
         "https://www.linkedin.com/in/jeff-hoverson-39804114",
         "https://www.ndlegis.gov/assembly/68-2023/regular/members?combine=&field_legis_chamber_target_id=All&field_legis_district_target_id=All&field_legislator_party_target_id=All&page=3",
         "https://www.ndlegis.gov/assembly/68-2023/regular/members?page=3",
-        "https://www.ndlegis.gov/biography/jeff-a-hoverson"
+        "https://www.ndlegis.gov/biography/jeff-a-hoverson",
+        "https://www.ndlegis.gov/biography/jeff-hoverson"
       ]
     },
     {
@@ -1630,6 +1661,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Jon_Nelson",
+        "https://ballotpedia.org/Jon_Nelson_(North_Dakota)",
         "https://en.wikipedia.org/wiki/Jon_Nelson_(politician)",
         "https://justfacts.votesmart.org/candidate/biography/11341/jon-nelson",
         "https://ndlegis.gov/biography/jon-o-nelson",
@@ -1724,35 +1756,6 @@
         "https://en.wikipedia.org/wiki/Jose_L._Castaneda",
         "https://ndlegis.gov/biography/jose-l-castaneda",
         "https://www.linkedin.com/in/jose-castaneda-a660a312a"
-      ]
-    },
-    {
-      "id": "ocd-person/50d67a3d-7267-4f21-93af-6827c45077f0",
-      "name": "Josh Boschee",
-      "state": "ND",
-      "chamber": "upper",
-      "district": "44",
-      "party": "Democratic",
-      "email": "jboschee@ndlegis.gov",
-      "links": [
-        "https://ndlegis.gov/biography/josh-boschee",
-        "https://www.legis.nd.gov/assembly/65-2017/members/house/representative-joshua-a-boschee",
-        "https://www.legis.nd.gov/assembly/66-2019/members/house/representative-josh-boschee",
-        "https://www.legis.nd.gov/assembly/67-2021/members/house/representative-joshua-a-boschee",
-        "https://www.ndlegis.gov/biography/josh-boschee"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Joshua_Boschee",
-        "https://en.wikipedia.org/wiki/Joshua_Boschee",
-        "https://justfacts.votesmart.org/candidate/biography/139387/joshua-boschee",
-        "https://ndlegis.gov/biography/josh-boschee",
-        "https://www.legis.nd.gov/assembly/65-2017/members/house/representative-joshua-a-boschee",
-        "https://www.legis.nd.gov/assembly/66-2019/members/house/representative-josh-boschee",
-        "https://www.legis.nd.gov/assembly/67-2021/members/house/representative-joshua-a-boschee",
-        "https://www.legis.nd.gov/assembly/67-2021/members/members-by-district",
-        "https://www.linkedin.com/in/joshuaboschee",
-        "https://www.ndlegis.gov/assembly/68-2023/regular/members",
-        "https://www.ndlegis.gov/biography/josh-boschee"
       ]
     },
     {
@@ -1947,6 +1950,7 @@
         "https://ballotpedia.org/Kathy_Frelich",
         "https://en.wikipedia.org/wiki/Kathy_Frelich",
         "https://ndlegis.gov/biography/kathy-frelich",
+        "https://www.linkedin.com/in/kathy-frelich-19a01a1a7",
         "https://www.ndlegis.gov/assembly/68-2023/regular/members?combine=&field_legis_chamber_target_id=All&field_legis_district_target_id=All&field_legislator_party_target_id=All&page=2",
         "https://www.ndlegis.gov/assembly/68-2023/regular/members?page=2",
         "https://www.ndlegis.gov/biography/kathy-frelich"
@@ -2127,6 +2131,7 @@
         "https://www.legis.nd.gov/assembly/67-2021/members/members-by-district",
         "https://www.legis.nd.gov/assembly/67-2021/members/senate/senator-kristin-roers",
         "https://www.linkedin.com/in/kristin-roers-bsn-ms-rn-2a1384a",
+        "https://www.linkedin.com/in/kristin-roers-bsn-ms-rn-cpps-2a1384a",
         "https://www.ndlegis.gov/assembly/68-2023/regular/members?combine=&field_legis_chamber_target_id=All&field_legis_district_target_id=All&field_legislator_party_target_id=All&page=6",
         "https://www.ndlegis.gov/assembly/68-2023/regular/members?page=6",
         "https://www.ndlegis.gov/biography/kristin-roers"
@@ -2481,7 +2486,8 @@
         "https://www.linkedin.com/in/matt-heilman-85126a223",
         "https://www.ndlegis.gov/assembly/68-2023/regular/members?combine=&field_legis_chamber_target_id=All&field_legis_district_target_id=All&field_legislator_party_target_id=All&page=2",
         "https://www.ndlegis.gov/assembly/68-2023/regular/members?page=2",
-        "https://www.ndlegis.gov/biography/matt-heilman"
+        "https://www.ndlegis.gov/biography/matt-heilman",
+        "https://www.ndlegis.gov/biography/matthew-heilman"
       ]
     },
     {
@@ -2535,7 +2541,8 @@
         "https://www.linkedin.com/in/michael-wobbema-67929010",
         "https://www.ndlegis.gov/assembly/68-2023/regular/members?combine=&field_legis_chamber_target_id=All&field_legis_district_target_id=All&field_legislator_party_target_id=All&page=8",
         "https://www.ndlegis.gov/assembly/68-2023/regular/members?page=8",
-        "https://www.ndlegis.gov/biography/michael-a-wobbema"
+        "https://www.ndlegis.gov/biography/michael-a-wobbema",
+        "https://www.ndlegis.gov/biography/mike-wobbema"
       ]
     },
     {
@@ -2604,6 +2611,29 @@
         "https://justfacts.votesmart.org/candidate/216654/michelle-powers",
         "https://ndlegis.gov/biography/michelle-powers",
         "https://www.linkedin.com/in/michelle-powers-30b85932"
+      ]
+    },
+    {
+      "id": "ocd-person/2e1bbdc9-a4e1-4ab2-953f-2e51910b7b58",
+      "name": "Mike Beltz",
+      "state": "ND",
+      "chamber": "lower",
+      "district": "20",
+      "party": "Republican",
+      "email": "mbeltz@ndlegis.gov",
+      "links": [
+        "https://ndlegis.gov/biography/mike-beltz",
+        "https://www.legis.nd.gov/assembly/67-2021/members/house/representative-mike-beltz",
+        "https://www.ndlegis.gov/biography/mike-beltz"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Mike_Beltz",
+        "https://en.wikipedia.org/wiki/Mike_Beltz",
+        "https://ndlegis.gov/biography/mike-beltz",
+        "https://www.legis.nd.gov/assembly/67-2021/members/house/representative-mike-beltz",
+        "https://www.legis.nd.gov/assembly/67-2021/members/members-by-district",
+        "https://www.ndlegis.gov/assembly/68-2023/regular/members",
+        "https://www.ndlegis.gov/biography/mike-beltz"
       ]
     },
     {
@@ -2917,7 +2947,8 @@
         "https://www.linkedin.com/in/pat-hatlestad-73056321",
         "https://www.ndlegis.gov/assembly/68-2023/regular/members?combine=&field_legis_chamber_target_id=All&field_legis_district_target_id=All&field_legislator_party_target_id=All&page=2",
         "https://www.ndlegis.gov/assembly/68-2023/regular/members?page=2",
-        "https://www.ndlegis.gov/biography/patrick-hatlestad"
+        "https://www.ndlegis.gov/biography/patrick-hatlestad",
+        "https://www.ndlegis.gov/biography/patrick-r-hatlestad"
       ]
     },
     {
@@ -3272,6 +3303,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Steve_Swiontek",
+        "https://en.wikipedia.org/wiki/Steve_Swiontek",
         "https://ndlegis.gov/biography/steve-swiontek",
         "https://www.linkedin.com/in/steve-swiontek-033257b8",
         "https://www.ndlegis.gov/assembly/68-2023/regular/members?combine=&field_legis_chamber_target_id=All&field_legis_district_target_id=All&field_legislator_party_target_id=All&page=7",

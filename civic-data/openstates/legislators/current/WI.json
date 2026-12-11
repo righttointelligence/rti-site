@@ -3,7 +3,7 @@
   "name": "Wisconsin",
   "sourceUrl": "https://data.openstates.org/people/current/wi.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
   "count": 132,
   "upperCount": 33,
   "lowerCount": 99,
@@ -256,6 +256,7 @@
       "sources": [
         "https://ballotpedia.org/Angelito_Tenorio",
         "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2881",
+        "https://en.wikipedia.org/wiki/Angelito_Tenorio",
         "https://justfacts.votesmart.org/candidate/biography/208215/angelito-tenorio",
         "https://www.linkedin.com/in/angelitotenorio"
       ]
@@ -824,8 +825,7 @@
         "https://docs.legis.wisconsin.gov/2021/legislators/assembly/2153",
         "https://docs.legis.wisconsin.gov/2023/legislators/senate/2688",
         "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2849",
-        "https://legis.wisconsin.gov/assembly/24/knodl",
-        "https://legis.wisconsin.gov/senate/08/knodl/"
+        "https://legis.wisconsin.gov/assembly/24/knodl"
       ],
       "sources": [
         "https://ballotpedia.org/Daniel_Knodl",
@@ -1133,9 +1133,7 @@
       "links": [
         "https://docs.legis.wisconsin.gov/2021/legislators/assembly/2263",
         "https://docs.legis.wisconsin.gov/2023/legislators/assembly/2462",
-        "https://docs.legis.wisconsin.gov/2025/legislators/senate/2836",
-        "https://legis.wisconsin.gov/assembly/11/drake",
-        "https://legis.wisconsin.gov/assembly/11/drake/"
+        "https://docs.legis.wisconsin.gov/2025/legislators/senate/2836"
       ],
       "sources": [
         "https://ballotpedia.org/Dora_Drake",
@@ -1984,7 +1982,6 @@
         "https://docs.legis.wisconsin.gov/2021/legislators/assembly/2175",
         "https://docs.legis.wisconsin.gov/2023/legislators/assembly/2498",
         "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2861",
-        "https://legis.wisconsin.gov/assembly/40/petersen",
         "https://legis.wisconsin.gov/assembly/57/petersen"
       ],
       "sources": [
@@ -2324,7 +2321,6 @@
       "links": [
         "https://docs.legis.wisconsin.gov/2023/legislators/assembly/2546",
         "https://docs.legis.wisconsin.gov/2025/legislators/senate/2837",
-        "https://legis.wisconsin.gov/assembly/46/ratcliff/",
         "https://legis.wisconsin.gov/senate/16/ratcliff"
       ],
       "sources": [
@@ -3265,6 +3261,7 @@
         "https://justfacts.votesmart.org/candidate/biography/123409/shae-sortwell",
         "https://legis.wisconsin.gov/assembly/02/Sortwell",
         "https://legis.wisconsin.gov/assembly/02/Sortwell/",
+        "https://manitowoccountywi.gov/personnel/shae-sortwell",
         "https://www.linkedin.com/in/shae-sortwell-2a950733"
       ]
     },
@@ -3397,7 +3394,8 @@
         "https://en.wikipedia.org/wiki/Steve_Doyle_(Wisconsin_politician)",
         "https://justfacts.votesmart.org/candidate/98453/steve-doyle",
         "https://justfacts.votesmart.org/candidate/biography/98453/steve-doyle",
-        "https://legis.wisconsin.gov/assembly/94/doyle"
+        "https://legis.wisconsin.gov/assembly/94/doyle",
+        "https://www.linkedin.com/in/steve-doyle-3937a6375"
       ]
     },
     {

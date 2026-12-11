@@ -3,10 +3,10 @@
   "name": "Ohio",
   "sourceUrl": "https://data.openstates.org/people/current/oh.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
-  "count": 132,
-  "upperCount": 33,
-  "lowerCount": 99,
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
+  "count": 130,
+  "upperCount": 32,
+  "lowerCount": 98,
   "legislators": [
     {
       "id": "ocd-person/0c6a7bcf-e990-41a0-b59c-923f05771880",
@@ -82,7 +82,6 @@
       "party": "Republican",
       "email": "sd33@ohiosenate.gov",
       "links": [
-        "https://ohiohouse.gov/al-cutrona",
         "https://www.ohiohouse.gov/members/al-cutrona",
         "https://www.ohiosenate.gov/members/al-cutrona"
       ],
@@ -233,6 +232,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Bernard_Willis",
+        "https://en.wikipedia.org/wiki/Bernard_Willis",
         "https://justfacts.votesmart.org/candidate/biography/209726/bernard-willis",
         "https://ohiohouse.gov/members/bernard-willis",
         "https://willisforohio.nationbuilder.com/about_bernie",
@@ -251,10 +251,12 @@
       "party": "Democratic",
       "email": "rep04@ohiohouse.gov",
       "links": [
+        "https://ohiohouse.gov/members/beryl-brown-piccolantonio",
         "https://ohiohouse.gov/members/beryl-piccolantonio"
       ],
       "sources": [
         "https://ballotpedia.org/Beryl_Brown_Piccolantonio",
+        "https://ohiohouse.gov/members/beryl-brown-piccolantonio",
         "https://ohiohouse.gov/members/beryl-piccolantonio",
         "https://www.linkedin.com/in/berylpiccolantonio"
       ]
@@ -288,9 +290,7 @@
       "party": "Democratic",
       "email": "sd16@ohiosenate.gov",
       "links": [
-        "https://ohiohouse.gov/beth-liston",
         "https://ohiosenate.gov/members/beth-liston",
-        "https://www.ohiohouse.gov/beth-liston",
         "https://www.ohiohouse.gov/members/beth-liston"
       ],
       "sources": [
@@ -315,7 +315,6 @@
       "party": "Republican",
       "email": "sd26@ohiosenate.gov",
       "links": [
-        "https://www.ohiohouse.gov/bill-reineke",
         "https://www.ohiosenate.gov/members/bill-reineke",
         "https://www.ohiosenate.gov/senators/reineke"
       ],
@@ -385,7 +384,6 @@
       "party": "Republican",
       "email": "rep70@ohiohouse.gov",
       "links": [
-        "https://ohiohouse.gov/brian-e-lampton",
         "https://ohiohouse.gov/members/brian-e-lampton",
         "https://ohiohouse.gov/members/brian-lampton"
       ],
@@ -517,9 +515,7 @@
       "party": "Democratic",
       "email": "sd28@ohiosenate.gov",
       "links": [
-        "https://ohiohouse.gov/casey-weinstein",
         "https://ohiosenate.gov/members/casey-weinstein",
-        "https://www.ohiohouse.gov/casey-weinstein",
         "https://www.ohiohouse.gov/members/casey-weinstein"
       ],
       "sources": [
@@ -545,8 +541,6 @@
       "party": "Democratic",
       "email": "sd09@ohiosenate.gov",
       "links": [
-        "https://ohiohouse.gov/catherine-d-ingram",
-        "https://www.ohiohouse.gov/catherine-d-ingram",
         "https://www.ohiosenate.gov/members/catherine-d-ingram"
       ],
       "sources": [
@@ -658,32 +652,6 @@
         "https://ohiohouse.gov/members/crystal-lett",
         "https://ohiohouse.gov/members/crystal-lett/biography",
         "https://www.linkedin.com/in/crystal-lett-93846410"
-      ]
-    },
-    {
-      "id": "ocd-person/cb2ddd04-e5b0-4c96-b217-d02b732eb896",
-      "name": "D.J. Swearingen",
-      "state": "OH",
-      "chamber": "lower",
-      "district": "89",
-      "party": "Republican",
-      "email": "rep89@ohiohouse.gov",
-      "links": [
-        "https://ohiohouse.gov/d-j-swearingen",
-        "https://www.ohiohouse.gov/d-j-swearingen",
-        "https://www.ohiohouse.gov/members/d-j-swearingen"
-      ],
-      "sources": [
-        "https://ballotpedia.org/D.J._Swearingen",
-        "https://en.wikipedia.org/wiki/D._J._Swearingen",
-        "https://en.wikipedia.org/wiki/Douglas_Swearingen,_Jr.",
-        "https://ohiohouse.gov/d-j-swearingen",
-        "https://ohiohouse.gov/members/d-j-swearingen",
-        "https://www.legislature.ohio.gov/legislators/house-directory",
-        "https://www.linkedin.com/in/d-j-swearingen-5059bb25",
-        "https://www.ohiohouse.gov/members/d-j-swearingen",
-        "https://www.ohiohouse.gov/members/member-directory",
-        "https://www.wickenslaw.com/team-member/douglas-swearingen-esq"
       ]
     },
     {
@@ -814,6 +782,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Diane_Mullins",
+        "https://en.wikipedia.org/wiki/Diane_Mullins",
         "https://ohiohouse.gov/members/diane-mullins",
         "https://ohiohouse.gov/members/diane-mullins/biography"
       ]
@@ -951,7 +920,6 @@
       "party": "Republican",
       "email": "sd04@ohiosenate.gov",
       "links": [
-        "https://www.ohiohouse.gov/george-f-lang",
         "https://www.ohiosenate.gov/members/george-f-lang",
         "https://www.ohiosenate.gov/senators/lang"
       ],
@@ -1345,6 +1313,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Josh_Williams",
+        "https://en.wikipedia.org/wiki/Josh_Williams_(politician)",
         "https://ohiohouse.gov/members/josh-williams",
         "https://www.legislature.ohio.gov/legislators/house-directory",
         "https://www.linkedin.com/in/joshua-williams-712038122",
@@ -1442,9 +1411,7 @@
       "party": "Democratic",
       "email": "sd21@ohiosenate.gov",
       "links": [
-        "https://ohiohouse.gov/kent-smith",
-        "https://ohiosenate.gov/members/kent-smith",
-        "https://www.ohiohouse.gov/kent-smith"
+        "https://ohiosenate.gov/members/kent-smith"
       ],
       "sources": [
         "https://ballotpedia.org/Kent_Smith",
@@ -1491,6 +1458,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Kevin_Ritter",
+        "https://en.wikipedia.org/wiki/Kevin_Ritter",
         "https://ohiohouse.gov/members/kevin-ritter",
         "https://ohiohouse.gov/members/kevin-ritter/biography"
       ]
@@ -1512,13 +1480,14 @@
         "https://en.wikipedia.org/wiki/Kristina_Roegner",
         "https://ohiosenate.gov/members/kristina-d-roegner",
         "https://www.legislature.ohio.gov/legislators/senate-directory",
+        "https://www.linkedin.com/in/kristina-roegner-665a22149",
         "https://www.linkedin.com/in/kristina-roegner-728b7617",
         "https://www.ohiosenate.gov/members/kristina-d-roegner",
         "https://www.ohiosenate.gov/senators"
       ]
     },
     {
-      "id": "ocd-person/9578948b-5af3-46fd-9567-8438c67fa148",
+      "id": "ocd-person/f2e79c7c-7e3a-496d-8f87-d43b62eb54a5",
       "name": "Kyle Koehler",
       "state": "OH",
       "chamber": "upper",
@@ -1526,8 +1495,7 @@
       "party": "Republican",
       "email": "sd10@ohiosenate.gov",
       "links": [
-        "https://ohiosenate.gov/members/kyle-koehler",
-        "https://www.ohiohouse.gov/kyle-koehler"
+        "https://ohiosenate.gov/members/kyle-koehler"
       ],
       "sources": [
         "https://ballotpedia.org/Kyle_Koehler",
@@ -1629,7 +1597,6 @@
       "party": "Republican",
       "email": "rep76@ohiohouse.gov",
       "links": [
-        "https://ohiohouse.gov/marilyn-s-john",
         "https://ohiohouse.gov/members/marilyn-john",
         "https://ohiohouse.gov/members/marilyn-s-john"
       ],
@@ -1734,9 +1701,7 @@
       "party": "Republican",
       "email": "rep78@ohiohouse.gov",
       "links": [
-        "https://ohiohouse.gov/members/matt-huffman",
-        "https://www.ohiosenate.gov/members/matt-huffman",
-        "https://www.ohiosenate.gov/senators/huffman-m"
+        "https://ohiohouse.gov/members/matt-huffman"
       ],
       "sources": [
         "https://ballotpedia.org/Matt_Huffman",
@@ -1866,6 +1831,7 @@
         "https://ohiosenate.gov/members/michele-reynolds",
         "https://www.legislature.ohio.gov/legislators/senate-directory",
         "https://www.linkedin.com/in/michele-reynolds-500545a6",
+        "https://www.linkedin.com/in/michele-reynolds-jd-500545a6/details/education",
         "https://www.ohiosenate.gov/members/michele-reynolds"
       ]
     },
@@ -1898,8 +1864,7 @@
       "party": "Republican",
       "email": "rep17@ohiohouse.gov",
       "links": [
-        "https://www.ohiohouse.gov/members/michael-d-dovilla",
-        "https://www.ohiohouse.gov/mike-dovilla"
+        "https://www.ohiohouse.gov/members/michael-d-dovilla"
       ],
       "sources": [
         "https://ballotpedia.org/Mike_Dovilla",
@@ -1972,28 +1937,6 @@
       ]
     },
     {
-      "id": "ocd-person/d3508136-3927-461f-a2f0-a85665845ab1",
-      "name": "Nathan Manning",
-      "state": "OH",
-      "chamber": "upper",
-      "district": "13",
-      "party": "Republican",
-      "email": "sd13@ohiosenate.gov",
-      "links": [
-        "https://www.ohiosenate.gov/members/nathan-h-manning",
-        "https://www.ohiosenate.gov/senators/manning"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Nathan_Manning",
-        "https://en.wikipedia.org/wiki/Nathan_Manning",
-        "https://justfacts.votesmart.org/candidate/biography/150617/nathan-manning",
-        "https://ohiosenate.gov/members/nathan-h-manning",
-        "https://www.legislature.ohio.gov/legislators/senate-directory",
-        "https://www.ohiosenate.gov/members/nathan-h-manning",
-        "https://www.ohiosenate.gov/senators"
-      ]
-    },
-    {
       "id": "ocd-person/64305698-f25c-486e-b57f-00298cfbe15d",
       "name": "Nick Santucci",
       "state": "OH",
@@ -2044,9 +1987,7 @@
       "party": "Democratic",
       "email": "sd11@ohiosenate.gov",
       "links": [
-        "https://ohiohouse.gov/paula-hicks-hudson",
-        "https://ohiosenate.gov/members/paula-hicks-hudson",
-        "https://www.ohiohouse.gov/paula-hicks-hudson"
+        "https://ohiosenate.gov/members/paula-hicks-hudson"
       ],
       "sources": [
         "https://ballotpedia.org/Paula_Hicks-Hudson",
@@ -2303,6 +2244,24 @@
       ]
     },
     {
+      "id": "ocd-person/f578440a-e5ea-4775-bb41-94adad15fa73",
+      "name": "Sean Hutson",
+      "state": "OH",
+      "chamber": "lower",
+      "district": "66",
+      "party": "Republican",
+      "email": "rep66@ohiohouse.gov",
+      "links": [
+        "https://ohiohouse.gov/members/sean-hutson"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Sean_Hutson",
+        "https://ohiohouse.gov/members/sean-hutson",
+        "https://ohiohouse.gov/members/sean-hutson/news/sean-hutson-appointed-as-state-representative-for-the-66th-house-district-148966",
+        "https://www.linkedin.com/in/seanmhutson"
+      ]
+    },
+    {
       "id": "ocd-person/993f089c-60bf-418d-9704-fa92e4f01c71",
       "name": "Sean Brennan",
       "state": "OH",
@@ -2331,9 +2290,7 @@
       "party": "Republican",
       "email": "sd17@ohiosenate.gov",
       "links": [
-        "https://ohiohouse.gov/shane-wilkin",
-        "https://ohiosenate.gov/members/shane-wilkin",
-        "https://www.ohiohouse.gov/shane-wilkin"
+        "https://ohiosenate.gov/members/shane-wilkin"
       ],
       "sources": [
         "https://ballotpedia.org/Shane_Wilkin",
@@ -2343,28 +2300,6 @@
         "https://www.legislature.ohio.gov/legislators/senate-directory",
         "https://www.linkedin.com/in/shane-wilkin-32947920",
         "https://www.ohiohouse.gov/members/member-directory"
-      ]
-    },
-    {
-      "id": "ocd-person/352d7ee9-256c-4195-a673-17b7ee200948",
-      "name": "Sharon Ray",
-      "state": "OH",
-      "chamber": "lower",
-      "district": "66",
-      "party": "Republican",
-      "email": "rep66@ohiohouse.gov",
-      "links": [
-        "https://ohiohouse.gov/members/sharon-a-ray",
-        "https://ohiohouse.gov/sharon-a-ray"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Sharon_Ray",
-        "https://en.wikipedia.org/wiki/Sharon_Ray",
-        "https://justfacts.votesmart.org/candidate/biography/94663/sharon-ray",
-        "https://ohiohouse.gov/members/sharon-a-ray",
-        "https://ohiohouse.gov/sharon-a-ray",
-        "https://www.legislature.ohio.gov/legislators/house-directory",
-        "https://www.linkedin.com/in/sharon-ray-9532bb11"
       ]
     },
     {
@@ -2445,10 +2380,8 @@
       "phone": "419-820-8151",
       "districtPhone": "419-820-8151",
       "links": [
-        "https://ohiohouse.gov/susan-manchester",
         "https://ohiosenate.gov/members/susan-manchester",
-        "https://www.ohiohouse.gov/members/susan-manchester",
-        "https://www.ohiohouse.gov/susan-manchester"
+        "https://www.ohiohouse.gov/members/susan-manchester"
       ],
       "sources": [
         "https://ballotpedia.org/Susan_Manchester",
@@ -2518,7 +2451,6 @@
       "party": "Republican",
       "email": "rep59@ohiohouse.gov",
       "links": [
-        "https://ohiohouse.gov/houseapp/members/tex-fischer",
         "https://www.ohiohouse.gov/members/tex-fischer"
       ],
       "sources": [
@@ -2579,10 +2511,8 @@
       "party": "Republican",
       "email": "sd24@ohiosenate.gov",
       "links": [
-        "https://ohiohouse.gov/thomas-f-patton",
         "https://ohiosenate.gov/members/thomas-f-patton",
-        "https://www.ohiohouse.gov/members/thomas-f-patton",
-        "https://www.ohiohouse.gov/thomas-f-patton"
+        "https://www.ohiohouse.gov/members/thomas-f-patton"
       ],
       "sources": [
         "https://ballotpedia.org/Thomas_Patton",
@@ -2811,7 +2741,6 @@
       "email": "sd06@ohiosenate.gov",
       "links": [
         "https://ohiohouse.gov/members/willis-e-blackshear-jr",
-        "https://ohiohouse.gov/willis-e-blackshear-jr",
         "https://ohiosenate.gov/members/willis-e-blackshear-jr"
       ],
       "sources": [

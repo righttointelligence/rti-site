@@ -3,7 +3,7 @@
   "name": "New Jersey",
   "sourceUrl": "https://data.openstates.org/people/current/nj.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
   "count": 120,
   "upperCount": 40,
   "lowerCount": 80,
@@ -50,6 +50,7 @@
         "https://en.wikipedia.org/wiki/Al_Barlas",
         "https://justfacts.votesmart.org/candidate/biography/211694/al-barlas",
         "https://www.linkedin.com/in/al-b-50449a7a",
+        "https://www.linkedin.com/in/al-barlas-50449a7a",
         "https://www.njassemblygop.com/218/Al-Barlas",
         "https://www.njassemblygop.com/asm-barlas",
         "https://www.njleg.state.nj.us/legislative-roster/494/assemblyman-barlas"
@@ -171,7 +172,6 @@
       "links": [
         "https://www.andrewzwicker.com",
         "https://www.njleg.state.nj.us/legislative-roster/436/senator-zwicker",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=386",
         "https://www.njsendems.org/senators/andrew-zwicker/"
       ],
       "sources": [
@@ -203,7 +203,6 @@
       "links": [
         "https://www.njleg.state.nj.us/legislative-roster/383/assemblywoman-mcknight",
         "https://www.njleg.state.nj.us/legislative-roster/483/senator-mcknight",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=383",
         "https://www.njsendems.org/183/Angela-V-McKnight"
       ],
       "sources": [
@@ -236,8 +235,7 @@
       "links": [
         "https://www.assemblydems.com/170/Annette-Quijano---District-20",
         "https://www.assemblydems.com/annette-quijano/",
-        "https://www.njleg.state.nj.us/legislative-roster/309/assemblywoman-quijano",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=309"
+        "https://www.njleg.state.nj.us/legislative-roster/309/assemblywoman-quijano"
       ],
       "sources": [
         "https://ballotpedia.org/Annette_Quijano",
@@ -291,7 +289,6 @@
       "links": [
         "https://bucco.senatenj.com/",
         "https://www.njleg.state.nj.us/legislative-roster/419/senator-bucco",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=419",
         "https://www.senatenj.com/159/Anthony-M-Bucco---District-25---Republic"
       ],
       "sources": [
@@ -322,8 +319,7 @@
       "links": [
         "https://www.assemblydems.com/177/Anthony-S-Verrelli---District-15",
         "https://www.assemblydems.com/anthony-verrelli/",
-        "https://www.njleg.state.nj.us/legislative-roster/416/assemblyman-verrelli",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=416"
+        "https://www.njleg.state.nj.us/legislative-roster/416/assemblyman-verrelli"
       ],
       "sources": [
         "https://ballotpedia.org/Anthony_Verrelli",
@@ -461,7 +457,6 @@
         "https://www.assemblydems.com/benjie-wimberly/",
         "https://www.njleg.state.nj.us/legislative-roster/347/assemblyman-wimberly",
         "https://www.njleg.state.nj.us/legislative-roster/499/senator-wimberly",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=347",
         "https://www.njsendems.org/241/Benjie-E-Wimberly"
       ],
       "sources": [
@@ -494,7 +489,6 @@
       "districtPhone": "732-752-0770",
       "links": [
         "https://www.njleg.state.nj.us/legislative-roster/53/senator-smith",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=53",
         "https://www.njsendems.org/senators/bob-smith/"
       ],
       "sources": [
@@ -525,8 +519,7 @@
       "links": [
         "https://www.njassemblygop.com/161/Brian-Bergen",
         "https://www.njassemblygop.com/bergen/",
-        "https://www.njleg.state.nj.us/legislative-roster/423/assemblyman-bergen",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=423"
+        "https://www.njleg.state.nj.us/legislative-roster/423/assemblyman-bergen"
       ],
       "sources": [
         "https://ballotpedia.org/Brian_Bergen",
@@ -557,8 +550,7 @@
       "links": [
         "https://www.njassemblygop.com/215/Brian-Rumpf",
         "https://www.njassemblygop.com/rumpf/",
-        "https://www.njleg.state.nj.us/legislative-roster/228/assemblyman-rumpf",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=228"
+        "https://www.njleg.state.nj.us/legislative-roster/228/assemblyman-rumpf"
       ],
       "sources": [
         "https://ballotpedia.org/Brian_Rumpf",
@@ -589,7 +581,6 @@
       "districtPhone": "201-721-5263",
       "links": [
         "https://www.njleg.state.nj.us/legislative-roster/306/senator-stack",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=306",
         "https://www.njsendems.org/senators/brian-p-stack/"
       ],
       "sources": [
@@ -620,7 +611,6 @@
         "https://www.assemblydems.com/britnee-timberlake/",
         "https://www.njleg.state.nj.us/legislative-roster/407/assemblywoman-timberlake",
         "https://www.njleg.state.nj.us/legislative-roster/490/senator-timberlake",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=407",
         "https://www.njsendems.org/senators/britnee-timberlake/"
       ],
       "sources": [
@@ -699,8 +689,7 @@
       "links": [
         "https://www.assemblydems.com/167/Carol-Murphy---District-7",
         "https://www.assemblydems.com/carol-murphy/",
-        "https://www.njleg.state.nj.us/legislative-roster/397/assemblywoman-murphy",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=397"
+        "https://www.njleg.state.nj.us/legislative-roster/397/assemblywoman-murphy"
       ],
       "sources": [
         "https://ballotpedia.org/Carol_Murphy_(New_Jersey)",
@@ -748,9 +737,7 @@
       "email": "asmdephillips@njleg.org",
       "links": [
         "https://www.njassemblygop.com/213/Christopher-DePhillips",
-        "https://www.njassemblyrepublicans.com/dephillips/",
-        "https://www.njleg.state.nj.us/legislative-roster/404/assemblyman-dephillips",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=404"
+        "https://www.njleg.state.nj.us/legislative-roster/404/assemblyman-dephillips"
       ],
       "sources": [
         "https://ballotpedia.org/Christopher_DePhillips",
@@ -781,8 +768,7 @@
       "links": [
         "https://www.assemblydems.com/199/Cleopatra-G-Tucker---District-28",
         "https://www.assemblydems.com/cleopatra-tucker/",
-        "https://www.njleg.state.nj.us/legislative-roster/285/assemblywoman-tucker",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=285"
+        "https://www.njleg.state.nj.us/legislative-roster/285/assemblywoman-tucker"
       ],
       "sources": [
         "https://ballotpedia.org/Cleopatra_Tucker",
@@ -812,8 +798,7 @@
       "links": [
         "https://www.assemblydems.com/226/Clinton-Calabrese---District-36",
         "https://www.assemblydems.com/clinton-calabrese/",
-        "https://www.njleg.state.nj.us/legislative-roster/408/assemblyman-calabrese",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=408"
+        "https://www.njleg.state.nj.us/legislative-roster/408/assemblyman-calabrese"
       ],
       "sources": [
         "https://ballotpedia.org/Clinton_Calabrese",
@@ -869,8 +854,7 @@
       "links": [
         "https://www.assemblydems.com/185/Craig-J-Coughlin---District-19",
         "https://www.assemblydems.com/craig-coughlin/",
-        "https://www.njleg.state.nj.us/legislative-roster/319/assemblyman-coughlin",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=319"
+        "https://www.njleg.state.nj.us/legislative-roster/319/assemblyman-coughlin"
       ],
       "sources": [
         "https://ballotpedia.org/Craig_Coughlin",
@@ -977,7 +961,6 @@
       "links": [
         "https://oscanlon.senatenj.com/",
         "https://www.njleg.state.nj.us/legislative-roster/394/senator-o'scanlon",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=394",
         "https://www.senatenj.com/164/Declan-OScanlon---District-13"
       ],
       "sources": [
@@ -1081,8 +1064,7 @@
       "links": [
         "https://www.assemblydems.com/173/Eliana-Pintor-Marin---District-29",
         "https://www.assemblydems.com/eliana-pintor-marin/",
-        "https://www.njleg.state.nj.us/legislative-roster/362/assemblywoman-pintor-marin",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=362"
+        "https://www.njleg.state.nj.us/legislative-roster/362/assemblywoman-pintor-marin"
       ],
       "sources": [
         "https://ballotpedia.org/Eliana_Pintor_Marin",
@@ -1138,8 +1120,7 @@
       "links": [
         "https://www.njassemblygop.com/232/Erik-Peterson",
         "https://www.njassemblygop.com/peterson/",
-        "https://www.njleg.state.nj.us/legislative-roster/320/assemblyman-peterson",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=320"
+        "https://www.njleg.state.nj.us/legislative-roster/320/assemblyman-peterson"
       ],
       "sources": [
         "https://ballotpedia.org/Erik_Peterson_(New_Jersey)",
@@ -1225,8 +1206,7 @@
       "links": [
         "https://www.assemblydems.com/179/Gary-S-Schaer---District-36",
         "https://www.assemblydems.com/gary-schaer/",
-        "https://www.njleg.state.nj.us/legislative-roster/258/assemblyman-schaer",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=258"
+        "https://www.njleg.state.nj.us/legislative-roster/258/assemblyman-schaer"
       ],
       "sources": [
         "https://ballotpedia.org/Gary_Schaer",
@@ -1256,8 +1236,7 @@
       "links": [
         "https://www.njassemblygop.com/234/Gerry-Scharfenberger",
         "https://www.njassemblygop.com/scharfenberger/",
-        "https://www.njleg.state.nj.us/legislative-roster/422/assemblyman-scharfenberger",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=422"
+        "https://www.njleg.state.nj.us/legislative-roster/422/assemblyman-scharfenberger"
       ],
       "sources": [
         "https://ballotpedia.org/Gerard_Scharfenberger",
@@ -1337,8 +1316,7 @@
       "links": [
         "https://www.njassemblygop.com/229/Gregory-McGuckin",
         "https://www.njassemblygop.com/McGuckin/",
-        "https://www.njleg.state.nj.us/legislative-roster/341/assemblyman-mcguckin",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=341"
+        "https://www.njleg.state.nj.us/legislative-roster/341/assemblyman-mcguckin"
       ],
       "sources": [
         "https://ballotpedia.org/Gregory_McGuckin",
@@ -1394,7 +1372,6 @@
       "links": [
         "https://schepisi.senatenj.com/",
         "https://www.njleg.state.nj.us/legislative-roster/430/senator-schepisi",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=350",
         "https://www.senatenj.com/167/Holly-Schepisi---District-39"
       ],
       "sources": [
@@ -1424,7 +1401,6 @@
       "districtPhone": "856-429-1572",
       "links": [
         "https://www.njleg.state.nj.us/legislative-roster/310/senator-beach",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=310",
         "https://www.njsendems.org/senators/james-beach/"
       ],
       "sources": [
@@ -1455,8 +1431,7 @@
       "links": [
         "https://www.assemblydems.com/195/James-J-Kennedy---District-22",
         "https://www.assemblydems.com/james-kennedy/",
-        "https://www.njleg.state.nj.us/legislative-roster/381/assemblyman-kennedy",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=381"
+        "https://www.njleg.state.nj.us/legislative-roster/381/assemblyman-kennedy"
       ],
       "sources": [
         "https://ballotpedia.org/James_J._Kennedy",
@@ -1487,7 +1462,6 @@
       "links": [
         "https://holzapfel.senatenj.com/",
         "https://www.njleg.state.nj.us/legislative-roster/334/senator-holzapfel",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=334",
         "https://www.senatenj.com/163/Jim-Holzapfel---District-10"
       ],
       "sources": [
@@ -1517,8 +1491,7 @@
       "links": [
         "https://www.njassemblygop.com/238/Jay-Webber",
         "https://www.njassemblygop.com/webber/",
-        "https://www.njleg.state.nj.us/legislative-roster/283/assemblyman-webber",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=283"
+        "https://www.njleg.state.nj.us/legislative-roster/283/assemblyman-webber"
       ],
       "sources": [
         "https://ballotpedia.org/Jay_Webber",
@@ -1571,8 +1544,7 @@
       "links": [
         "https://www.assemblydems.com/181/Joseph-Danielsen---District-17",
         "https://www.assemblydems.com/joseph-danielsen/",
-        "https://www.njleg.state.nj.us/legislative-roster/370/assemblyman-danielsen",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=370"
+        "https://www.njleg.state.nj.us/legislative-roster/370/assemblyman-danielsen"
       ],
       "sources": [
         "https://ballotpedia.org/Joseph_Danielsen",
@@ -1628,8 +1600,7 @@
       "links": [
         "https://www.njassemblygop.com/211/John-DiMaio",
         "https://www.njassemblygop.com/dimaio/",
-        "https://www.njleg.state.nj.us/legislative-roster/313/assemblyman-dimaio",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=313"
+        "https://www.njleg.state.nj.us/legislative-roster/313/assemblyman-dimaio"
       ],
       "sources": [
         "https://ballotpedia.org/John_DiMaio",
@@ -1661,7 +1632,6 @@
         "https://www.assemblydems.com/john-mckeon/",
         "https://www.njleg.state.nj.us/legislative-roster/207/assemblyman-mckeon",
         "https://www.njleg.state.nj.us/legislative-roster/478/senator-mckeon",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=207",
         "https://www.njsendems.org/203/John-F-McKeon"
       ],
       "sources": [
@@ -1692,14 +1662,15 @@
       "phone": "856-226-3530",
       "districtPhone": "856-226-3530",
       "links": [
+        "https://www.njleg.state.nj.us/api/legislatorData/legislatorBio/458",
         "https://www.njleg.state.nj.us/legislative-roster/458/senator-burzichelli",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=200",
         "https://www.njsendems.org/179/John-J-Burzichelli"
       ],
       "sources": [
         "https://ballotpedia.org/John_Burzichelli",
         "https://en.wikipedia.org/wiki/John_J._Burzichelli",
         "https://justfacts.votesmart.org/candidate/biography/22547/john-burzichelli",
+        "https://www.njleg.state.nj.us/api/legislatorData/legislatorBio/458",
         "https://www.njleg.state.nj.us/downloads.asp",
         "https://www.njleg.state.nj.us/legislative-roster/458/senator-burzichelli",
         "https://www.njleg.state.nj.us/members/abcroster.asp",
@@ -1747,7 +1718,6 @@
       "districtPhone": "201-576-9199",
       "links": [
         "https://www.njleg.state.nj.us/legislative-roster/411/senator-lagana",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=411",
         "https://www.njsendems.org/senators/joseph-lagana/"
       ],
       "sources": [
@@ -1777,7 +1747,6 @@
       "districtPhone": "732-855-7441",
       "links": [
         "https://www.njleg.state.nj.us/legislative-roster/175/senator-vitale",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=175",
         "https://www.njsendems.org/163/Joseph-F-Vitale",
         "https://www.njsendems.org/category/senator/joseph-vitale/"
       ],
@@ -1809,7 +1778,7 @@
       "districtPhone": "908-624-0880",
       "links": [
         "https://www.njleg.state.nj.us/legislative-roster/406/senator-cryan",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=406",
+        "https://www.njleg.state.nj.us/members/bio.asp?Leg=204",
         "https://www.njsendems.org/senators/joseph-cryan/"
       ],
       "sources": [
@@ -1822,6 +1791,7 @@
         "https://www.njleg.state.nj.us/legislative-roster",
         "https://www.njleg.state.nj.us/legislative-roster/406/senator-cryan",
         "https://www.njleg.state.nj.us/members/abcroster.asp",
+        "https://www.njleg.state.nj.us/members/bio.asp?Leg=204",
         "https://www.njleg.state.nj.us/members/bio.asp?Leg=406",
         "https://www.njleg.state.nj.us/members/BIO.asp?Leg=406",
         "https://www.njsendems.org/senators/joseph-cryan"
@@ -1840,7 +1810,6 @@
       "links": [
         "https://pennacchio.senatenj.com/",
         "https://www.njleg.state.nj.us/legislative-roster/305/senator-pennacchio",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=305",
         "https://www.senatenj.com/165/Joe-Pennacchio---District-26"
       ],
       "sources": [
@@ -1938,7 +1907,6 @@
       "links": [
         "https://corrado.senatenj.com/",
         "https://www.njleg.state.nj.us/legislative-roster/392/senator-corrado",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=392",
         "https://www.senatenj.com/161/Kristin-Corrado---District-40"
       ],
       "sources": [
@@ -2011,7 +1979,6 @@
       "districtPhone": "609-395-9911",
       "links": [
         "https://www.njleg.state.nj.us/legislative-roster/329/senator-greenstein",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=329",
         "https://www.njsendems.org/senators/linda-greenstein/"
       ],
       "sources": [
@@ -2042,8 +2009,7 @@
       "links": [
         "https://www.assemblydems.com/194/Linda-S-Carter---District-22",
         "https://www.assemblydems.com/linda-carter/",
-        "https://www.njleg.state.nj.us/legislative-roster/414/assemblywoman-carter",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=414"
+        "https://www.njleg.state.nj.us/legislative-roster/414/assemblywoman-carter"
       ],
       "sources": [
         "https://ballotpedia.org/Linda_Carter_(New_Jersey)",
@@ -2073,8 +2039,7 @@
       "links": [
         "https://www.assemblydems.com/193/Lisa-Swain---District-38",
         "https://www.assemblydems.com/lisa-swain/",
-        "https://www.njleg.state.nj.us/legislative-roster/413/assemblywoman-swain",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=413"
+        "https://www.njleg.state.nj.us/legislative-roster/413/assemblywoman-swain"
       ],
       "sources": [
         "https://ballotpedia.org/Lisa_Swain",
@@ -2105,8 +2070,7 @@
       "links": [
         "https://nj-newjerseylegislativead.civicplus.com/165/Louis-D-Greenwald---District-6",
         "https://www.assemblydems.com/louis-greenwald/",
-        "https://www.njleg.state.nj.us/legislative-roster/155/assemblyman-greenwald",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=155"
+        "https://www.njleg.state.nj.us/legislative-roster/155/assemblyman-greenwald"
       ],
       "sources": [
         "https://ballotpedia.org/Louis_Greenwald",
@@ -2163,7 +2127,6 @@
       "districtPhone": "973-484-1000",
       "links": [
         "https://www.njleg.state.nj.us/legislative-roster/287/senator-ruiz",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=287",
         "https://www.njsendems.org/senators/m-teresa-ruiz/"
       ],
       "sources": [
@@ -2284,7 +2247,6 @@
       "links": [
         "https://testa.senatenj.com/testa.php",
         "https://www.njleg.state.nj.us/legislative-roster/424/senator-testa",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=424",
         "https://www.senatenj.com/170/Michael-Testa---District-1"
       ],
       "sources": [
@@ -2389,7 +2351,6 @@
       "districtPhone": "732-827-7480",
       "links": [
         "https://www.njleg.state.nj.us/legislative-roster/237/senator-scutari",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=237",
         "https://www.njsendems.org/senators/nicholas-p-scutari/"
       ],
       "sources": [
@@ -2419,7 +2380,6 @@
       "districtPhone": "856-853-2960",
       "links": [
         "https://www.njleg.state.nj.us/legislative-roster/371/senator-cruz-perez",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=371",
         "https://www.njsendems.org/senators/nilsa-cruz-perez/"
       ],
       "sources": [
@@ -2472,8 +2432,7 @@
       "links": [
         "https://www.assemblydems.com/211/Christopher-Tully---District-38",
         "https://www.assemblydems.com/p-christopher-tully/",
-        "https://www.njleg.state.nj.us/legislative-roster/412/assemblyman-tully",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=412"
+        "https://www.njleg.state.nj.us/legislative-roster/412/assemblyman-tully"
       ],
       "sources": [
         "https://ballotpedia.org/Chris_Tully",
@@ -2504,7 +2463,6 @@
         "https://www.njassemblygop.com/space/",
         "https://www.njleg.state.nj.us/legislative-roster/358/assemblyman-space",
         "https://www.njleg.state.nj.us/legislative-roster/473/senator-space",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=358",
         "https://www.senatenj.com/158/202/Parker-Space---District-24",
         "https://www.senatenj.com/202/Parker-Space---District-24"
       ],
@@ -2537,7 +2495,6 @@
       "districtPhone": "908-757-1677",
       "links": [
         "https://www.njleg.state.nj.us/legislative-roster/387/senator-diegnan",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=387",
         "https://www.njsendems.org/senators/patrick-j-diegnanjr/"
       ],
       "sources": [
@@ -2567,7 +2524,6 @@
       "districtPhone": "201-804-8118",
       "links": [
         "https://www.njleg.state.nj.us/legislative-roster/223/senator-sarlo",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=223",
         "https://www.njsendems.org/senators/paul-a-sarlo/"
       ],
       "sources": [
@@ -2598,7 +2554,6 @@
         "https://www.assemblydems.com/paul-moriarty/",
         "https://www.njleg.state.nj.us/legislative-roster/250/assemblyman-moriarty",
         "https://www.njleg.state.nj.us/legislative-roster/461/senator-moriarty",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=250",
         "https://www.njsendems.org/180/Paul-D-Moriarty"
       ],
       "sources": [
@@ -2658,7 +2613,6 @@
         "https://www.assemblydems.com/raj-mukherji/",
         "https://www.njleg.state.nj.us/legislative-roster/364/assemblyman-mukherji",
         "https://www.njleg.state.nj.us/legislative-roster/485/senator-mukherji",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=364",
         "https://www.njsendems.org/184/Raj-Mukherji"
       ],
       "sources": [
@@ -2737,8 +2691,7 @@
       "links": [
         "https://www.njassemblygop.com/216/Robert-Auth",
         "https://www.njassemblygop.com/auth/",
-        "https://www.njleg.state.nj.us/legislative-roster/366/assemblyman-auth",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=366"
+        "https://www.njleg.state.nj.us/legislative-roster/366/assemblyman-auth"
       ],
       "sources": [
         "https://ballotpedia.org/Robert_Auth",
@@ -2768,8 +2721,7 @@
       "links": [
         "https://www.njassemblygop.com/220/Robert-Clifton",
         "https://www.njassemblygop.com/clifton/",
-        "https://www.njleg.state.nj.us/legislative-roster/342/assemblyman-clifton",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=342"
+        "https://www.njleg.state.nj.us/legislative-roster/342/assemblyman-clifton"
       ],
       "sources": [
         "https://ballotpedia.org/Robert_Clifton",
@@ -2799,11 +2751,9 @@
       "phone": "732-548-1406",
       "districtPhone": "732-548-1406",
       "links": [
-        "https://robkarabinchak.com/",
         "https://www.assemblydems.com/189/Robert-Karabinchak---District-18",
         "https://www.assemblydems.com/robert-karabinchak/",
-        "https://www.njleg.state.nj.us/legislative-roster/388/assemblyman-karabinchak",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=388"
+        "https://www.njleg.state.nj.us/legislative-roster/388/assemblyman-karabinchak"
       ],
       "sources": [
         "https://ballotpedia.org/Robert_Karabinchak",
@@ -2836,7 +2786,6 @@
       "links": [
         "https://singer.senatenj.com/",
         "https://www.njleg.state.nj.us/legislative-roster/93/senator-singer",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=93",
         "https://www.senatenj.com/168/Robert-Singer---District-30"
       ],
       "sources": [
@@ -2890,8 +2839,7 @@
       "links": [
         "https://www.assemblydems.com/180/Roy-Freiman---District-16",
         "https://www.assemblydems.com/roy-freiman/",
-        "https://www.njleg.state.nj.us/legislative-roster/400/assemblyman-freiman",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=400"
+        "https://www.njleg.state.nj.us/legislative-roster/400/assemblyman-freiman"
       ],
       "sources": [
         "https://ballotpedia.org/Roy_Freiman",
@@ -2923,8 +2871,7 @@
       "links": [
         "https://www.njassemblygop.com/227/Sean-Kean",
         "https://www.njassemblygop.com/kean/",
-        "https://www.njleg.state.nj.us/legislative-roster/333/assemblyman-kean",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=333"
+        "https://www.njleg.state.nj.us/legislative-roster/333/assemblyman-kean"
       ],
       "sources": [
         "https://ballotpedia.org/Sean_Kean",
@@ -2979,8 +2926,7 @@
       "links": [
         "https://www.assemblydems.com/200/Shanique-Speight---District-29",
         "https://www.assemblydems.com/shanique-speight/",
-        "https://www.njleg.state.nj.us/legislative-roster/403/assemblywoman-speight",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=403"
+        "https://www.njleg.state.nj.us/legislative-roster/403/assemblywoman-speight"
       ],
       "sources": [
         "https://ballotpedia.org/Shanique_Speight",
@@ -3009,7 +2955,6 @@
       "districtPhone": "609-323-7239",
       "links": [
         "https://www.njleg.state.nj.us/legislative-roster/47/senator-turner",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=47",
         "https://www.njsendems.org/senators/shirley-k-turner/"
       ],
       "sources": [
@@ -3095,7 +3040,6 @@
       "districtPhone": "856-234-2790",
       "links": [
         "https://www.njleg.state.nj.us/legislative-roster/395/senator-singleton",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=395",
         "https://www.njsendems.org/176/Troy-Singleton"
       ],
       "sources": [
@@ -3126,8 +3070,7 @@
       "links": [
         "https://www.assemblydems.com/169/Verlina-Reynolds-Jackson---District-15",
         "https://www.assemblydems.com/verlina-reynolds-jackson/",
-        "https://www.njleg.state.nj.us/legislative-roster/409/assemblywoman-reynolds-jackson",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=409"
+        "https://www.njleg.state.nj.us/legislative-roster/409/assemblywoman-reynolds-jackson"
       ],
       "sources": [
         "https://ballotpedia.org/Verlina_Reynolds-Jackson",
@@ -3184,7 +3127,6 @@
       "districtPhone": "732-704-3808",
       "links": [
         "https://www.njleg.state.nj.us/legislative-roster/405/senator-gopal",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=405",
         "https://www.njsendems.org/senators/vin-gopal/",
         "https://www.senatorgopal.com/"
       ],
@@ -3267,8 +3209,7 @@
       "links": [
         "https://www.assemblydems.com/174/Wayne-P-DeAngelo---District-14",
         "https://www.assemblydems.com/wayne-deangelo/",
-        "https://www.njleg.state.nj.us/legislative-roster/279/assemblyman-deangelo",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=279"
+        "https://www.njleg.state.nj.us/legislative-roster/279/assemblyman-deangelo"
       ],
       "sources": [
         "https://ballotpedia.org/Wayne_DeAngelo",
@@ -3353,8 +3294,7 @@
       "links": [
         "https://www.assemblydems.com/162/William-W-Spearman---District-5",
         "https://www.assemblydems.com/william-spearman/",
-        "https://www.njleg.state.nj.us/legislative-roster/415/assemblyman-spearman",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=415"
+        "https://www.njleg.state.nj.us/legislative-roster/415/assemblyman-spearman"
       ],
       "sources": [
         "https://ballotpedia.org/William_Spearman",
@@ -3385,8 +3325,7 @@
       "links": [
         "https://www.assemblydems.com/188/Yvonne-Lopez---District-19",
         "https://www.assemblydems.com/yvonne-lopez/",
-        "https://www.njleg.state.nj.us/legislative-roster/401/assemblywoman-lopez",
-        "https://www.njleg.state.nj.us/members/bio.asp?Leg=401"
+        "https://www.njleg.state.nj.us/legislative-roster/401/assemblywoman-lopez"
       ],
       "sources": [
         "https://ballotpedia.org/Yvonne_Lopez",

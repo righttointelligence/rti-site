@@ -50,3 +50,5 @@ export const STATE_ROWS = [
   ["WI", "Wisconsin", "55"],
   ["WY", "Wyoming", "56"],
 ] as const;
+
+export const VALID_STATES = new Set<string>(STATE_ROWS.map(([abbr]) => abbr));

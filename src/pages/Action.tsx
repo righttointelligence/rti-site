@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, useParams, useSearchParams } from "react-router-dom";
 import { STATES } from "../data/states";
-import { STATE_AI_SNAPSHOTS } from "../data/state-ai-snapshots";
+import { GUIDE_PATH, TRACE_PATH } from "../data/pageMeta";
 import { derivePrimaryAction } from "../lib/recommendation";
 import { abbrForSlug } from "../lib/stateSlug";
 import {
@@ -17,9 +17,20 @@ import {
   type CivicDataFreshness,
 } from "../lib/civicDataFreshness";
 import ActionSignup from "../components/ActionSignup";
-import { savedZip } from "../lib/signup";
+import {
+  FederalCards,
+  HOUSE_LOOKUP_URL,
+  ScriptBox,
+  ZipForm,
+  federalScriptFor,
+  scriptRep,
+  telHref,
+  useFederalLookup,
+} from "../components/CallKit";
+import { saveZip, savedZip } from "../lib/signup";
 
 type LookupStatus = "idle" | "locating" | "loading" | "ready" | "failed";
+type Tab = "federal" | "state";
 
 // Zip → coordinates via our own committed US Census gazetteer table
 // (civic-data/census/gazetteer2024, public domain, provenance in SOURCE.md).
@@ -36,32 +47,45 @@ async function geocodeZip(zip: string): Promise<{ lat: number; lng: number }> {
   return { lat: hit[0], lng: hit[1] };
 }
 
-// The dedicated, full-screen, single-purpose action page. One state, one ask,
-// one script, one place to call, one "I did it" log. Nothing else competes.
+// The dedicated, single-purpose action page. One ZIP finds both offices; two
+// tabs keep one script and one set of call buttons on screen at a time:
+// federal (H.R. 11301, call first) and this state's lawmakers.
 export default function Action() {
   const { slug = "" } = useParams();
   const abbr = abbrForSlug(slug);
   const state = abbr ? STATES[abbr] : undefined;
 
-  const [copied, setCopied] = useState(false);
+  const tabParam = useSearchParams()[0].get("tab");
+  const [tab, setTab] = useState<Tab>(tabParam === "state" ? "state" : "federal");
+  const [zipQuery, setZipQuery] = useState<{ zip: string } | null>(() => {
+    const zip = savedZip();
+    return zip ? { zip } : null;
+  });
+  const [fed, runFed] = useFederalLookup();
+  const [pickedId, setPickedId] = useState<string | null>(null);
   const [logging, setLogging] = useState<ActionKind | null>(null);
-  const [logged, setLogged] = useState<ActionLogResult | null>(null);
+  const [loggedByTab, setLoggedByTab] = useState<Partial<Record<Tab, ActionLogResult>>>({});
   const [error, setError] = useState<string | null>(null);
   const [lawmakers, setLawmakers] = useState<Lawmaker[]>([]);
   const [lookupStatus, setLookupStatus] = useState<LookupStatus>("idle");
   const [lookupError, setLookupError] = useState<string | null>(null);
   const [freshness, setFreshness] = useState<CivicDataFreshness | null>(null);
-  const zip = useMemo(() => savedZip(), []);
 
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [slug]);
 
-  // If we already know their zip from signup, don't make them ask — find the
-  // exact offices the moment the page loads. Location stays as the fallback.
   useEffect(() => {
-    if (!abbr || !zip) return;
+    setTab(tabParam === "state" ? "state" : "federal");
+  }, [tabParam]);
+
+  // One ZIP resolves both the federal Rep and the exact state lawmakers. A
+  // ZIP saved at signup runs this the moment the page loads.
+  useEffect(() => {
+    if (!abbr || !zipQuery) return;
+    const { zip } = zipQuery;
     let cancelled = false;
+    runFed(zip, abbr);
     setLookupStatus("loading");
     setLookupError(null);
     geocodeZip(zip)
@@ -76,6 +100,7 @@ export default function Action() {
       })
       .catch((lookupFailure: unknown) => {
         if (cancelled) return;
+        setLawmakers([]);
         setLookupStatus("failed");
         setLookupError(
           lookupFailure instanceof Error && lookupFailure.message === "zip_not_found"
@@ -86,7 +111,7 @@ export default function Action() {
     return () => {
       cancelled = true;
     };
-  }, [abbr, zip]);
+  }, [abbr, zipQuery, runFed]);
 
   useEffect(() => {
     let cancelled = false;
@@ -103,10 +128,7 @@ export default function Action() {
     };
   }, []);
 
-  const action = useMemo(
-    () => (state && abbr ? derivePrimaryAction(state, STATE_AI_SNAPSHOTS[abbr]) : null),
-    [state, abbr],
-  );
+  const action = useMemo(() => (state ? derivePrimaryAction(state) : null), [state]);
 
   if (!state || !action || !abbr) {
     return (
@@ -126,13 +148,11 @@ export default function Action() {
     );
   }
 
-  const callScript = lawmakers.length > 0 ? exactConstituentScript() : action.script;
-
-  const copy = () => {
-    navigator.clipboard?.writeText(callScript);
-    setCopied(true);
-    setTimeout(() => setCopied(false), 1600);
-  };
+  const fedResult = fed.status === "ready" ? fed.result : null;
+  const rep = fedResult ? scriptRep(fedResult, pickedId) : undefined;
+  const busy = fed.status === "loading" || lookupStatus === "loading";
+  const logged = loggedByTab[tab];
+  const exec = state.executiveTarget;
 
   const findExactLawmakers = () => {
     if (lookupStatus === "locating" || lookupStatus === "loading") return;
@@ -171,10 +191,12 @@ export default function Action() {
 
   const log = async (kind: ActionKind) => {
     if (logged || logging) return;
+    const loggedTab = tab;
     setError(null);
     setLogging(kind);
     try {
-      setLogged(await logAction(abbr, kind));
+      const result = await logAction(abbr, kind);
+      setLoggedByTab((prev) => ({ ...prev, [loggedTab]: result }));
     } catch {
       setError("Could not log this yet. Please try again.");
     } finally {
@@ -195,124 +217,238 @@ export default function Action() {
         <p className="actlede">{action.headline}</p>
 
         <div className="acttrack">
-        <div className="actstep actnode">
-          <span className="actdot">1</span>
-          <p className="actk">find exact offices</p>
-          {zip && lookupStatus !== "failed" ? (
-            <button className="targetbtn" disabled type="button">
-              {lookupStatus === "ready"
-                ? "Exact offices found ✓"
-                : `finding your offices (${zip})…`}
-            </button>
-          ) : (
-            <button
-              className="targetbtn"
-              disabled={lookupStatus === "locating" || lookupStatus === "loading"}
-              onClick={findExactLawmakers}
-              type="button"
-            >
-              {lookupButtonLabel(lookupStatus)}
-            </button>
-          )}
-          <p className="actfallback">
-            <a className="actlink" href={action.targetUrl} rel="noreferrer" target="_blank">
-              Prefer not to share location? Use the official {state.name} lookup →
-            </a>
-          </p>
-          {lawmakers.length > 0 && (
-            <div className="lawmakers">
-              {lawmakers.map((lawmaker) => (
-                <a
-                  className="lawcard"
-                  href={
-                    lawmaker.phone
-                      ? `tel:${phoneHref(lawmaker.phone)}`
-                      : lawmaker.url ?? action.targetUrl
-                  }
-                  key={`${lawmaker.id}-${lawmaker.chamber}`}
-                  rel={lawmaker.phone ? undefined : "noreferrer"}
-                  target={lawmaker.phone ? undefined : "_blank"}
-                >
-                  <b className="lawname">{lawmaker.name}</b>
-                  <span className="lawmeta">
-                    {lawmaker.chamberName}
-                    {lawmaker.district ? ` · district ${lawmaker.district}` : ""}
-                  </span>
-                  <span className="lawcall">
-                    {lawmaker.phone ? `Call ${lawmaker.phone} →` : "Official page →"}
-                  </span>
-                </a>
-              ))}
-            </div>
-          )}
-          {lookupError && <p className="actnote errorline">{lookupError}</p>}
-          <p className="actnote">
-            Your browser asks first. RTI uses your location once to find public state lawmakers and
-            does not save it.
-          </p>
-        </div>
-
-        <div className="actstep actnode">
-          <span className="actdot">2</span>
-          <p className="actk">say this on the call</p>
-          <div className="script">
-            <button className={`copy${copied ? " done" : ""}`} onClick={copy}>
-              {copied ? "copied ✓" : "copy"}
-            </button>
-            <span>{callScript}</span>
-          </div>
-          <p className="actnote">
-            Use this as a call script, not a copy-paste blast. If the office is closed, leave it as a
-            voicemail. If exact offices do not load, use the official lookup link above.
-          </p>
-        </div>
-
-        <div className="actstep actnode">
-          <span className="actdot">3</span>
-          <p className="actk">mark it done</p>
-          <div className="confirm">
-            <button
-              className="confirmbtn"
-              disabled={Boolean(logged || logging)}
-              onClick={() => void log("call")}
-            >
-              {logging === "call" ? "logging…" : "✓ I called"}
-            </button>
-            <button
-              className="confirmbtn"
-              disabled={Boolean(logged || logging)}
-              onClick={() => void log("voicemail")}
-            >
-              {logging === "voicemail" ? "logging…" : "✓ I left a voicemail"}
-            </button>
-            <button
-              className="confirmbtn"
-              disabled={Boolean(logged || logging)}
-              onClick={() => void log("email_fallback")}
-            >
-              {logging === "email_fallback" ? "logging…" : "✓ I used email"}
-            </button>
-          </div>
-          {error && <p className="confirmed errorline">{error}</p>}
-          {logged && (
-            <p className="confirmed">
-              logged{logged.source === "local" ? " on this browser" : ""} — your action{" "}
-              <b>#{logged.rank.toLocaleString()}</b>. thank you for adding your voice. tell a friend
-              and the count climbs.
+          <div className="actstep actnode">
+            <span className="actdot">1</span>
+            <p className="actk">find your exact offices</p>
+            <ZipForm
+              initialZip={zipQuery?.zip}
+              busy={busy}
+              onZip={(zip) => {
+                setPickedId(null);
+                saveZip(zip);
+                setZipQuery({ zip });
+              }}
+            />
+            {zipQuery && (
+              <p className="actnote">
+                {fed.status === "loading" && "Finding your US Rep… "}
+                {fed.status === "ready" &&
+                  (fedResult?.house.length === 0
+                    ? "House seat vacant or unmapped. Use the official lookup or call your US Senators below. "
+                    : `US Rep found${fedResult && fedResult.house.length > 1 ? "s" : ""} ✓ `)}
+                {lookupStatus === "loading" && "Finding your state lawmakers…"}
+                {lookupStatus === "ready" && `${state.name} lawmakers found ✓`}
+              </p>
+            )}
+            {fed.status === "failed" && <p className="actnote errorline">{fed.error}</p>}
+            <p className="actnote">
+              One ZIP finds your US Representative and your {state.name} lawmakers. RTI does not
+              store it; your browser remembers it for next time.
             </p>
-          )}
-        </div>
+          </div>
+
+          <div className="actstep actnode">
+            <span className="actdot">2</span>
+            <p className="actk">make the call</p>
+            <div className="calltabs" role="tablist" aria-label="Which call">
+              <button
+                className={`calltab${tab === "federal" ? " on" : ""}`}
+                type="button"
+                role="tab"
+                aria-selected={tab === "federal"}
+                onClick={() => setTab("federal")}
+              >
+                <small>federal · call first</small>
+                H.R. 11301
+              </button>
+              <button
+                className={`calltab${tab === "state" ? " on" : ""}`}
+                type="button"
+                role="tab"
+                aria-selected={tab === "state"}
+                onClick={() => setTab("state")}
+              >
+                <small>state</small>
+                {state.name}
+              </button>
+            </div>
+
+            {tab === "federal" ? (
+              <div className="tabpanel" role="tabpanel">
+                {fedResult ? (
+                  <FederalCards result={fedResult} pickedId={rep?.id ?? null} onPick={setPickedId} />
+                ) : (
+                  <p className="actnote">
+                    Enter your ZIP above to see your exact US Rep with a one-tap call button.{" "}
+                    <a className="actlink" href={HOUSE_LOOKUP_URL} rel="noreferrer" target="_blank">
+                      Or use the official House lookup →
+                    </a>
+                  </p>
+                )}
+                <p className="fedlabel">say this on the call</p>
+                <ScriptBox script={federalScriptFor(rep, state.name)} />
+                <p className="actnote">
+                  <Link className="actlink" to={TRACE_PATH}>
+                    What H.R. 11301 says, in plain English →
+                  </Link>
+                </p>
+              </div>
+            ) : (
+              <div className="tabpanel" role="tabpanel">
+                {exec && (
+                  <div className="fedcards">
+                    <div className="fedcard ec">
+                      <span className="ecbadge">call first · holds the veto</span>
+                      <b className="fedname">{exec.name}</b>
+                      <span className="lawmeta">{exec.role}</span>
+                      <span className="fedwhy">{exec.note}</span>
+                      <div className="fedbtns">
+                        {exec.phone && (
+                          <a className="callbtn" href={telHref(exec.phone)}>
+                            Call {exec.phone}
+                          </a>
+                        )}
+                        <a className="actlink" href={exec.url} rel="noreferrer" target="_blank">
+                          Official contact form →
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                )}
+                <p className="statefirst">{action.context}</p>
+                {state.liveBills && state.liveBills.length > 0 && (
+                  <>
+                    <p className="fedlabel">live {state.name} bills</p>
+                    <div className="livebills">
+                      {state.liveBills.map((b) => (
+                        <a className="livebill" href={b.url} key={b.number} rel="noreferrer" target="_blank">
+                          <span className="billnum">{b.number}</span>
+                          <span className="livebilltitle">{b.title}</span>
+                          <span className="livebillstatus">{b.status}</span>
+                        </a>
+                      ))}
+                    </div>
+                  </>
+                )}
+
+                <p className="fedlabel">your {state.name} lawmakers</p>
+                {lawmakers.length > 0 ? (
+                  <div className="lawmakers">
+                    {lawmakers.map((lawmaker) => (
+                      <a
+                        className="lawcard"
+                        href={lawmaker.phone ? telHref(lawmaker.phone) : (lawmaker.url ?? action.targetUrl)}
+                        key={`${lawmaker.id}-${lawmaker.chamber}`}
+                        rel={lawmaker.phone ? undefined : "noreferrer"}
+                        target={lawmaker.phone ? undefined : "_blank"}
+                      >
+                        <b className="lawname">{lawmaker.name}</b>
+                        <span className="lawmeta">
+                          {lawmaker.chamberName}
+                          {lawmaker.district ? ` · district ${lawmaker.district}` : ""}
+                        </span>
+                        <span className="lawcall">
+                          {lawmaker.phone ? `Call ${lawmaker.phone} →` : "Official page →"}
+                        </span>
+                      </a>
+                    ))}
+                  </div>
+                ) : (
+                  <button
+                    className="targetbtn"
+                    disabled={lookupStatus === "locating" || lookupStatus === "loading"}
+                    onClick={findExactLawmakers}
+                    type="button"
+                  >
+                    {lookupButtonLabel(lookupStatus)}
+                  </button>
+                )}
+                {lawmakers.length > 0 && (
+                  <button
+                    className="fedpick"
+                    disabled={lookupStatus === "locating" || lookupStatus === "loading"}
+                    onClick={findExactLawmakers}
+                    type="button"
+                  >
+                    {lookupStatus === "locating" || lookupStatus === "loading"
+                      ? lookupButtonLabel(lookupStatus)
+                      : "Wrong district? Use exact browser location →"}
+                  </button>
+                )}
+                {lookupError && <p className="actnote errorline">{lookupError}</p>}
+                <p className="actfallback">
+                  <a className="actlink" href={action.targetUrl} rel="noreferrer" target="_blank">
+                    Prefer not to share location? Use the official {state.name} lookup →
+                  </a>
+                </p>
+                <p className="actnote">
+                  Your browser asks first. RTI uses your location once to find public state
+                  lawmakers and does not save it.
+                </p>
+                <p className="fedlabel">say this on the call</p>
+                <ScriptBox script={action.script} />
+              </div>
+            )}
+            <p className="actnote">
+              Use this as a call script, not a copy-paste blast. If the office is closed, leave it
+              as a voicemail.
+            </p>
+          </div>
+
+          <div className="actstep actnode">
+            <span className="actdot">3</span>
+            <p className="actk">mark it done</p>
+            <div className="confirm">
+              <button
+                className="confirmbtn"
+                disabled={Boolean(logged || logging)}
+                onClick={() => void log("call")}
+              >
+                {logging === "call" ? "logging…" : "✓ I called"}
+              </button>
+              <button
+                className="confirmbtn"
+                disabled={Boolean(logged || logging)}
+                onClick={() => void log("voicemail")}
+              >
+                {logging === "voicemail" ? "logging…" : "✓ I left a voicemail"}
+              </button>
+              <button
+                className="confirmbtn"
+                disabled={Boolean(logged || logging)}
+                onClick={() => void log("email_fallback")}
+              >
+                {logging === "email_fallback" ? "logging…" : "✓ I used email"}
+              </button>
+            </div>
+            {error && <p className="confirmed errorline">{error}</p>}
+            {logged && (
+              <p className="confirmed">
+                logged{logged.source === "local" ? " on this browser" : ""} · your action{" "}
+                <b>#{logged.rank.toLocaleString()}</b>. Thank you for adding your voice. Tell a
+                friend and the count climbs.
+              </p>
+            )}
+          </div>
         </div>
 
         <ActionSignup stateKey={abbr} stateName={state.name} />
 
+        <Link className="guidecard wide actguide" to={GUIDE_PATH}>
+          <span className="guidecardk">→ second action</span>
+          <b className="guidecardhead">Save the weights.</b>
+          <span className="guidecardbody">
+            Keep a verified offline copy of open models you are licensed to use.
+          </span>
+          <span className="actlink">Open the guide →</span>
+        </Link>
+
         <details className="secondary">
           <summary>why this recommendation + sources</summary>
           <div className="secondarybody">
-            <p className="rv">{action.context}</p>
             <p className="actk" style={{ marginTop: 16 }}>the ask</p>
             <p className="rv">{action.ask}</p>
-            <p className="actk" style={{ marginTop: 16 }}>official links + provenance</p>
+            <p className="actk" style={{ marginTop: 16 }}>official contacts</p>
             <div className="linkgrid">
               {state.contacts.map((c) => (
                 <a className="sourcelink" href={c.url} key={c.label} rel="noreferrer" target="_blank">
@@ -320,6 +456,24 @@ export default function Action() {
                   <span>{c.note}</span>
                 </a>
               ))}
+            </div>
+            <p className="actk" style={{ marginTop: 16 }}>
+              sources · checked {state.verifiedAt}
+            </p>
+            <div className="linkgrid">
+              {state.sources.map((s) =>
+                s.url ? (
+                  <a className="sourcelink" href={s.url} key={s.label} rel="noreferrer" target="_blank">
+                    <b>{s.label}</b>
+                    <span>{s.note}</span>
+                  </a>
+                ) : (
+                  <div className="sourcelink" key={s.label}>
+                    <b>{s.label}</b>
+                    <span>{s.note}</span>
+                  </div>
+                ),
+              )}
             </div>
           </div>
         </details>
@@ -373,12 +527,4 @@ function lookupErrorMessage(error: unknown) {
     return "No exact state lawmakers came back. Use the official lookup instead.";
   }
   return "Could not find exact offices yet. Use the official lookup instead.";
-}
-
-function exactConstituentScript() {
-  return `Hi, I live in your district. I'm calling as a constituent to ask the member to protect lawful local and open-source AI.\n\nPeople should not need a license or platform approval just to run an open model on their own computer. Please support clear safe-harbor language for lawful local AI ownership, research, model modification, open-source publication, and local execution.\n\nCan you tell me where the member stands on licensing local AI?`;
-}
-
-function phoneHref(phone: string) {
-  return phone.replace(/[^\d+]/g, "");
 }

@@ -3,10 +3,10 @@
   "name": "Utah",
   "sourceUrl": "https://data.openstates.org/people/current/ut.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
-  "count": 104,
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
+  "count": 103,
   "upperCount": 29,
-  "lowerCount": 75,
+  "lowerCount": 74,
   "legislators": [
     {
       "id": "ocd-person/8487aadf-5bd8-46b1-97a3-2db855c534a0",
@@ -850,7 +850,8 @@
         "https://house.utleg.gov/rep/WELTOD",
         "https://house.utleg.gov/rep/WELTOD/",
         "https://le.utah.gov/data/legislators.json",
-        "https://www.linkedin.com/in/doug-welton-aab05028"
+        "https://www.linkedin.com/in/doug-welton-aab05028",
+        "https://www.linkedin.com/in/doug-welton-m-ed-aab05028"
       ]
     },
     {
@@ -2482,7 +2483,8 @@
         "https://house.utleg.gov/rep/HOLLIS",
         "https://house.utleg.gov/rep/HOLLIS/",
         "https://le.utah.gov/data/legislators.json",
-        "https://www.linkedin.com/in/sandra-hollins-48a28b192"
+        "https://www.linkedin.com/in/sandra-hollins-48a28b192",
+        "https://www.linkedin.com/in/sandra-hollins-l-c-s-w-48a28b192"
       ]
     },
     {
@@ -2814,34 +2816,6 @@
         "https://house.utleg.gov/rep/MILLET",
         "https://justfacts.votesmart.org/candidate/214330/tracy-miller",
         "https://www.linkedin.com/in/tracy-miller-3549b9122"
-      ]
-    },
-    {
-      "id": "ocd-person/3187c9ea-c509-45f3-9eb4-a8ba2d8fd7d9",
-      "name": "Trevor Lee",
-      "state": "UT",
-      "chamber": "lower",
-      "district": "16",
-      "party": "Republican",
-      "email": "tlee@le.utah.gov",
-      "phone": "801-721-7896",
-      "districtPhone": "801-721-7896",
-      "links": [
-        "https://house.utah.gov/rep/LEETA/",
-        "https://house.utleg.gov/rep/LEETA/",
-        "https://le.utah.gov/asp/billsintro/RepResults.asp?Listbox3=LEETA",
-        "https://le.utah.gov/Documents/demographic/profiles/2022/House_Dist16.pdf"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Trevor_Lee",
-        "https://en.wikipedia.org/wiki/Trevor_Lee_(politician)",
-        "https://house.utah.gov/rep/LEETA",
-        "https://house.utah.gov/rep/LEETA/",
-        "https://house.utleg.gov/rep/LEETA",
-        "https://house.utleg.gov/rep/LEETA/",
-        "https://justfacts.votesmart.org/candidate/biography/204605/trevor-lee",
-        "https://le.utah.gov/data/legislators.json",
-        "https://www.linkedin.com/in/trevor-lee-025b64a1"
       ]
     },
     {

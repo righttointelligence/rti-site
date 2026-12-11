@@ -3,7 +3,7 @@
   "name": "Alabama",
   "sourceUrl": "https://data.openstates.org/people/current/al.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
   "count": 140,
   "upperCount": 35,
   "lowerCount": 105,
@@ -18,9 +18,11 @@
       "email": "adline.clarke@alhouse.gov",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Clarke",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100579&OID_PERSON=7425"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Clarke",
         "https://ballotpedia.org/Adline_C._Clarke",
         "https://en.wikipedia.org/wiki/Adline_Clarke",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -40,9 +42,11 @@
       "email": "staterep@co.escambia.al.us",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Baker",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100548&OID_PERSON=8303"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Baker",
         "https://ballotpedia.org/Alan_Baker",
         "https://en.wikipedia.org/wiki/Alan_Baker_(politician)",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -134,9 +138,11 @@
       "districtPhone": "256-539-5441",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=daniels",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100534&OID_PERSON=7711"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=daniels",
         "https://ballotpedia.org/Anthony_Daniels",
         "https://en.wikipedia.org/wiki/Anthony_Daniels_(politician)",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -188,9 +194,11 @@
       "districtPhone": "205-620-6610",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=mooney",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100524&OID_PERSON=7699"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=mooney",
         "https://ballotpedia.org/Arnold_Mooney",
         "https://en.wikipedia.org/wiki/Arnold_Mooney",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -223,7 +231,8 @@
         "https://justfacts.votesmart.org/candidate/57118/arthur-orr",
         "https://www.legislature.state.al.us/aliswww/ISD/ALSenator.aspx?NAME=Orr&OID_SPONSOR=100446&OID_PERSON=5527&SESSNAME=Regular%20Session%202022",
         "https://www.legislature.state.al.us/aliswww/ISD/ALSenator.aspx?OID_SPONSOR=100446&OID_PERSON=5527",
-        "https://www.legislature.state.al.us/aliswww/ISD/Senate/ALSenators.aspx"
+        "https://www.legislature.state.al.us/aliswww/ISD/Senate/ALSenators.aspx",
+        "https://www.linkedin.com/in/arthur-orr-0740885"
       ]
     },
     {
@@ -236,9 +245,11 @@
       "email": "artis.mccampbell@alhouse.gov",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=mccampbell",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100553&OID_PERSON=5544"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=mccampbell",
         "https://ballotpedia.org/Artis_J._McCampbell",
         "https://en.wikipedia.org/wiki/Artis_J._McCampbell",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -259,9 +270,11 @@
       "email": "barbara.boyd@alhouse.gov",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Boyd",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100513&OID_PERSON=1022"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Boyd",
         "https://ballotpedia.org/Barbara_Boyd,_Alabama_Representative",
         "https://en.wikipedia.org/wiki/Barbara_Boyd_(Alabama_politician)",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -283,9 +296,11 @@
       "districtPhone": "251-208-5481",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Drummond",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100585&OID_PERSON=7712"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Drummond",
         "https://ballotpedia.org/Barbara_Drummond",
         "https://en.wikipedia.org/wiki/Barbara_Drummond",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -328,9 +343,11 @@
       "districtPhone": "205-907-5091",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Robbins",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?NAME=District%2033&OID_SPONSOR=9100514&OID_PERSON=91090&SESSNAME="
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Robbins",
         "https://ballotpedia.org/Alabama_House_of_Representatives_District_33",
         "https://ballotpedia.org/Ben_Robbins",
         "https://en.wikipedia.org/wiki/Ben_Robbins_(politician)",
@@ -352,9 +369,11 @@
       "email": "berry.forte@alhouse.gov",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Forte",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100566&OID_PERSON=6664"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Forte",
         "https://ballotpedia.org/Berry_Forte",
         "https://en.wikipedia.org/wiki/Berry_Forte",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -375,11 +394,15 @@
       "phone": "205-361-5262",
       "districtPhone": "205-361-5262",
       "links": [
-        "https://alison.legislature.state.al.us/house-leaders-members"
+        "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Lamb"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Lamb",
         "https://ballotpedia.org/Bill_Lamb",
+        "https://en.wikipedia.org/wiki/Bill_Lamb_(politician)",
         "https://gql.api.alison.legislature.state.al.us/graphql",
+        "https://justfacts.votesmart.org/candidate/biography/201859/bill-lamb",
         "https://www.linkedin.com/in/bill-lamb-380b0178"
       ]
     },
@@ -395,9 +418,11 @@
       "districtPhone": "256-201-0154",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Fincher",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100518&OID_PERSON=3191"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Fincher",
         "https://ballotpedia.org/Bob_Fincher",
         "https://en.wikipedia.org/wiki/Bob_Fincher",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -426,7 +451,8 @@
         "https://justfacts.votesmart.org/candidate/27551/bobby-singleton",
         "https://www.legislature.state.al.us/aliswww/ISD/ALSenator.aspx?NAME=Singleton&OID_SPONSOR=100467&OID_PERSON=4471&SESSNAME=Regular%20Session%202022",
         "https://www.legislature.state.al.us/aliswww/ISD/ALSenator.aspx?OID_SPONSOR=100467&OID_PERSON=4471",
-        "https://www.legislature.state.al.us/aliswww/ISD/Senate/ALSenators.aspx"
+        "https://www.legislature.state.al.us/aliswww/ISD/Senate/ALSenators.aspx",
+        "https://www.linkedin.com/in/bobby-singleton-06487066"
       ]
     },
     {
@@ -439,9 +465,11 @@
       "email": "brett.easterbrook@yahoo.com",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=easterbrook",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100547&OID_PERSON=8505"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=easterbrook",
         "https://ballotpedia.org/Brett_Easterbrook",
         "https://en.wikipedia.org/wiki/Brett_Easterbrook",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -483,8 +511,11 @@
       "email": "bryan.brinyark@alhouse.gov",
       "phone": "205-759-5773",
       "districtPhone": "205-759-5773",
-      "links": [],
+      "links": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=brinyark"
+      ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=brinyark",
         "https://ballotpedia.org/Bryan_Brinyark",
         "https://brinyark.com/about",
         "https://en.wikipedia.org/wiki/Bryan_Brinyark",
@@ -503,9 +534,11 @@
       "phone": "256-201-1116",
       "districtPhone": "256-201-1116",
       "links": [
-        "https://alison.legislature.state.al.us/house-leaders-members"
+        "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Robertson"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Robertson",
         "https://ballotpedia.org/Chad_Robertson_(Alabama)",
         "https://en.wikipedia.org/wiki/Chad_Robertson",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -556,7 +589,8 @@
         "https://justfacts.votesmart.org/candidate/biography/143782/chris-blackshear",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?NAME=Blackshear&OID_SPONSOR=100562&OID_PERSON=7981&SESSNAME=",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100562&OID_PERSON=7981",
-        "https://www.legislature.state.al.us/aliswww/ISD/House/ALRepresentatives.aspx"
+        "https://www.legislature.state.al.us/aliswww/ISD/House/ALRepresentatives.aspx",
+        "https://www.linkedin.com/in/chris-blackshear-16421937"
       ]
     },
     {
@@ -595,9 +629,11 @@
       "districtPhone": "205-248-5140",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=england",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100552&OID_PERSON=5543"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=england",
         "https://ballotpedia.org/Christopher_J._England",
         "https://en.wikipedia.org/wiki/Christopher_J._England",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -618,9 +654,11 @@
       "email": "chris.pringle@alhouse.gov",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=pringle",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100583&OID_PERSON=1109"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=pringle",
         "https://ballotpedia.org/Chris_Pringle",
         "https://en.wikipedia.org/wiki/Chris_Pringle_(politician)",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -643,9 +681,11 @@
       "districtPhone": "334-261-0568",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Sells",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100572&OID_PERSON=7702"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Sells",
         "https://ballotpedia.org/Chris_Sells",
         "https://en.wikipedia.org/wiki/Chris_Sells",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -664,8 +704,11 @@
       "district": "12",
       "party": "Republican",
       "email": "cindy.myrex@alhouse.gov",
-      "links": [],
+      "links": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=myrex"
+      ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=myrex",
         "https://ballotpedia.org/Cindy_Myrex",
         "https://en.wikipedia.org/wiki/Cindy_Myrex",
         "https://www.linkedin.com/in/cindy-myrex-89958684",
@@ -707,9 +750,11 @@
       "email": "corley.ellis@alhouse.gov",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Ellis",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100522&OID_PERSON=8129"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Ellis",
         "https://ballotpedia.org/Corley_Ellis",
         "https://en.wikipedia.org/wiki/Corley_Ellis",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -731,9 +776,11 @@
       "districtPhone": "334-501-7133",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Lipscomb",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100511&OID_PERSON=8499"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Lipscomb",
         "https://ballotpedia.org/B._Craig_Lipscomb",
         "https://en.wikipedia.org/wiki/Craig_Lipscomb",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -754,9 +801,11 @@
       "phone": "205-349-9183",
       "districtPhone": "205-349-9183",
       "links": [
-        "https://alison.legislature.state.al.us/house-leaders-members"
+        "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Curtis%20Travis"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Curtis%20Travis",
         "https://ballotpedia.org/Curtis_Travis",
         "https://en.wikipedia.org/wiki/Curtis_Travis",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -821,9 +870,11 @@
       "email": "dannygarrett44@gmail.com",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=garrett",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100525&OID_PERSON=7713"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=garrett",
         "https://ballotpedia.org/Danny_Garrett",
         "https://en.wikipedia.org/wiki/Danny_Garrett",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -846,9 +897,11 @@
       "districtPhone": "205-250-6604",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=faulkner",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100527&OID_PERSON=7693"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=faulkner",
         "https://ballotpedia.org/David_Faulkner",
         "https://en.wikipedia.org/wiki/David_Faulkner_(politician)",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -978,9 +1031,11 @@
       "party": "Republican",
       "email": "yarbrough4house@gmail.com",
       "links": [
-        "https://alison.legislature.state.al.us/house-leaders-members"
+        "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Yarbrough"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Yarbrough",
         "https://ballotpedia.org/Ernie_Yarbrough",
         "https://en.wikipedia.org/wiki/Ernie_Yarbrough",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -998,11 +1053,15 @@
       "phone": "251-620-7470",
       "districtPhone": "251-620-7470",
       "links": [
-        "https://alison.legislature.state.al.us/house-leaders-members"
+        "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Holk-Jones"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Holk-Jones",
         "https://ballotpedia.org/Frances_Holk-Jones",
+        "https://en.wikipedia.org/wiki/Frances_Holk-Jones",
         "https://gql.api.alison.legislature.state.al.us/graphql",
+        "https://justfacts.votesmart.org/candidate/biography/201830/frances-holk-jones",
         "https://www.linkedin.com/in/frances-holk-jones-b04038101"
       ]
     },
@@ -1028,7 +1087,9 @@
         "https://www.legislature.state.al.us/aliswww/ISD/ALSenator.aspx?NAME=Gudger&OID_SPONSOR=100447&OID_PERSON=8481&SESSNAME=Regular%20Session%202022",
         "https://www.legislature.state.al.us/aliswww/ISD/ALSenator.aspx?OID_SPONSOR=100447&OID_PERSON=8481",
         "https://www.legislature.state.al.us/aliswww/ISD/Senate/ALSenators.aspx",
-        "https://www.linkedin.com/in/garlan-gudger-939a3564"
+        "https://www.linkedin.com/in/garlan-gudger-939a3564",
+        "https://www.senatorgarlangudger.com",
+        "https://www.senatorgarlangudger.com/about"
       ]
     },
     {
@@ -1067,9 +1128,11 @@
       "email": "ginny.shaver@alhouse.gov",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Shaver",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100520&OID_PERSON=8501"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Shaver",
         "https://ballotpedia.org/Ginny_Shaver",
         "https://en.wikipedia.org/wiki/Ginny_Shaver",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -1111,8 +1174,11 @@
       "district": "13",
       "party": "Republican",
       "email": "greg.barnes@alhouse.gov",
-      "links": [],
+      "links": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=barnes"
+      ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=barnes",
         "https://ballotpedia.org/Greg_Barnes",
         "https://en.wikipedia.org/wiki/Greg_Barnes",
         "https://justfacts.votesmart.org/candidate/biography/201825/greg-barnes"
@@ -1126,9 +1192,14 @@
       "district": "11",
       "party": "Republican",
       "email": "heathallbright@gmail.com",
-      "links": [],
+      "links": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Allbright"
+      ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Allbright",
         "https://ballotpedia.org/Heath_Allbright",
+        "https://en.wikipedia.org/wiki/Heath_Allbright",
+        "https://justfacts.votesmart.org/candidate/biography/223239/heath-allbright",
         "https://www.linkedin.com/in/heath-allbright-3b817b117"
       ]
     },
@@ -1197,6 +1268,7 @@
         "https://ballotpedia.org/Jack_W._Williams",
         "https://en.wikipedia.org/wiki/Jack_W._Williams_(politician)",
         "https://gql.api.alison.legislature.state.al.us/graphql",
+        "https://justfacts.votesmart.org/candidate/biography/153872/jack-williams",
         "https://www.legislature.state.al.us/aliswww/ISD/ALSenator.aspx?NAME=Williams&OID_SPONSOR=100477&OID_PERSON=7707&SESSNAME=Regular%20Session%202022",
         "https://www.legislature.state.al.us/aliswww/ISD/ALSenator.aspx?OID_SPONSOR=100477&OID_PERSON=7707",
         "https://www.legislature.state.al.us/aliswww/ISD/Senate/ALSenators.aspx"
@@ -1231,9 +1303,11 @@
       "email": "jamie.kiel@alhouse.gov",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Kiel",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100498&OID_PERSON=8495"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Kiel",
         "https://ballotpedia.org/Jamie_Kiel",
         "https://en.wikipedia.org/wiki/Jamie_Kiel",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -1275,10 +1349,15 @@
       "email": "jeana.ross@alhouse.gov",
       "phone": "256-582-0619",
       "districtPhone": "256-582-0619",
-      "links": [],
+      "links": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Ross"
+      ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Ross",
         "https://ballotpedia.org/Jeana_Ross",
         "https://education.ua.edu/jeana-ross-2",
+        "https://en.wikipedia.org/wiki/Jeana_Ross",
+        "https://justfacts.votesmart.org/candidate/214985/jeana-ross?categoryId=5&type=V,S,R,E,F,P",
         "https://www.linkedin.com/in/jeana-ross-4a19a986"
       ]
     },
@@ -1289,14 +1368,16 @@
       "chamber": "lower",
       "district": "87",
       "party": "Republican",
-      "email": "jeff.sorrells@alhouse.gov",
+      "email": "jeffs@fnbhartford.com",
       "phone": "205-620-6610",
       "districtPhone": "205-620-6610",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Sorrells",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100569&OID_PERSON=8510"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Sorrells",
         "https://ballotpedia.org/Jeff_Sorrells",
         "https://en.wikipedia.org/wiki/Jeff_Sorrells",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -1318,10 +1399,13 @@
       "phone": "251-620-9384",
       "districtPhone": "251-620-9384",
       "links": [
-        "https://alison.legislature.state.al.us/house-leaders-members"
+        "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Fidler"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Fidler",
         "https://ballotpedia.org/Jennifer_Fidler",
+        "https://en.wikipedia.org/wiki/Jennifer_Fidler",
         "https://gql.api.alison.legislature.state.al.us/graphql"
       ]
     },
@@ -1335,9 +1419,11 @@
       "email": "jeremy.gray@alhouse.gov",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Gray",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100565&OID_PERSON=8509"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Gray",
         "https://ballotpedia.org/Jeremy_Gray",
         "https://en.wikipedia.org/wiki/Jeremy_Gray_(politician)",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -1358,9 +1444,11 @@
       "phone": "334-549-0782",
       "districtPhone": "334-549-0782",
       "links": [
-        "https://alison.legislature.state.al.us/house-leaders-members"
+        "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Starnes"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Starnes",
         "https://ballotpedia.org/Jerry_Starnes",
         "https://en.wikipedia.org/wiki/Jerry_Starnes",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -1378,9 +1466,11 @@
       "email": "jwcarns@gmail.com",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Carns",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100529&OID_PERSON=1028"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Carns",
         "https://ballotpedia.org/Jim_Carns",
         "https://en.wikipedia.org/wiki/Jim_Carns",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -1402,9 +1492,11 @@
       "districtPhone": "205-838-1990",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Jim%20Hill",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100531&OID_PERSON=7696"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Jim%20Hill",
         "https://ballotpedia.org/Jim_Hill_(Alabama)",
         "https://en.wikipedia.org/wiki/Jim_Hill_(Alabama_politician)",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -1425,9 +1517,11 @@
       "email": "joe.lovvorn@alhouse.gov",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=lovvorn",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100561&OID_PERSON=8119"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=lovvorn",
         "https://ballotpedia.org/Joe_Lovvorn",
         "https://en.wikipedia.org/wiki/Joe_Lovvorn",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -1468,16 +1562,20 @@
       "email": "juandalynn.givan@alhouse.gov",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=givan",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100541&OID_PERSON=6665"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=givan",
         "https://ballotpedia.org/Juandalynn_Givan",
         "https://en.wikipedia.org/wiki/Juandalynn_Givan",
+        "https://givanlaw.com",
         "https://gql.api.alison.legislature.state.al.us/graphql",
         "https://justfacts.votesmart.org/candidate/121471/juandalynn-givan",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?NAME=Givan&OID_SPONSOR=100541&OID_PERSON=6665&SESSNAME=",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100541&OID_PERSON=6665",
-        "https://www.legislature.state.al.us/aliswww/ISD/House/ALRepresentatives.aspx"
+        "https://www.legislature.state.al.us/aliswww/ISD/House/ALRepresentatives.aspx",
+        "https://www.linkedin.com/in/juandalynn-givan-2b5398316"
       ]
     },
     {
@@ -1495,6 +1593,7 @@
       "sources": [
         "https://alsenaterepublicans.org/representatives/0012-keith-kelley",
         "https://ballotpedia.org/Keith_Kelley",
+        "https://en.wikipedia.org/wiki/Keith_Kelley",
         "https://gql.api.alison.legislature.state.al.us/graphql",
         "https://justfacts.votesmart.org/candidate/biography/201804/keith-kelley",
         "https://www.linkedin.com/in/keith-kelley-7b711061"
@@ -1511,6 +1610,8 @@
       "links": [],
       "sources": [
         "https://ballotpedia.org/Kelvin_Datcher",
+        "https://en.wikipedia.org/wiki/Kelvin_Datcher",
+        "https://justfacts.votesmart.org/candidate/biography/219927/kelvin-datcher",
         "https://www.linkedin.com/in/kelvindatcher"
       ]
     },
@@ -1524,10 +1625,13 @@
       "email": "kelvinj73@gmail.com",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Lawrence",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100551&OID_PERSON=7697"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Lawrence",
         "https://ballotpedia.org/Kelvin_Lawrence",
+        "https://en.wikipedia.org/wiki/Kelvin_Lawrence",
         "https://en.wikipedia.org/wiki/Kelvin_Lawrence_(politician)",
         "https://gql.api.alison.legislature.state.al.us/graphql",
         "https://justfacts.votesmart.org/candidate/biography/149963/kelvin-lawrence",
@@ -1549,16 +1653,19 @@
       "districtPhone": "205-626-9458",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=paschal",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=9100555&OID_PERSON=97694"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=paschal",
         "https://ballotpedia.org/Kenneth_Paschal",
         "https://en.wikipedia.org/wiki/Kenneth_Paschal",
         "https://gql.api.alison.legislature.state.al.us/graphql",
         "https://justfacts.votesmart.org/candidate/195795/kenneth-paschal",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?NAME=Paschal&OID_SPONSOR=110579&OID_PERSON=9302&SESSNAME=",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=9100555&OID_PERSON=97694",
-        "https://www.legislature.state.al.us/aliswww/ISD/House/ALRepresentatives.aspx"
+        "https://www.legislature.state.al.us/aliswww/ISD/House/ALRepresentatives.aspx",
+        "https://www.linkedin.com/in/kenneth-paschal-7643291a"
       ]
     },
     {
@@ -1573,9 +1680,11 @@
       "districtPhone": "334-834-8494",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=hassell",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?NAME=Hassell&OID_SPONSOR=9100560&OID_PERSON=998507&SESSNAME=Regular%20Session%202022"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=hassell",
         "https://ballotpedia.org/Kenyatt%C3%A9_Hassell",
         "https://en.wikipedia.org/wiki/Kenyatte_Hassell",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -1597,9 +1706,11 @@
       "phone": "256-248-4891",
       "districtPhone": "256-248-4891",
       "links": [
-        "https://alison.legislature.state.al.us/house-leaders-members"
+        "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Underwood"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Underwood",
         "https://ballotpedia.org/Kerry_Underwood",
         "https://en.wikipedia.org/wiki/Kerry_Underwood",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -1640,8 +1751,11 @@
       "district": "38",
       "party": "Republican",
       "email": "kristin.nelson@alhouse.gov",
-      "links": [],
+      "links": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=nelson"
+      ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=nelson",
         "https://ballotpedia.org/Kristin_Nelson_(Alabama)",
         "https://en.wikipedia.org/wiki/Kristin_Nelson_(politician)",
         "https://justfacts.votesmart.org/candidate/biography/228105/kristin-nelson"
@@ -1662,8 +1776,11 @@
       "sources": [
         "https://alsenaterepublicans.org/representatives/0011-jim-mcclendon",
         "https://ballotpedia.org/Lance_Bell",
+        "https://ballotpedia.org/Lance_Bell_(Alabama)",
+        "https://en.wikipedia.org/wiki/Lance_Bell",
         "https://gql.api.alison.legislature.state.al.us/graphql",
         "https://justfacts.votesmart.org/candidate/201801/lance-bell",
+        "https://justfacts.votesmart.org/candidate/biography/201801/lance-bell",
         "https://tfrblaw.com/attorneys/r-lance-bell",
         "https://www.linkedin.com/in/lance-bell-412bb170"
       ]
@@ -1700,14 +1817,16 @@
       "chamber": "lower",
       "district": "19",
       "party": "Democratic",
-      "email": "laura.hall@alhouse.org",
+      "email": "annihall19@gmail.com",
       "phone": "256-539-5441",
       "districtPhone": "256-539-5441",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Hall",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100499&OID_PERSON=1068"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Hall",
         "https://ballotpedia.org/Laura_Hall_(Alabama)",
         "https://en.wikipedia.org/wiki/Laura_Hall_(politician)",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -1727,9 +1846,11 @@
       "party": "Republican",
       "email": "leigh.hulsey@alhouse.gov",
       "links": [
-        "https://alison.legislature.state.al.us/house-leaders-members"
+        "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Hulsey"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Hulsey",
         "https://ballotpedia.org/Leigh_Hulsey",
         "https://en.wikipedia.org/wiki/Leigh_Hulsey",
         "https://gql.api.alison.legislature.state.al.us/graphql"
@@ -1766,13 +1887,18 @@
       "party": "Republican",
       "email": "mack.butler@alhouse.gov",
       "links": [
-        "https://alison.legislature.state.al.us/house-leaders-members"
+        "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Butler",
+        "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=85944&OID_PERSON=5352"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Butler",
         "https://ballotpedia.org/Mack_Butler",
         "https://en.wikipedia.org/wiki/Mack_Butler",
         "https://gql.api.alison.legislature.state.al.us/graphql",
         "https://justfacts.votesmart.org/candidate/biography/143699/mack-butler",
+        "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=85944&OID_PERSON=5352",
+        "https://www.legislature.state.al.us/aliswww/ISD/House/ALRepresentatives.aspx",
         "https://www.linkedin.com/in/mack-butler-457b5921"
       ]
     },
@@ -1785,9 +1911,11 @@
       "party": "Republican",
       "email": "marcusforhouse@gmail.com",
       "links": [
-        "https://alison.legislature.state.al.us/house-leaders-members"
+        "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Paramore"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Paramore",
         "https://ballotpedia.org/Marcus_Paramore",
         "https://en.wikipedia.org/wiki/Marcus_Paramore",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -1805,9 +1933,11 @@
       "email": "margie.wilcox@alhouse.gov",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Wilcox",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100586&OID_PERSON=7547"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Wilcox",
         "https://ballotpedia.org/Margie_Wilcox",
         "https://en.wikipedia.org/wiki/Margie_Wilcox",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -1828,9 +1958,13 @@
       "email": "marilyn.lands@alhouse.gov",
       "phone": "256-539-5441",
       "districtPhone": "256-539-5441",
-      "links": [],
+      "links": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=lands"
+      ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=lands",
         "https://ballotpedia.org/Marilyn_Lands",
+        "https://en.wikipedia.org/wiki/Marilyn_Lands",
         "https://www.linkedin.com/in/marilyn-lands-69b82a249"
       ]
     },
@@ -1843,9 +1977,11 @@
       "party": "Republican",
       "email": "mark.gidley@alhouse.gov",
       "links": [
-        "https://alison.legislature.state.al.us/house-leaders-members"
+        "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Gidley"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Gidley",
         "https://ballotpedia.org/Mark_Gidley",
         "https://en.wikipedia.org/wiki/Mark_Gidley",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -1861,10 +1997,13 @@
       "party": "Republican",
       "email": "mark.shirey@alhouse.gov",
       "links": [
-        "https://alison.legislature.state.al.us/house-leaders-members"
+        "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Shirey"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Shirey",
         "https://ballotpedia.org/Mark_Shirey",
+        "https://en.wikipedia.org/wiki/Mark_Shirey",
         "https://gql.api.alison.legislature.state.al.us/graphql",
         "https://www.linkedin.com/in/mark-shirey-o-d-38a38429"
       ]
@@ -1879,10 +2018,13 @@
       "email": "mamoor48@bellsouth.net",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=M.%20Moore",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100540&OID_PERSON=4462"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=M.%20Moore",
         "https://ballotpedia.org/Mary_Moore",
+        "https://en.wikipedia.org/wiki/Mary_Moore_(politician)",
         "https://gql.api.alison.legislature.state.al.us/graphql",
         "https://justfacts.votesmart.org/candidate/biography/27576/mary-moore",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?NAME=Moore&OID_SPONSOR=100540&OID_PERSON=4462&SESSNAME=",
@@ -1897,13 +2039,16 @@
       "chamber": "lower",
       "district": "96",
       "party": "Republican",
-      "email": "matt.simpson@alhouse.gov",
+      "email": "mattsimpsonal96@gmail.com",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Simpson",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100578&OID_PERSON=8514"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Simpson",
         "https://ballotpedia.org/Matt_Simpson",
+        "https://en.wikipedia.org/wiki/Matt_Simpson_(Alabama_politician)",
         "https://gql.api.alison.legislature.state.al.us/graphql",
         "https://justfacts.votesmart.org/candidate/biography/180610/matt-simpson",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?NAME=Simpson&OID_SPONSOR=100578&OID_PERSON=8514&SESSNAME=",
@@ -1921,12 +2066,15 @@
       "party": "Republican",
       "email": "matt.woods@alsenate.gov",
       "links": [
-        "https://alison.legislature.state.al.us/house-leaders-members"
+        "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alsenaterepublicans.org/representatives/005-matt-woods/"
       ],
       "sources": [
+        "https://alsenaterepublicans.org/representatives/005-matt-woods",
         "https://ballotpedia.org/Matt_Woods",
         "https://en.wikipedia.org/wiki/Matt_Woods_(politician)",
         "https://gql.api.alison.legislature.state.al.us/graphql",
+        "https://justfacts.votesmart.org/candidate/biography/201836/matt-woods",
         "https://www.linkedin.com/in/matthew-woods-20680883"
       ]
     },
@@ -1945,6 +2093,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Matthew_Hammett",
+        "https://ballotpedia.org/Matthew_Hammett_(Alabama)",
         "https://en.wikipedia.org/wiki/Matthew_Hammett",
         "https://gql.api.alison.legislature.state.al.us/graphql",
         "https://justfacts.votesmart.org/candidate/biography/201833/matthew-hammett"
@@ -1980,9 +2129,11 @@
       "phone": "256-218-3090",
       "districtPhone": "256-218-3090",
       "links": [
-        "https://alison.legislature.state.al.us/house-leaders-members"
+        "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Kirkland"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Kirkland",
         "https://ballotpedia.org/Mike_Kirkland",
         "https://en.wikipedia.org/wiki/Mike_Kirkland_(politician)",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -2006,6 +2157,7 @@
         "https://en.wikipedia.org/wiki/Mike_Shaw_(Alabama_politician)",
         "https://gql.api.alison.legislature.state.al.us/graphql",
         "https://justfacts.votesmart.org/candidate/biography/197169/mike-shaw",
+        "https://mikeshaw.net",
         "https://www.linkedin.com/in/shawnuff"
       ]
     },
@@ -2021,9 +2173,11 @@
       "districtPhone": "251-327-2794",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Bracy",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100580&OID_PERSON=6657"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Bracy",
         "https://ballotpedia.org/Napoleon_Bracy_Jr.",
         "https://en.wikipedia.org/wiki/Napoleon_Bracy_Jr.",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -2044,9 +2198,11 @@
       "email": "nathaniel.ledbetter@alhouse.gov",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Ledbetter",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100504&OID_PERSON=7698"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Ledbetter",
         "https://ballotpedia.org/Nathaniel_Ledbetter",
         "https://en.wikipedia.org/wiki/Nathaniel_Ledbetter",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -2088,9 +2244,13 @@
       "district": "63",
       "party": "Republican",
       "email": "norman.crow@alhouse.gov",
-      "links": [],
+      "links": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=crow"
+      ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=crow",
         "https://ballotpedia.org/Norman_Crow_(Alabama)",
+        "https://justfacts.votesmart.org/candidate/biography/196757/norman-crow",
         "https://www.linkedin.com/in/norman-crow-53b35990"
       ]
     },
@@ -2105,9 +2265,11 @@
       "phone": "205-417-1032",
       "districtPhone": "205-417-1032",
       "links": [
-        "https://alison.legislature.state.al.us/house-leaders-members"
+        "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Tillman"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Tillman",
         "https://ballotpedia.org/Ontario_Tillman",
         "https://en.wikipedia.org/wiki/Ontario_Tillman",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -2127,9 +2289,11 @@
       "districtPhone": "256-227-6674",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Parker%20Moore",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100484&OID_PERSON=8461"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Parker%20Moore",
         "https://ballotpedia.org/Parker_Moore",
         "https://en.wikipedia.org/wiki/Parker_Moore",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -2151,9 +2315,11 @@
       "phone": "334-414-7345",
       "districtPhone": "334-414-7345",
       "links": [
-        "https://alison.legislature.state.al.us/house-leaders-members"
+        "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=mcclammy"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=mcclammy",
         "https://ballotpedia.org/Patrice_McClammy",
         "https://en.wikipedia.org/wiki/Patrice_McClammy",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -2175,10 +2341,13 @@
       "phone": "205-370-5370",
       "districtPhone": "205-370-5370",
       "links": [
-        "https://alison.legislature.state.al.us/house-leaders-members"
+        "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Patrick%20Sellers"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Patrick%20Sellers",
         "https://ballotpedia.org/Patrick_Sellers",
+        "https://en.wikipedia.org/wiki/Patrick_Sellers_(politician)",
         "https://gql.api.alison.legislature.state.al.us/graphql",
         "https://justfacts.votesmart.org/candidate/biography/149985/patrick-sellers",
         "https://www.linkedin.com/in/patrick-sellers-68393048"
@@ -2196,9 +2365,11 @@
       "districtPhone": "334-792-9682",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Lee",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100568&OID_PERSON=6672"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Lee",
         "https://ballotpedia.org/Paul_Lee",
         "https://en.wikipedia.org/wiki/Paul_Lee_(politician)",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -2239,13 +2410,16 @@
       "party": "Democratic",
       "email": "phillip.ensler@gmail.com",
       "links": [
-        "https://alison.legislature.state.al.us/house-leaders-members"
+        "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Ensler"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Ensler",
         "https://ballotpedia.org/Phillip_Ensler",
         "https://en.wikipedia.org/wiki/Phillip_Ensler",
         "https://gql.api.alison.legislature.state.al.us/graphql",
-        "https://justfacts.votesmart.org/candidate/biography/201889/phillip-ensler"
+        "https://justfacts.votesmart.org/candidate/biography/201889/phillip-ensler",
+        "https://www.linkedin.com/in/phillip-ensler-25b124350"
       ]
     },
     {
@@ -2260,9 +2434,11 @@
       "districtPhone": "256-757-6679",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Pettus",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100481&OID_PERSON=7700"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Pettus",
         "https://ballotpedia.org/Phillip_Pettus",
         "https://en.wikipedia.org/wiki/Phillip_Pettus",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -2283,13 +2459,16 @@
       "phone": "256-714-6376",
       "districtPhone": "256-714-6376",
       "links": [
-        "https://alison.legislature.state.al.us/house-leaders-members"
+        "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=rigsby"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=rigsby",
         "https://ballotpedia.org/Phillip_Rigsby",
         "https://en.wikipedia.org/wiki/Phillip_Rigsby",
         "https://gql.api.alison.legislature.state.al.us/graphql",
-        "https://justfacts.votesmart.org/candidate/biography/201847/phillip-rigsby"
+        "https://justfacts.votesmart.org/candidate/biography/201847/phillip-rigsby",
+        "https://www.linkedin.com/in/phillip-rigsby-73747a94"
       ]
     },
     {
@@ -2302,9 +2481,11 @@
       "email": "chestnut4house@gmail.com",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=chestnut",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100549&OID_PERSON=8261"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=chestnut",
         "https://ballotpedia.org/Prince_Chestnut",
         "https://en.wikipedia.org/wiki/Prince_Chestnut",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -2393,12 +2574,15 @@
       "email": "rex.reynolds@alhouse.gov",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Reynolds",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100501&OID_PERSON=8445"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Reynolds",
         "https://ballotpedia.org/Rex_Reynolds",
         "https://en.wikipedia.org/wiki/Rex_Reynolds",
         "https://gql.api.alison.legislature.state.al.us/graphql",
+        "https://justfacts.votesmart.org/candidate/biography/176897/rex-reynolds",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?NAME=Reynolds&OID_SPONSOR=100501&OID_PERSON=8445&SESSNAME=",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100501&OID_PERSON=8445",
         "https://www.legislature.state.al.us/aliswww/ISD/House/ALRepresentatives.aspx",
@@ -2417,9 +2601,11 @@
       "districtPhone": "334-289-5664",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Rhett",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100573&OID_PERSON=8513"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Rhett",
         "https://ballotpedia.org/Rhett_Marques",
         "https://en.wikipedia.org/wiki/Rhett_Marques",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -2440,9 +2626,11 @@
       "phone": "334-797-7770",
       "districtPhone": "334-797-7770",
       "links": [
-        "https://alison.legislature.state.al.us/house-leaders-members"
+        "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Rehm"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Rehm",
         "https://ballotpedia.org/Rick_Rehm",
         "https://en.wikipedia.org/wiki/Rick_Rehm",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -2461,9 +2649,11 @@
       "districtPhone": "256-679-6490",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Whorton",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100502&OID_PERSON=7705"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Whorton",
         "https://ballotpedia.org/Ritchie_Whorton",
         "https://en.wikipedia.org/wiki/Ritchie_Whorton",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -2549,9 +2739,11 @@
       "phone": "205-242-9896",
       "districtPhone": "205-242-9896",
       "links": [
-        "https://alison.legislature.state.al.us/house-leaders-members"
+        "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Bolton"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Bolton",
         "https://ballotpedia.org/Ron_Bolton_(Alabama)",
         "https://en.wikipedia.org/wiki/Ron_Bolton_(politician)",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -2619,9 +2811,11 @@
       "email": "sam.jones@alhouse.gov",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Sam%20Jones",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100581&OID_PERSON=8515"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Sam%20Jones",
         "https://ballotpedia.org/Sam_Jones_(Alabama)",
         "https://en.wikipedia.org/wiki/Sam_Jones_(Alabama_politician)",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -2642,9 +2836,11 @@
       "email": "scott.stadthagen@alhouse.gov",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Stadthagen",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100489&OID_PERSON=8492"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Stadthagen",
         "https://ballotpedia.org/Scott_Stadthagen",
         "https://en.wikipedia.org/wiki/Scott_Stadthagen",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -2667,9 +2863,11 @@
       "districtPhone": "251-208-5480",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=stringer",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100584&OID_PERSON=8516"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=stringer",
         "https://ballotpedia.org/Shane_Stringer",
         "https://en.wikipedia.org/wiki/Shane_Stringer",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -2714,9 +2912,11 @@
       "email": "steve.clouse@alhouse.org",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Clouse",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100575&OID_PERSON=1035"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Clouse",
         "https://ballotpedia.org/Steve_Clouse",
         "https://en.wikipedia.org/wiki/Steve_Clouse",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -2734,14 +2934,16 @@
       "chamber": "lower",
       "district": "35",
       "party": "Republican",
-      "email": "steve.hurst@alhouse.gov",
+      "email": "repstevehurst98@gmail.com",
       "phone": "334-280-3276",
       "districtPhone": "334-280-3276",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Hurst",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100516&OID_PERSON=3294"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Hurst",
         "https://ballotpedia.org/Steve_Hurst",
         "https://en.wikipedia.org/wiki/Steve_Hurst",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -2774,6 +2976,7 @@
         "https://www.legislature.state.al.us/aliswww/ISD/ALSenator.aspx?NAME=Livingston&OID_SPONSOR=100451&OID_PERSON=7689&SESSNAME=Regular%20Session%202022",
         "https://www.legislature.state.al.us/aliswww/ISD/ALSenator.aspx?OID_SPONSOR=100451&OID_PERSON=7689",
         "https://www.legislature.state.al.us/aliswww/ISD/Senate/ALSenators.aspx",
+        "https://www.linkedin.com/in/senator-steve-livingston-33b4aa49",
         "https://www.linkedin.com/in/steve-livingston-33b4aa49"
       ]
     },
@@ -2788,9 +2991,11 @@
       "phone": "205-612-2433",
       "districtPhone": "205-612-2433",
       "links": [
-        "https://alison.legislature.state.al.us/house-leaders-members"
+        "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=DuBose"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=DuBose",
         "https://ballotpedia.org/Susan_DuBose",
         "https://en.wikipedia.org/wiki/Susan_DuBose",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -2810,9 +3015,11 @@
       "districtPhone": "256-328-1653",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=morris",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100559&OID_PERSON=8506"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=morris",
         "https://ballotpedia.org/TaShina_Morris",
         "https://en.wikipedia.org/wiki/Tashina_Morris",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -2835,9 +3042,11 @@
       "districtPhone": "256-260-2146",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=collins",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100488&OID_PERSON=6661"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=collins",
         "https://ballotpedia.org/Terri_Collins",
         "https://en.wikipedia.org/wiki/Terri_Collins",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -2858,9 +3067,11 @@
       "email": "jthomase68@gmail.com",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Jackson",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100550&OID_PERSON=1088"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Jackson",
         "https://ballotpedia.org/Thomas_%22Action%22_Jackson",
         "https://en.wikipedia.org/wiki/Thomas_Jackson_(Alabama_politician)",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -2906,9 +3117,11 @@
       "districtPhone": "205-300-4008",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Wadsworth",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100494&OID_PERSON=7704"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Wadsworth",
         "https://ballotpedia.org/Tim_Wadsworth",
         "https://en.wikipedia.org/wiki/Tim_Wadsworth",
         "https://gql.api.alison.legislature.state.al.us/graphql",
@@ -2936,8 +3149,10 @@
       "sources": [
         "https://alsenaterepublicans.org/representatives/002-tom-butler",
         "https://ballotpedia.org/Tom_Butler",
+        "https://ballotpedia.org/Tom_Butler_(Alabama)",
         "https://en.wikipedia.org/wiki/Tom_Butler_(Alabama_politician)",
         "https://gql.api.alison.legislature.state.al.us/graphql",
+        "https://justfacts.votesmart.org/candidate/biography/5594/tom-butler",
         "https://www.legislature.state.al.us/aliswww/ISD/ALSenator.aspx?NAME=Butler&OID_SPONSOR=100445&OID_PERSON=1010&SESSNAME=Regular%20Session%202022",
         "https://www.legislature.state.al.us/aliswww/ISD/ALSenator.aspx?OID_SPONSOR=100445&OID_PERSON=1010",
         "https://www.legislature.state.al.us/aliswww/ISD/Senate/ALSenators.aspx",
@@ -2954,15 +3169,19 @@
       "email": "tracy.estes@alhouse.gov",
       "links": [
         "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Estes",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100497&OID_PERSON=8494"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Estes",
         "https://ballotpedia.org/Tracy_Estes",
         "https://en.wikipedia.org/wiki/Tracy_Estes",
         "https://gql.api.alison.legislature.state.al.us/graphql",
+        "https://justfacts.votesmart.org/candidate/biography/180571/tracy-estes",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?NAME=Estes&OID_SPONSOR=100497&OID_PERSON=8494&SESSNAME=",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100497&OID_PERSON=8494",
-        "https://www.legislature.state.al.us/aliswww/ISD/House/ALRepresentatives.aspx"
+        "https://www.legislature.state.al.us/aliswww/ISD/House/ALRepresentatives.aspx",
+        "https://www.linkedin.com/in/tracy-estes-3a886715"
       ]
     },
     {
@@ -2997,13 +3216,16 @@
       "phone": "334-451-4589",
       "districtPhone": "334-451-4589",
       "links": [
-        "https://alison.legislature.state.al.us/house-leaders-members"
+        "https://alison.legislature.state.al.us/house-leaders-members",
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Stubbs"
       ],
       "sources": [
+        "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Stubbs",
         "https://ballotpedia.org/Troy_Stubbs",
         "https://en.wikipedia.org/wiki/Troy_Stubbs",
         "https://gql.api.alison.legislature.state.al.us/graphql",
-        "https://justfacts.votesmart.org/candidate/199958/troy-stubbs"
+        "https://justfacts.votesmart.org/candidate/199958/troy-stubbs",
+        "https://www.linkedin.com/in/troy-stubbs-1542ba280"
       ]
     },
     {
@@ -3022,6 +3244,7 @@
         "https://ballotpedia.org/Vivian_Figures",
         "https://en.wikipedia.org/wiki/Vivian_Davis_Figures",
         "https://gql.api.alison.legislature.state.al.us/graphql",
+        "https://justfacts.votesmart.org/candidate/biography/15216/vivian-figures",
         "https://www.legislature.state.al.us/aliswww/ISD/ALSenator.aspx?NAME=Figures&OID_SPONSOR=100476&OID_PERSON=1027&SESSNAME=Regular%20Session%202022",
         "https://www.legislature.state.al.us/aliswww/ISD/ALSenator.aspx?OID_SPONSOR=100476&OID_PERSON=1027",
         "https://www.legislature.state.al.us/aliswww/ISD/Senate/ALSenators.aspx",
@@ -3049,7 +3272,8 @@
         "https://justfacts.votesmart.org/candidate/biography/180577/wes-kitchens",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?NAME=Kitchens&OID_SPONSOR=100507&OID_PERSON=8496&SESSNAME=",
         "https://www.legislature.state.al.us/aliswww/ISD/ALRepresentative.aspx?OID_SPONSOR=100507&OID_PERSON=8496",
-        "https://www.legislature.state.al.us/aliswww/ISD/House/ALRepresentatives.aspx"
+        "https://www.legislature.state.al.us/aliswww/ISD/House/ALRepresentatives.aspx",
+        "https://www.linkedin.com/in/wes-kitchens-065550213"
       ]
     },
     {

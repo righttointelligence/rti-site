@@ -3,10 +3,10 @@
   "name": "New Mexico",
   "sourceUrl": "https://data.openstates.org/people/current/nm.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
-  "count": 112,
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
+  "count": 109,
   "upperCount": 42,
-  "lowerCount": 70,
+  "lowerCount": 67,
   "legislators": [
     {
       "id": "ocd-person/be61f240-c0ad-4a98-8ad5-d30f4c5f4a06",
@@ -24,25 +24,6 @@
         "https://en.wikipedia.org/wiki/Alan_Martinez",
         "https://www.linkedin.com/in/alanmartinez",
         "https://www.nmlegis.gov/Members/Legislator?SponCode=HMAAL",
-        "https://www.nmlegis.gov/Members/Legislator_List?T=R"
-      ]
-    },
-    {
-      "id": "ocd-person/c4caca3c-faa3-445f-91e0-cce9edd53a5a",
-      "name": "Andi Reeb",
-      "state": "NM",
-      "chamber": "lower",
-      "district": "64",
-      "party": "Republican",
-      "email": "andrea.reeb@nmlegis.gov",
-      "links": [
-        "https://www.nmlegis.gov/Members/Legislator?SponCode=HREEB"
-      ],
-      "sources": [
-        "https://andreareeb.com/meet-andrea",
-        "https://ballotpedia.org/Andrea_Reeb",
-        "https://en.wikipedia.org/wiki/Andrea_Reeb",
-        "https://www.nmlegis.gov/Members/Legislator?SponCode=HREEB",
         "https://www.nmlegis.gov/Members/Legislator_List?T=R"
       ]
     },
@@ -200,6 +181,7 @@
         "https://moejustice.com",
         "https://nmlegis.gov/Members/Legislator?SponCode=smaem",
         "https://www.linkedin.com/in/antonio-moe​-maestas-1262466",
+        "https://www.linkedin.com/in/sen-antonio-moe%E2%80%8B-maestas-1262466",
         "https://www.nmlegis.gov/Members/Legislator?SponCode=HMAES",
         "https://www.nmlegis.gov/Members/Legislator?SponCode=SMAEM",
         "https://www.nmlegis.gov/Members/Legislator_List?T=R",
@@ -724,6 +706,8 @@
       "district": "24",
       "party": "Democratic",
       "email": "liz.thomson@nmlegis.gov",
+      "phone": "505-946-5624",
+      "districtPhone": "505-946-5624",
       "links": [
         "https://www.nmlegis.gov/Members/Legislator?SponCode=HTHOE"
       ],
@@ -1025,26 +1009,6 @@
         "https://ballotpedia.org/Jimmy_Mason",
         "https://en.wikipedia.org/wiki/Jimmy_Mason_(politician)",
         "https://www.nmlegis.gov/Members/Legislator?SponCode=HMASO",
-        "https://www.nmlegis.gov/Members/Legislator_List?T=R"
-      ]
-    },
-    {
-      "id": "ocd-person/05309266-c7a0-455b-94f2-ebf1d436daff",
-      "name": "Joanne Ferrary",
-      "state": "NM",
-      "chamber": "lower",
-      "district": "37",
-      "party": "Democratic",
-      "email": "joanne.ferrary@nmlegis.gov",
-      "links": [
-        "https://www.nmlegis.gov/Members/Legislator?SponCode=HFERJ"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Joanne_J._Ferrary",
-        "https://en.wikipedia.org/wiki/Joanne_Ferrary",
-        "https://justfacts.votesmart.org/candidate/biography/139018/joanne-ferrary",
-        "https://www.linkedin.com/in/joanne-ferrary-74a6b559",
-        "https://www.nmlegis.gov/Members/Legislator?SponCode=HFERJ",
         "https://www.nmlegis.gov/Members/Legislator_List?T=R"
       ]
     },
@@ -1829,6 +1793,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Michelle_Abeyta",
+        "https://en.wikipedia.org/wiki/Michelle_Paulene_Abeyta",
         "https://www.linkedin.com/in/michelle-paulene-abeyta-8265b8173",
         "https://www.nmlegis.gov/members/Legislator?SponCode=HABMI"
       ]
@@ -2082,26 +2047,6 @@
         "https://en.wikipedia.org/wiki/Steve_D._Lanier",
         "https://justfacts.votesmart.org/candidate/biography/215387/steve-lanier",
         "https://www.nmlegis.gov/Members/Legislator?SponCode=SLANI"
-      ]
-    },
-    {
-      "id": "ocd-person/d5d0e9d9-bd6f-4f28-9a3f-13a56cadcc0f",
-      "name": "Susan Herrera",
-      "state": "NM",
-      "chamber": "lower",
-      "district": "41",
-      "party": "Democratic",
-      "email": "susan.herrera@nmlegis.gov",
-      "links": [
-        "https://www.linkedin.com/in/susan-herrera-62757815/",
-        "https://www.nmlegis.gov/Members/Legislator?SponCode=HHERS"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Susan_Herrera",
-        "https://en.wikipedia.org/wiki/Susan_K._Herrera",
-        "https://www.linkedin.com/in/susan-herrera-62757815",
-        "https://www.nmlegis.gov/Members/Legislator?SponCode=HHERS",
-        "https://www.nmlegis.gov/Members/Legislator_List?T=R"
       ]
     },
     {

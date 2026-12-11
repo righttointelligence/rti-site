@@ -3,10 +3,10 @@
   "name": "Minnesota",
   "sourceUrl": "https://data.openstates.org/people/current/mn.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
-  "count": 201,
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
+  "count": 200,
   "upperCount": 67,
-  "lowerCount": 134,
+  "lowerCount": 133,
   "legislators": [
     {
       "id": "ocd-person/09493dc0-a224-4cf6-a859-1384ffeda8a0",
@@ -54,7 +54,7 @@
       "chamber": "upper",
       "district": "50",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.alice.mann@senate.mn",
+      "email": "sen.alice.mann@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1270"
       ],
@@ -115,7 +115,7 @@
       "chamber": "upper",
       "district": "27",
       "party": "Republican",
-      "email": "sen.andrew.mathews@senate.mn",
+      "email": "sen.andrew.mathews@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1222"
       ],
@@ -158,7 +158,7 @@
       "chamber": "upper",
       "district": "16",
       "party": "Republican",
-      "email": "sen.andrew.lang@senate.mn",
+      "email": "sen.andrew.lang@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1223"
       ],
@@ -199,7 +199,7 @@
       "chamber": "upper",
       "district": "43",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.ann.rest@senate.mn",
+      "email": "sen.ann.rest@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1051"
       ],
@@ -222,7 +222,7 @@
       "chamber": "upper",
       "district": "45",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.ann.johnson.stewart@senate.mn",
+      "email": "sen.ann.johnson.stewart@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1243",
         "https://www.senate.mn/members/member_bio.html?member_id=1243"
@@ -266,7 +266,7 @@
       "chamber": "upper",
       "district": "14",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.aric.putnam@senate.mn",
+      "email": "sen.aric.putnam@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1249"
       ],
@@ -412,7 +412,7 @@
       "chamber": "upper",
       "district": "58",
       "party": "Republican",
-      "email": "sen.bill.lieske@senate.mn",
+      "email": "sen.bill.lieske@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1272",
         "https://www.senate.mn/members/member_bio.html?member_id=1272"
@@ -433,7 +433,7 @@
       "chamber": "upper",
       "district": "21",
       "party": "Republican",
-      "email": "sen.bill.weber@senate.mn",
+      "email": "sen.bill.weber@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1199"
       ],
@@ -495,7 +495,7 @@
       "chamber": "upper",
       "district": "59",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.bobby.champion@senate.mn",
+      "email": "sen.bobby.champion@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1212",
         "https://www.thechampion4change.com/"
@@ -520,7 +520,7 @@
       "chamber": "upper",
       "district": "42",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.bwestlin@senate.mn",
+      "email": "sen.bwestlin@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1266"
       ],
@@ -598,7 +598,7 @@
       "chamber": "upper",
       "district": "31",
       "party": "Republican",
-      "email": "sen.cal.bahr@senate.mn",
+      "email": "sen.cal.bahr@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1261"
       ],
@@ -639,7 +639,7 @@
       "chamber": "upper",
       "district": "24",
       "party": "Republican",
-      "email": "sen.carla.nelson@senate.mn",
+      "email": "sen.carla.nelson@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1178"
       ],
@@ -742,7 +742,7 @@
       "chamber": "upper",
       "district": "66",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.clare.oumou.verbeten@senate.mn",
+      "email": "sen.clare.oumou.verbeten@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1274"
       ],
@@ -750,6 +750,7 @@
         "https://ballotpedia.org/Clare_Oumou_Verbeten",
         "https://en.wikipedia.org/wiki/Clare_Oumou_Verbeten",
         "https://justfacts.votesmart.org/candidate/biography/207890/clare-verbeten",
+        "https://www.linkedin.com/in/clareoumouverbeten",
         "https://www.linkedin.com/in/clareverbeten",
         "https://www.senate.mn/api/members",
         "https://www.senate.mn/members/member_bio.html?mem_id=1274"
@@ -762,7 +763,7 @@
       "chamber": "upper",
       "district": "61",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.scott.dibble@senate.mn",
+      "email": "sen.scott.dibble@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1010"
       ],
@@ -904,7 +905,7 @@
       "chamber": "upper",
       "district": "60",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.doron.clark@senate.mn",
+      "email": "sen.doron.clark@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1275"
       ],
@@ -1005,7 +1006,7 @@
       "chamber": "upper",
       "district": "30",
       "party": "Republican",
-      "email": "sen.eric.lucero@senate.mn",
+      "email": "sen.eric.lucero@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1260"
       ],
@@ -1068,7 +1069,7 @@
       "chamber": "upper",
       "district": "56",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.erin.mayequade@senate.mn",
+      "email": "sen.erin.mayequade@mnsenate.gov",
       "links": [
         "https://erinmayequade.com/",
         "https://www.senate.mn/members/member_bio.html?mem_id=1271"
@@ -1110,7 +1111,7 @@
       "chamber": "upper",
       "district": "64",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.erin.murphy@senate.mn",
+      "email": "sen.erin.murphy@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1248"
       ],
@@ -1171,7 +1172,7 @@
       "chamber": "upper",
       "district": "67",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.foung.hawj@senate.mn",
+      "email": "sen.foung.hawj@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1213"
       ],
@@ -1278,7 +1279,7 @@
       "chamber": "upper",
       "district": "17",
       "party": "Republican",
-      "email": "sen.glenn.gruenhagen@senate.mn",
+      "email": "sen.glenn.gruenhagen@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1257"
       ],
@@ -1300,7 +1301,7 @@
       "chamber": "upper",
       "district": "3",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.grant.hauschild@senate.mn",
+      "email": "sen.grant.hauschild@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1252"
       ],
@@ -1359,7 +1360,7 @@
       "chamber": "upper",
       "district": "36",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.heather.gustafson@senate.mn",
+      "email": "sen.heather.gustafson@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1263"
       ],
@@ -1542,7 +1543,7 @@
       "chamber": "upper",
       "district": "13",
       "party": "Republican",
-      "email": "sen.jeff.howe@senate.mn",
+      "email": "sen.jeff.howe@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1239"
       ],
@@ -1584,7 +1585,7 @@
       "chamber": "upper",
       "district": "8",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.jennifer.mcewen@senate.mn",
+      "email": "sen.jennifer.mcewen@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1241"
       ],
@@ -1650,7 +1651,7 @@
       "chamber": "upper",
       "district": "35",
       "party": "Republican",
-      "email": "sen.jim.abeler@senate.mn",
+      "email": "sen.jim.abeler@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1216"
       ],
@@ -1672,7 +1673,7 @@
       "chamber": "upper",
       "district": "52",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.jim.carlson@senate.mn",
+      "email": "sen.jim.carlson@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1140"
       ],
@@ -1769,33 +1770,13 @@
       ]
     },
     {
-      "id": "ocd-person/f08531c2-0974-4606-ab08-f5453ff76edd",
-      "name": "Joe Schomacker",
-      "state": "MN",
-      "chamber": "lower",
-      "district": "29A",
-      "party": "Republican",
-      "email": "rep.joe.schomacker@house.mn.gov",
-      "links": [
-        "https://www.house.mn.gov/members/profile/15367"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Joe_Schomacker",
-        "https://en.wikipedia.org/wiki/Joe_Schomacker",
-        "https://justfacts.votesmart.org/candidate/biography/123181/joe-schomacker",
-        "https://www.house.leg.state.mn.us/members/hmem.asp",
-        "https://www.house.mn.gov/members/profile/15367",
-        "https://www.linkedin.com/in/schomacker"
-      ]
-    },
-    {
       "id": "ocd-person/b31cb55a-94ea-4f44-a4b9-8003b32c749a",
       "name": "John Hoffman",
       "state": "MN",
       "chamber": "upper",
       "district": "34",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.john.hoffman@senate.mn",
+      "email": "sen.john.hoffman@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1205"
       ],
@@ -1860,7 +1841,7 @@
       "chamber": "upper",
       "district": "40",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.john.mcguire@senate.mn",
+      "email": "sen.john.marty@mnsenate.gov",
       "links": [
         "https://www.johnmarty.org/",
         "https://www.senate.mn/members/member_bio.html?mem_id=1035"
@@ -1885,7 +1866,7 @@
       "chamber": "upper",
       "district": "19",
       "party": "Republican",
-      "email": "sen.john.jasinski@senate.mn",
+      "email": "sen.john.jasinski@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1227"
       ],
@@ -1927,7 +1908,7 @@
       "chamber": "upper",
       "district": "9",
       "party": "Republican",
-      "email": "sen.jordan.rasmusson@senate.mn",
+      "email": "sen.jordan.rasmusson@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1255"
       ],
@@ -1990,7 +1971,7 @@
       "chamber": "upper",
       "district": "41",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.judy.seeberger@senate.mn",
+      "email": "sen.judy.seeberger@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1265"
       ],
@@ -2092,7 +2073,7 @@
       "chamber": "upper",
       "district": "33",
       "party": "Republican",
-      "email": "sen.karin.housley@senate.mn",
+      "email": "sen.karin.housley@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1214"
       ],
@@ -2353,7 +2334,7 @@
       "chamber": "upper",
       "district": "55",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.lindsey.port@senate.mn",
+      "email": "sen.lindsey.port@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1245"
       ],
@@ -2393,7 +2374,7 @@
       "chamber": "upper",
       "district": "25",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.liz.boldon@senate.mn",
+      "email": "sen.liz.boldon@mnsenate.gov",
       "links": [
         "https://lizboldon.com/",
         "https://www.senate.mn/members/member_bio.html?mem_id=1259"
@@ -2559,7 +2540,7 @@
       "chamber": "upper",
       "district": "1",
       "party": "Republican",
-      "email": "sen.mark.johnson@senate.mn",
+      "email": "sen.mark.johnson@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1217"
       ],
@@ -2580,7 +2561,7 @@
       "chamber": "upper",
       "district": "28",
       "party": "Republican",
-      "email": "sen.mark.koran@senate.mn",
+      "email": "sen.mark.koran@mnsenate.gov",
       "links": [
         "https://www.markkoranmn.com/",
         "https://www.senate.mn/members/member_bio.html?mem_id=1228"
@@ -2640,16 +2621,17 @@
     },
     {
       "id": "ocd-person/2795e0ed-3a02-4afc-8836-f5c3c067139c",
-      "name": "Mary Kunesh-Podein",
+      "name": "Mary Kunesh",
       "state": "MN",
       "chamber": "upper",
       "district": "39",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.mary.kunesh@senate.mn",
+      "email": "sen.mary.kunesh@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1242"
       ],
       "sources": [
+        "https://ballotpedia.org/Mary_Kunesh",
         "https://ballotpedia.org/Mary_Kunesh-Podein",
         "https://en.wikipedia.org/wiki/Mary_Kunesh-Podein",
         "https://justfacts.votesmart.org/candidate/biography/171572/mary-kunesh",
@@ -2688,7 +2670,7 @@
       "chamber": "upper",
       "district": "53",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.matt.klein@senate.mn",
+      "email": "sen.matt.klein@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1235"
       ],
@@ -2767,7 +2749,7 @@
       "chamber": "upper",
       "district": "51",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.melissa.wiklund@senate.mn",
+      "email": "sen.melissa.wiklund@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1209"
       ],
@@ -2789,7 +2771,7 @@
       "chamber": "upper",
       "district": "32",
       "party": "Republican",
-      "email": "sen.michael.kreun@senate.mn",
+      "email": "sen.michael.kreun@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1262"
       ],
@@ -3006,7 +2988,7 @@
       "chamber": "upper",
       "district": "18",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.nick.frentz@senate.mn",
+      "email": "sen.nick.frentz@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1224"
       ],
@@ -3048,7 +3030,7 @@
       "chamber": "upper",
       "district": "62",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.omar.fateh@senate.mn",
+      "email": "sen.omar.fateh@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1247"
       ],
@@ -3392,7 +3374,7 @@
       "chamber": "upper",
       "district": "7",
       "party": "Republican",
-      "email": "sen.robert.farnsworth@senate.mn",
+      "email": "sen.robert.farnsworth@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1254"
       ],
@@ -3411,7 +3393,7 @@
       "chamber": "upper",
       "district": "4",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.robert.kupec@senate.mn",
+      "email": "sen.robert.kupec@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1253"
       ],
@@ -3471,7 +3453,7 @@
       "chamber": "upper",
       "district": "46",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.ron.latz@senate.mn",
+      "email": "sen.ron.latz@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1102"
       ],
@@ -3573,7 +3555,7 @@
       "chamber": "upper",
       "district": "65",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.sandra.parry@senate.mn",
+      "email": "sen.sandra.parry@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1046"
       ],
@@ -3675,7 +3657,7 @@
       "chamber": "upper",
       "district": "49",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.steve.cwodzinski@senate.mn",
+      "email": "sen.steve.cwodzinski@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1234"
       ],
@@ -3696,7 +3678,7 @@
       "chamber": "upper",
       "district": "20",
       "party": "Republican",
-      "email": "sen.steve.drazkowski@senate.mn",
+      "email": "sen.steve.drazkowski@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1258"
       ],
@@ -3798,7 +3780,7 @@
       "chamber": "upper",
       "district": "38",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.susan.pha@senate.mn",
+      "email": "sen.susan.pha@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1264"
       ],
@@ -3983,7 +3965,7 @@
       "chamber": "upper",
       "district": "44",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.tou.xiong@senate.mn",
+      "email": "sen.tou.xiong@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1267"
       ],
@@ -4025,7 +4007,7 @@
       "chamber": "upper",
       "district": "37",
       "party": "Republican",
-      "email": "sen.warren.limmer@senate.mn",
+      "email": "sen.warren.limmer@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1032"
       ],
@@ -4085,7 +4067,7 @@
       "chamber": "upper",
       "district": "57",
       "party": "Republican",
-      "email": "sen.zach.duckworth@senate.mn",
+      "email": "sen.zach.duckworth@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1246"
       ],
@@ -4127,7 +4109,7 @@
       "chamber": "upper",
       "district": "63",
       "party": "Democratic-Farmer-Labor",
-      "email": "sen.zaynab.mohamed@senate.mn",
+      "email": "sen.zaynab.mohamed@mnsenate.gov",
       "links": [
         "https://www.senate.mn/members/member_bio.html?mem_id=1273"
       ],
@@ -4136,6 +4118,7 @@
         "https://en.wikipedia.org/wiki/Zaynab_Mohamed",
         "https://justfacts.votesmart.org/candidate/207883/zaynab-mohamed",
         "https://www.linkedin.com/in/zaynab-mohamed-161323157",
+        "https://www.linkedin.com/in/zaynab-mohamed-305912252",
         "https://www.senate.mn/api/members",
         "https://www.senate.mn/members/member_bio.html?mem_id=1273"
       ]

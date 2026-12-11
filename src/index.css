@@ -1511,3 +1511,1359 @@ footer {
   .confirm { flex-direction: column; }
   .confirmbtn { width: 100%; }
 }
+
+/* ======================================================================
+   Nav: "Take Action" reads as a button; four items must fit at 360px.
+   ====================================================================== */
+.navlinks .navactbtn {
+  border: 1.5px solid var(--accent);
+  color: var(--accent);
+  font-weight: 700;
+  padding: 6px 12px;
+  white-space: nowrap;
+}
+.navlinks .navactbtn:hover {
+  background: var(--accent);
+  color: #fff;
+}
+@media (max-width: 420px) {
+  .navlinks {
+    gap: 12px;
+    font-size: 12.5px;
+  }
+  .navlinks .navactbtn {
+    padding: 5px 9px;
+  }
+}
+
+/* ======================================================================
+   Federal urgency banner (homepage, under the nav).
+   ====================================================================== */
+.urgency {
+  background: var(--ink);
+  color: var(--paper);
+  padding-top: 18px;
+  padding-bottom: 20px;
+}
+.urgencyinner {
+  max-width: 1160px;
+}
+.urgencyeyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: var(--cta);
+}
+.urgencyhead {
+  margin: 8px 0 0;
+  font-size: clamp(15px, 1.5vw, 18px);
+  font-weight: 700;
+  line-height: 1.45;
+  max-width: 78ch;
+}
+.urgencysub {
+  margin: 6px 0 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: #b9b9b3;
+  max-width: 82ch;
+}
+.urgencyacts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+.urgencybtn {
+  display: inline-flex;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 9px 15px;
+  border: 1.5px solid #5d5d57;
+  color: var(--paper);
+  transition: border-color 0.12s, background 0.12s;
+}
+.urgencybtn:hover {
+  border-color: var(--paper);
+}
+.urgencybtn.primary {
+  background: var(--cta);
+  border-color: var(--cta);
+  color: var(--ink);
+}
+.urgencybtn.primary:hover {
+  background: var(--cta-soft);
+  border-color: var(--cta-soft);
+}
+.hero.withbanner {
+  min-height: calc(100svh - 64px - 170px);
+}
+@media (max-width: 620px) {
+  .urgencysub {
+    display: none;
+  }
+  .urgencyacts {
+    flex-direction: column;
+  }
+  .urgencybtn {
+    justify-content: center;
+    font-size: 13.5px;
+  }
+  .hero.withbanner {
+    min-height: 0;
+  }
+}
+
+/* ======================================================================
+   Shared section kicker + headline for the new doc surfaces.
+   ====================================================================== */
+.billstrip .idx,
+.doc .idx,
+.inlinecta .idx {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--accent);
+  margin: 0 0 16px;
+}
+
+/* ======================================================================
+   Homepage "live bills + deadlines" strip.
+   ====================================================================== */
+.billstrip {
+  border-top: 1px solid var(--line);
+  padding-top: clamp(56px, 8vh, 88px);
+  padding-bottom: clamp(56px, 8vh, 88px);
+}
+.billstripinner {
+  max-width: 1160px;
+}
+.billstrip .big {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: clamp(28px, 4.4vw, 52px);
+  line-height: 1.05;
+  margin: 0;
+}
+.billstrip .body {
+  font-size: clamp(15px, 1.4vw, 17px);
+  color: var(--gray);
+  max-width: 58ch;
+  margin: 16px 0 0;
+}
+.billgrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 32px;
+  align-items: start;
+}
+.billstripfoot {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 16px;
+  align-items: stretch;
+  margin-top: 16px;
+}
+.billstripcta {
+  height: auto;
+  min-height: 60px;
+  align-self: start;
+}
+.guidecard {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border: 1.5px solid var(--ink);
+  background: #fff;
+  padding: 18px 20px;
+  transition: box-shadow 0.15s, border-color 0.15s;
+}
+.guidecard:hover {
+  border-color: var(--accent);
+  box-shadow: 0 6px 22px var(--accent-glow);
+}
+.guidecard.wide {
+  margin-top: 20px;
+}
+.guidecardk {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 12px;
+  color: var(--accent);
+}
+.guidecardhead {
+  font-family: var(--display);
+  font-size: 22px;
+  line-height: 1.15;
+}
+.guidecardbody {
+  font-size: 14px;
+  color: var(--gray);
+  line-height: 1.6;
+}
+@media (max-width: 820px) {
+  .billgrid,
+  .billstripfoot {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .billstripcta {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* ======================================================================
+   Bill card: level 1 always on, level 2 and 3 one tap each.
+   ====================================================================== */
+.billcard {
+  border: 1px solid var(--line);
+  background: #fff;
+  padding: 18px 20px 16px;
+  scroll-margin-top: 76px;
+  min-width: 0;
+}
+.billcard.open {
+  border-color: var(--ink);
+}
+.billtags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.billjur,
+.billdue,
+.lic {
+  display: inline-block;
+  font-size: 11.5px;
+  line-height: 1.4;
+  padding: 3px 8px;
+  border: 1px solid var(--line);
+  color: var(--gray);
+}
+.billdue {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 700;
+}
+.billname {
+  font-family: var(--display);
+  font-size: 18px;
+  line-height: 1.3;
+  margin: 12px 0 0;
+}
+.billnum {
+  color: var(--accent);
+}
+.billone {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--gray);
+  margin: 8px 0 0;
+}
+.billtoggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 6px 0;
+  background: none;
+  border: 0;
+  font-family: var(--mono);
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--accent);
+  cursor: pointer;
+}
+.billtoggle::before {
+  content: "+";
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border: 1.5px solid var(--accent);
+  font-size: 14px;
+  line-height: 1;
+}
+.billtoggle[aria-expanded="true"]::before {
+  content: "–";
+}
+.billtoggle:hover {
+  color: var(--ink);
+}
+.billtoggle.sub {
+  margin-top: 16px;
+  font-size: 13px;
+}
+.billl2 {
+  margin-top: 10px;
+  padding-top: 14px;
+  border-top: 1px dotted var(--line);
+}
+.billmeaning,
+.asks,
+.bluf,
+.stepnotes ul {
+  margin: 0;
+  list-style: square;
+  padding-left: 18px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ink);
+}
+.billmeaning li,
+.asks li,
+.bluf li,
+.stepnotes li {
+  margin-top: 8px;
+}
+.billmeaning li::marker,
+.asks li::marker,
+.bluf li::marker,
+.stepnotes li::marker {
+  color: var(--accent);
+}
+.billdeadline {
+  font-size: 13px;
+  color: var(--gray);
+  margin: 14px 0 0;
+}
+.billdeadline b {
+  color: var(--ink);
+}
+.billdo {
+  margin-top: 14px;
+  border: 1.5px solid var(--accent);
+  background: rgba(22, 163, 74, 0.05);
+  padding: 14px 16px 12px;
+}
+.billdok {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 12px;
+  color: var(--accent);
+  margin: 0;
+}
+.billdotext {
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 6px 0 0;
+}
+.billcta,
+.billstripcta,
+.inlinectabtn,
+.zipbtn,
+.docacts .cta {
+  height: auto;
+  min-height: 48px;
+  padding: 10px 18px;
+  font-size: 15px;
+  white-space: normal;
+  text-align: center;
+  justify-content: center;
+}
+.billcta {
+  margin-top: 12px;
+}
+.billsign {
+  display: block;
+  margin-top: 10px;
+  padding: 0;
+  background: none;
+  border: 0;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+  text-align: left;
+}
+.billsign:hover {
+  color: var(--ink);
+}
+.billmore {
+  display: inline-block;
+  margin-top: 14px;
+}
+.billl3 {
+  margin-top: 6px;
+}
+.clause {
+  margin: 12px 0 0;
+  padding: 10px 14px;
+  border-left: 3px solid var(--accent);
+  background: var(--paper);
+}
+.clausesec {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 12px;
+  color: var(--accent);
+  margin: 0;
+}
+.clausequote {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink);
+  margin: 4px 0 0;
+  overflow-wrap: anywhere;
+}
+.billsources,
+.sourcestack {
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+/* ======================================================================
+   Inline email CTA: email here, state + zip in the signup modal.
+   ====================================================================== */
+.inlinecta {
+  margin-top: 24px;
+  border: 1.5px solid var(--accent);
+  background: #fff;
+  padding: 22px 24px;
+}
+.inlinectahead {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: clamp(20px, 2.6vw, 26px);
+  line-height: 1.2;
+  margin: 0;
+}
+.inlinectalede {
+  font-size: 14.5px;
+  color: var(--gray);
+  line-height: 1.65;
+  margin: 8px 0 0;
+}
+.inlinecta .signuprow {
+  margin-top: 16px;
+}
+.inlinectabtn {
+  margin-top: 14px;
+}
+@media (max-width: 620px) {
+  .inlinecta {
+    padding: 18px 16px;
+  }
+  .inlinecta .signupnext {
+    justify-content: center;
+  }
+}
+
+/* ======================================================================
+   ZIP form + federal call cards (shared by /trace-act and /action/*).
+   ====================================================================== */
+.zipform {
+  margin-top: 4px;
+}
+.ziprow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.zipinput {
+  flex: 1 1 120px;
+  height: 52px;
+  font-size: 17px;
+  letter-spacing: 0.08em;
+}
+.zipstate {
+  flex: 1 1 200px;
+}
+.zipstate select {
+  height: 52px;
+  padding-left: 16px;
+  font-size: 15px;
+}
+.zipbtn {
+  flex: 0 0 auto;
+  min-height: 52px;
+}
+@media (max-width: 620px) {
+  .zipbtn {
+    flex: 1 1 100%;
+  }
+}
+.fedresults {
+  margin-top: 18px;
+}
+.fedlabel {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 12px;
+  color: var(--faint);
+  margin: 22px 0 8px;
+}
+.fedwarn {
+  font-size: 13px;
+  line-height: 1.55;
+  border: 1px solid var(--ink);
+  background: #fff;
+  padding: 10px 12px;
+  margin: 0;
+}
+.fedcards {
+  display: grid;
+  gap: 10px;
+}
+.fedcard,
+.leader {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  border: 1px solid var(--line);
+  background: #fff;
+  padding: 16px 18px;
+  min-width: 0;
+}
+.fedcard.ec {
+  border: 2px solid var(--accent);
+  box-shadow: 0 6px 22px var(--accent-glow);
+}
+.leader.on {
+  border-color: var(--accent);
+}
+.ecbadge {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 4px 9px;
+  margin-bottom: 4px;
+}
+.fedname {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.fedname .lawmeta {
+  font-weight: 400;
+  white-space: nowrap;
+}
+.fedwhy {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--gray);
+}
+.fedbtns {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  margin-top: 8px;
+}
+.callbtn {
+  display: inline-flex;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 700;
+  background: var(--cta);
+  border: 1.5px solid var(--cta);
+  color: var(--ink);
+  padding: 11px 16px;
+  white-space: nowrap;
+  transition: background 0.15s, box-shadow 0.15s;
+}
+.callbtn:hover {
+  background: var(--cta-soft);
+  box-shadow: 0 6px 22px var(--accent-glow);
+}
+.fedpick {
+  margin-top: 8px;
+  padding: 0;
+  background: none;
+  border: 0;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.fedpick.on {
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 700;
+}
+.senrows {
+  display: grid;
+  gap: 6px;
+}
+.senrow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 14px;
+  border: 1px solid var(--line);
+  background: #fff;
+  padding: 11px 14px;
+  font-size: 13.5px;
+}
+.senrow:hover {
+  border-color: var(--accent);
+}
+@media (max-width: 620px) {
+  .callbtn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* ======================================================================
+   Doc pages: /trace-act and /save-the-weights.
+   ====================================================================== */
+/* JetBrains Mono ligatures would draw "--flag" as a long dash; keep the
+   literal characters on pages that show commands and statute text. */
+.doc {
+  font-variant-ligatures: none;
+}
+.docinner {
+  max-width: 760px;
+  margin: 0 auto;
+}
+.dochero {
+  padding-top: clamp(40px, 7vh, 76px);
+  padding-bottom: clamp(40px, 6vh, 64px);
+}
+.doctitle {
+  font-size: clamp(34px, 5.4vw, 60px);
+  max-width: 18ch;
+}
+.doclede {
+  font-size: clamp(15.5px, 1.5vw, 18px);
+  color: var(--gray);
+  line-height: 1.7;
+  margin: 22px 0 0;
+}
+.factrow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  margin: 26px 0 0;
+  border-top: 1.5px solid var(--ink);
+  border-bottom: 1px solid var(--line);
+}
+.factrow > div {
+  padding: 12px 14px 12px 0;
+  min-width: 0;
+}
+.factrow dt,
+.tierfacts dt,
+.gearfacts dt {
+  font-size: 11.5px;
+  color: var(--faint);
+}
+.factrow dd,
+.tierfacts dd,
+.gearfacts dd {
+  margin: 2px 0 0;
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+.bluf {
+  margin-top: 22px;
+  font-size: 15px;
+}
+.docacts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 22px;
+  margin-top: 26px;
+}
+.docjump {
+  font-size: 14px;
+  color: var(--gray);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.docjump:hover {
+  color: var(--ink);
+}
+.docsec {
+  border-top: 1px solid var(--line);
+  padding-top: clamp(48px, 7vh, 80px);
+  padding-bottom: clamp(48px, 7vh, 80px);
+}
+.callsec {
+  background: #fff;
+  border-top: 1.5px solid var(--ink);
+}
+.dochead {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: clamp(26px, 3.6vw, 40px);
+  line-height: 1.1;
+  margin: 0;
+}
+.docbody {
+  font-size: 15px;
+  color: var(--gray);
+  line-height: 1.65;
+  margin: 12px 0 22px;
+  max-width: 60ch;
+}
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.pill {
+  font-family: var(--mono);
+  font-size: 13px;
+  padding: 7px 13px;
+  border: 1.5px solid rgba(26, 26, 24, 0.25);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--ink);
+  cursor: pointer;
+  transition: border-color 0.12s, background 0.12s;
+}
+.pill:hover {
+  border-color: var(--accent);
+}
+.pill.on {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+.pillcount {
+  color: var(--faint);
+  margin-left: 2px;
+}
+.pill.on .pillcount {
+  color: var(--cta);
+}
+.billlist {
+  display: grid;
+  gap: 12px;
+  margin-top: 18px;
+}
+.drawers {
+  margin-top: 28px;
+  display: grid;
+  gap: 8px;
+}
+.drawers .secondary,
+.doc .secondary {
+  max-width: none;
+  margin: 0;
+}
+.timeline {
+  list-style: none;
+  margin: 14px 0 0;
+  padding: 0;
+}
+.tl {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 0 0 18px 24px;
+  border-left: 2px solid var(--line);
+  margin-left: 6px;
+}
+.tl:last-child {
+  padding-bottom: 0;
+}
+.tl::before {
+  content: "";
+  position: absolute;
+  left: -8px;
+  top: 4px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid var(--accent);
+  background: var(--paper);
+}
+.tl.done::before {
+  background: var(--accent);
+}
+.tl.now::before {
+  background: var(--cta);
+  box-shadow: 0 0 0 4px var(--accent-glow);
+}
+.tldate {
+  font-size: 12px;
+  color: var(--accent);
+  font-weight: 700;
+}
+.tltitle {
+  font-size: 14.5px;
+}
+.tldetail {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--gray);
+}
+.clausedrawer {
+  border-top: 1px dotted var(--line);
+  padding: 10px 0;
+}
+.clausedrawer > summary {
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 700;
+  list-style: none;
+}
+.clausedrawer > summary::-webkit-details-marker {
+  display: none;
+}
+.clausedrawer > summary::before {
+  content: "+ ";
+  color: var(--accent);
+}
+.clausedrawer[open] > summary::before {
+  content: "– ";
+}
+.clausedrawer .clausesec {
+  display: inline;
+}
+.leaders {
+  display: grid;
+  gap: 8px;
+  margin-top: 14px;
+}
+.sourcelink .caveat {
+  color: var(--gray);
+}
+
+/* ======================================================================
+   /save-the-weights guide.
+   ====================================================================== */
+.lawbox {
+  margin-top: 24px;
+  border-left: 3px solid var(--accent);
+  background: #fff;
+  padding: 14px 18px;
+  font-size: 14px;
+  line-height: 1.65;
+}
+.lawbox p {
+  margin: 0;
+}
+.lawbox .lawboxk {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 12px;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+.jumps {
+  margin-top: 22px;
+}
+.tierpills {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+.tierpill {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 4px;
+  min-height: 58px;
+  padding: 10px 12px;
+  border: 1.5px solid rgba(26, 26, 24, 0.25);
+  background: #fff;
+  font-family: var(--mono);
+  font-size: 13.5px;
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.12s, background 0.12s;
+}
+.tierpill:hover {
+  border-color: var(--accent);
+}
+.tierpill.top {
+  border-color: var(--accent);
+}
+.tierpill.on {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+.toppick {
+  font-size: 11px;
+  line-height: 1.3;
+  color: var(--accent);
+  font-weight: 700;
+}
+.tierpill.on .toppick {
+  color: var(--cta);
+}
+.tiercard {
+  margin-top: 14px;
+  border: 1.5px solid var(--ink);
+  background: #fff;
+  padding: 22px 24px;
+}
+.tiertitle {
+  font-family: var(--display);
+  font-size: clamp(19px, 2.2vw, 24px);
+  line-height: 1.2;
+  margin: 0;
+}
+.tierfacts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 28px;
+  margin: 12px 0 0;
+}
+.tierbuys {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--gray);
+  margin: 14px 0 8px;
+}
+.modellist {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1.5px solid var(--ink);
+}
+.modellist li {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: baseline;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 13.5px;
+}
+.mrank {
+  font-family: var(--display);
+  font-weight: 700;
+  color: var(--accent);
+  font-size: 12px;
+}
+.mrepo {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.mrepo small {
+  display: block;
+  font-size: 12px;
+  color: var(--faint);
+  line-height: 1.45;
+  margin-top: 2px;
+}
+.msize {
+  font-weight: 700;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.tiertotal {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+.tiertotal span {
+  color: var(--faint);
+}
+.tiertotal b {
+  text-align: right;
+}
+.tiertip {
+  margin: 14px 0 0;
+  font-size: 13.5px;
+  line-height: 1.6;
+  background: rgba(22, 163, 74, 0.06);
+  border-left: 3px solid var(--accent);
+  padding: 10px 14px;
+}
+.basegrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  align-items: start;
+}
+.basecard {
+  border: 1px solid var(--line);
+  background: #fff;
+  padding: 18px 20px 14px;
+  min-width: 0;
+}
+.basecard.open {
+  border-color: var(--ink);
+}
+.baserank {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 1;
+  color: var(--accent);
+}
+.basename {
+  font-family: var(--display);
+  font-size: 17px;
+  line-height: 1.3;
+  margin: 10px 0 10px;
+}
+.lic.permissive {
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 700;
+}
+.lic.custom {
+  border-color: #b45309;
+  color: #b45309;
+  font-weight: 700;
+}
+.baserepos {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 12px 0 0;
+  overflow-wrap: anywhere;
+}
+.guidetrack {
+  margin-top: 30px;
+}
+.guidetrack .actdot {
+  font-size: 12px;
+}
+.stepname {
+  font-family: var(--display);
+  font-size: 18px;
+  line-height: 1.3;
+  margin: 2px 0 0;
+}
+.stepsum {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--gray);
+  margin: 8px 0 0;
+}
+.codeblock {
+  position: relative;
+  margin-top: 12px;
+  border: 1px solid var(--line);
+  background: #fff;
+  min-width: 0;
+}
+.codelabel {
+  margin: 0;
+  padding: 9px 76px 9px 12px;
+  font-size: 12px;
+  color: var(--faint);
+  border-bottom: 1px dotted var(--line);
+}
+.codeblock pre {
+  margin: 0;
+  padding: 12px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--paper);
+}
+.codeblock .copy {
+  top: 5px;
+  right: 6px;
+}
+.stepnotes {
+  margin-top: 12px;
+}
+.stepnotes > summary {
+  cursor: pointer;
+  list-style: none;
+  font-size: 13px;
+  color: var(--gray);
+}
+.stepnotes > summary::-webkit-details-marker {
+  display: none;
+}
+.stepnotes > summary::before {
+  content: "+ ";
+  color: var(--accent);
+  font-weight: 700;
+}
+.stepnotes[open] > summary::before {
+  content: "– ";
+}
+.stepnotes ul {
+  font-size: 13.5px;
+  color: var(--gray);
+}
+.pointlist {
+  display: grid;
+  gap: 10px;
+  margin-top: 12px;
+}
+.point {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--gray);
+}
+.point b {
+  color: var(--ink);
+}
+.warnbox {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 16px;
+  border: 2px solid #9f1239;
+  background: #fff5f7;
+  padding: 14px 16px;
+  font-size: 13.5px;
+  line-height: 1.6;
+}
+.warnbox b {
+  color: #9f1239;
+}
+.gearlist {
+  display: grid;
+  gap: 8px;
+}
+.gear {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  padding: 14px 16px;
+  font-size: 13.5px;
+  min-width: 0;
+}
+.gearcat {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 12px;
+  color: var(--accent);
+}
+.gearfacts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px 16px;
+  margin: 4px 0 0;
+}
+.gearverdict {
+  color: var(--gray);
+  line-height: 1.55;
+}
+.ladder {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  font-size: 12.5px;
+}
+.ladder th {
+  text-align: left;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--faint);
+  padding: 8px 8px 8px 0;
+  border-bottom: 1.5px solid var(--ink);
+}
+.ladder td {
+  padding: 10px 8px 10px 0;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+.ladder td small {
+  display: block;
+  margin-top: 3px;
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: var(--faint);
+}
+.laddermodel {
+  min-width: 200px;
+}
+.ladder td .laddertip {
+  color: var(--gray);
+}
+.endcta {
+  background: #fff;
+  border-top: 1.5px solid var(--ink);
+}
+.endcta .inlinecta {
+  margin-top: 0;
+  border-width: 2px;
+}
+@media (max-width: 820px) {
+  .tierpills {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .basegrid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 620px) {
+  .factrow {
+    grid-template-columns: 1fr;
+  }
+  .factrow > div {
+    padding: 10px 0;
+    border-bottom: 1px dotted var(--line);
+  }
+  .factrow > div:last-child {
+    border-bottom: 0;
+  }
+  .tiercard {
+    padding: 18px 16px;
+  }
+  .modellist li {
+    grid-template-columns: 24px minmax(0, 1fr);
+  }
+  .msize {
+    grid-column: 2;
+  }
+  .gearfacts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  /* model table becomes stacked cards */
+  .ladder thead {
+    display: none;
+  }
+  .ladder,
+  .ladder tbody,
+  .ladder tr,
+  .ladder td {
+    display: block;
+    width: 100%;
+  }
+  .ladder tr {
+    border: 1px solid var(--line);
+    background: var(--paper);
+    padding: 10px 12px;
+    margin-top: 8px;
+  }
+  .ladder td {
+    border: 0;
+    padding: 4px 0;
+    display: grid;
+    grid-template-columns: 76px minmax(0, 1fr);
+    gap: 8px;
+  }
+  .ladder td::before {
+    content: attr(data-label);
+    font-size: 11px;
+    color: var(--faint);
+  }
+  .ladder td > * {
+    grid-column: 2;
+  }
+  .laddermodel {
+    min-width: 0;
+  }
+  .ladder td > .lic {
+    justify-self: start;
+  }
+}
+
+/* ======================================================================
+   /action/:state: federal vs state tabs + live state bills.
+   ====================================================================== */
+.calltabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.calltab {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 10px 14px;
+  border: 1.5px solid rgba(26, 26, 24, 0.25);
+  background: #fff;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1.2;
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+  min-width: 0;
+}
+.calltab small {
+  font-family: var(--mono);
+  font-weight: 400;
+  font-size: 11.5px;
+  color: var(--accent);
+}
+.calltab.on {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+.calltab.on small {
+  color: var(--cta);
+}
+.tabpanel {
+  margin-top: 6px;
+}
+.statefirst {
+  margin: 14px 0 0;
+  font-size: 14px;
+  line-height: 1.65;
+  border-left: 3px solid var(--accent);
+  background: #fff;
+  padding: 12px 14px;
+}
+.livebills {
+  display: grid;
+  gap: 6px;
+}
+.livebill {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 2px 12px;
+  border: 1px solid var(--line);
+  background: #fff;
+  padding: 10px 12px;
+  font-size: 13px;
+  line-height: 1.45;
+}
+.livebill:hover {
+  border-color: var(--accent);
+}
+.livebill .billnum {
+  font-weight: 700;
+  white-space: nowrap;
+  grid-row: span 2;
+}
+.livebillstatus {
+  color: var(--faint);
+  font-size: 12px;
+}
+.actguide {
+  margin-top: 24px;
+  margin-bottom: 12px;
+}
+@media (max-width: 620px) {
+  .livebill {
+    grid-template-columns: 1fr;
+  }
+  .livebill .billnum {
+    grid-row: auto;
+  }
+}

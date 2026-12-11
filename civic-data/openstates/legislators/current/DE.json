@@ -3,7 +3,7 @@
   "name": "Delaware",
   "sourceUrl": "https://data.openstates.org/people/current/de.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
   "count": 62,
   "upperCount": 21,
   "lowerCount": 41,
@@ -23,6 +23,7 @@
         "https://ballotpedia.org/Alonna_Berry",
         "https://en.wikipedia.org/wiki/Alonna_Berry",
         "https://housedems.delaware.gov/members/house-district-20",
+        "https://justfacts.votesmart.org/candidate/biography/224727/alonna-berry",
         "https://www.linkedin.com/in/alonna-b-468922186"
       ]
     },
@@ -42,6 +43,7 @@
       "sources": [
         "https://ballotpedia.org/Brian_Pettyjohn",
         "https://en.wikipedia.org/wiki/Brian_G._Pettyjohn",
+        "https://justfacts.votesmart.org/candidate/biography/143611/brian-pettyjohn",
         "https://legis.delaware.gov/AssemblyMember/150/Pettyjohn",
         "https://legis.delaware.gov/json/Senate/GetSenators",
         "https://legis.delaware.gov/LegislatorDetail?personId=9",
@@ -119,7 +121,8 @@
         "https://legis.delaware.gov/json/Senate/GetSenators",
         "https://legis.delaware.gov/LegislatorDetail?personId=10",
         "https://legis.delaware.gov/Senate",
-        "https://senategop.delaware.gov/members/senat-district-21"
+        "https://senategop.delaware.gov/members/senat-district-21",
+        "https://www.linkedin.com/in/bryant-richardson-83696b9"
       ]
     },
     {
@@ -155,13 +158,15 @@
       "party": "Democratic",
       "email": "claire.snyder-hall@delaware.gov",
       "links": [
-        "https://housedems.delaware.gov/members/house-district-14/"
+        "https://housedems.delaware.gov/members/house-district-14/",
+        "https://legis.delaware.gov/AssemblyMember/153/SnyderHall"
       ],
       "sources": [
         "https://ballotpedia.org/Claire_Snyder-Hall",
         "https://clairesnyderhall.com/bio",
         "https://en.wikipedia.org/wiki/Claire_Snyder-Hall",
         "https://housedems.delaware.gov/members/house-district-14",
+        "https://legis.delaware.gov/AssemblyMember/153/SnyderHall",
         "https://www.linkedin.com/in/clairesnyderhall"
       ]
     },
@@ -180,6 +185,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Cyndie_Romer",
+        "https://en.wikipedia.org/wiki/Cyndie_Romer",
         "https://housedems.delaware.gov/members/house-district-25",
         "https://legis.delaware.gov/AssemblyMember/152/Romer",
         "https://legis.delaware.gov/json/House/GetRepresentatives",
@@ -345,6 +351,7 @@
         "https://ballotpedia.org/DeShanna_Neal",
         "https://en.wikipedia.org/wiki/DeShanna_Neal",
         "https://housedems.delaware.gov/members/house-district-13",
+        "https://justfacts.votesmart.org/candidate/biography/209887/deshanna-neal",
         "https://legis.delaware.gov/AssemblyMember/152/Neal",
         "https://legis.delaware.gov/json/House/GetRepresentatives",
         "https://legis.delaware.gov/LegislatorDetail?personId=24307",
@@ -368,6 +375,7 @@
         "https://ballotpedia.org/Debra_Heffernan",
         "https://en.wikipedia.org/wiki/Debra_Heffernan",
         "https://housedems.delaware.gov/members/house-district-6",
+        "https://justfacts.votesmart.org/candidate/biography/122847/debra-heffernan",
         "https://legis.delaware.gov/AssemblyMember/150/Heffernan",
         "https://legis.delaware.gov/House",
         "https://legis.delaware.gov/json/House/GetRepresentatives",
@@ -414,6 +422,7 @@
       "sources": [
         "https://ballotpedia.org/Eric_Buckson",
         "https://en.wikipedia.org/wiki/Eric_Buckson",
+        "https://justfacts.votesmart.org/candidate/biography/81022/eric-buckson",
         "https://legis.delaware.gov/AssemblyMember/152/Buckson",
         "https://legis.delaware.gov/json/Senate/GetSenators",
         "https://legis.delaware.gov/LegislatorDetail?personId=24305",
@@ -454,12 +463,15 @@
       "party": "Democratic",
       "email": "frank.burns@delaware.gov",
       "links": [
-        "https://housedems.delaware.gov/members/house-district-21/"
+        "https://housedems.delaware.gov/members/house-district-21/",
+        "https://legis.delaware.gov/AssemblyMember/153/Burns"
       ],
       "sources": [
         "https://ballotpedia.org/Frank_Burns_(Delaware)",
         "https://en.wikipedia.org/wiki/Frank_Burns_(Delaware_politician)",
         "https://housedems.delaware.gov/members/house-district-21",
+        "https://justfacts.votesmart.org/candidate/biography/209871/frank-burns",
+        "https://legis.delaware.gov/AssemblyMember/153/Burns",
         "https://www.linkedin.com/in/frank-burns-919a139"
       ]
     },
@@ -480,6 +492,7 @@
         "https://ballotpedia.org/Franklin_Cooke_Jr.",
         "https://en.wikipedia.org/wiki/Franklin_Cooke_Jr.",
         "https://housedems.delaware.gov/members/house-district-16",
+        "https://justfacts.votesmart.org/candidate/biography/184875/franklin-cooke-jr",
         "https://legis.delaware.gov/AssemblyMember/150/Cooke",
         "https://legis.delaware.gov/House",
         "https://legis.delaware.gov/json/House/GetRepresentatives",
@@ -502,6 +515,7 @@
       "sources": [
         "https://ballotpedia.org/Gerald_Hocker",
         "https://en.wikipedia.org/wiki/Gerald_Hocker",
+        "https://justfacts.votesmart.org/candidate/biography/53669/gerald-hocker",
         "https://legis.delaware.gov/AssemblyMember/150/Hocker",
         "https://legis.delaware.gov/json/Senate/GetSenators",
         "https://legis.delaware.gov/LegislatorDetail?personId=126",
@@ -550,12 +564,14 @@
         "https://ballotpedia.org/Jeffrey_Spiegelman",
         "https://en.wikipedia.org/wiki/Jeffrey_Spiegelman",
         "https://housegop.delaware.gov/members/house-district-11",
+        "https://justfacts.votesmart.org/candidate/biography/142584/jeff-spiegelman",
         "https://legis.delaware.gov/AssemblyMember/150/Spiegelman",
         "https://legis.delaware.gov/House",
         "https://legis.delaware.gov/json/House/GetRepresentatives",
         "https://legis.delaware.gov/LegislatorDetail?personId=169",
         "https://legis.delaware.gov/legislature.nsf/FSMain?OpenFrameset&Frame=right&src=/legislature.nsf/52087754EC8B9261852569C10055DF42/5F0BC58760EF76C585257E0E005D8DB1",
-        "https://legis.delaware.gov/Legislature.nsf/Reps?openview"
+        "https://legis.delaware.gov/Legislature.nsf/Reps?openview",
+        "https://www.linkedin.com/in/jeff-spiegelman-thecommercialmovingexperience"
       ]
     },
     {
@@ -619,7 +635,9 @@
       ],
       "sources": [
         "https://ballotpedia.org/Josue_Ortega",
+        "https://en.wikipedia.org/wiki/Josue_Ortega_(politician)",
         "https://housedems.delaware.gov/members/house-district-3",
+        "https://justfacts.votesmart.org/candidate/biography/219335/josue-ortega",
         "https://www.linkedin.com/in/josue-ortega-975a05136"
       ]
     },
@@ -660,6 +678,7 @@
         "https://ballotpedia.org/Kendra_Johnson",
         "https://en.wikipedia.org/wiki/Kendra_Johnson",
         "https://housedems.delaware.gov/members/house-district-5",
+        "https://justfacts.votesmart.org/candidate/biography/184865/kendra-johnson",
         "https://legis.delaware.gov/AssemblyMember/150/KJohnson",
         "https://legis.delaware.gov/House",
         "https://legis.delaware.gov/json/House/GetRepresentatives",
@@ -706,6 +725,7 @@
         "https://ballotpedia.org/Kevin_S._Hensley",
         "https://en.wikipedia.org/wiki/Kevin_Hensley_(politician)",
         "https://housegop.delaware.gov/members/house-district-9",
+        "https://justfacts.votesmart.org/candidate/biography/154282/kevin-hensley",
         "https://legis.delaware.gov/AssemblyMember/150/Hensley",
         "https://legis.delaware.gov/House",
         "https://legis.delaware.gov/json/House/GetRepresentatives",
@@ -730,6 +750,7 @@
         "https://ballotpedia.org/Kimberly_Williams",
         "https://en.wikipedia.org/wiki/Kimberly_Williams_%28politician%29",
         "https://housedems.delaware.gov/members/house-district-19",
+        "https://justfacts.votesmart.org/candidate/biography/142522/kim-williams",
         "https://legis.delaware.gov/AssemblyMember/150/KWilliams",
         "https://legis.delaware.gov/House",
         "https://legis.delaware.gov/json/House/GetRepresentatives",
@@ -875,6 +896,7 @@
         "https://ballotpedia.org/Madinah_Wilson-Anton",
         "https://en.wikipedia.org/wiki/Madinah_Wilson-Anton",
         "https://housedems.delaware.gov/members/house-district-26",
+        "https://justfacts.votesmart.org/candidate/biography/195157/madinah-wilson-anton",
         "https://legis.delaware.gov/AssemblyMember/151/WilsonAnton",
         "https://legis.delaware.gov/House",
         "https://legis.delaware.gov/json/House/GetRepresentatives",
@@ -891,11 +913,15 @@
       "party": "Democratic",
       "email": "mara.gorman@delaware.gov",
       "links": [
-        "https://housedems.delaware.gov/members/house-district-23/"
+        "https://housedems.delaware.gov/members/house-district-23/",
+        "https://legis.delaware.gov/AssemblyMember/153/Gorman"
       ],
       "sources": [
         "https://ballotpedia.org/Mara_Gorman",
+        "https://en.wikipedia.org/wiki/Mara_Gorman",
         "https://housedems.delaware.gov/members/house-district-23",
+        "https://justfacts.votesmart.org/candidate/biography/219352/mara-gorman",
+        "https://legis.delaware.gov/AssemblyMember/153/Gorman",
         "https://www.linkedin.com/in/maragorman",
         "https://www.marafordelaware.com/about-mara"
       ]
@@ -922,7 +948,8 @@
         "https://legis.delaware.gov/LegislatorDetail?personId=24000",
         "https://legis.delaware.gov/Senate",
         "https://senatedems.delaware.gov/members/senate-district-13",
-        "https://www.linkedin.com/in/sen-marie-pinkney-lcsw-8797a41b4"
+        "https://www.linkedin.com/in/sen-marie-pinkney-lcsw-8797a41b4",
+        "https://www.linkedin.com/in/sen-marie-pinkney-lcsw-ma-8797a41b4"
       ]
     },
     {
@@ -938,7 +965,9 @@
       ],
       "sources": [
         "https://ballotpedia.org/Melanie_Ross_Levin",
+        "https://en.wikipedia.org/wiki/Melanie_Levin",
         "https://housedems.delaware.gov/members/house-district-10",
+        "https://justfacts.votesmart.org/candidate/biography/219337/melanie-ross-levin",
         "https://www.linkedin.com/in/melanierosslevin"
       ]
     },
@@ -984,10 +1013,12 @@
         "https://ballotpedia.org/Michael_Smith_(Delaware)",
         "https://en.wikipedia.org/wiki/Michael_F._Smith",
         "https://housegop.delaware.gov/members/house-district-22",
+        "https://justfacts.votesmart.org/candidate/biography/154878/mike-smith",
         "https://legis.delaware.gov/AssemblyMember/150/MichaelSmith",
         "https://legis.delaware.gov/House",
         "https://legis.delaware.gov/json/House/GetRepresentatives",
-        "https://legis.delaware.gov/LegislatorDetail?personId=13596"
+        "https://legis.delaware.gov/LegislatorDetail?personId=13596",
+        "https://www.linkedin.com/in/michael-f-smith-mpa-96314a47"
       ]
     },
     {
@@ -1006,11 +1037,13 @@
       "sources": [
         "https://ballotpedia.org/Nicole_Poore",
         "https://en.wikipedia.org/wiki/Nicole_Poore",
+        "https://justfacts.votesmart.org/candidate/biography/142570/nicole-poore",
         "https://legis.delaware.gov/AssemblyMember/150/Poore",
         "https://legis.delaware.gov/json/Senate/GetSenators",
         "https://legis.delaware.gov/LegislatorDetail?personId=249",
         "https://legis.delaware.gov/Senate",
         "https://senatedems.delaware.gov/members/senate-district-12",
+        "https://www.linkedin.com/in/nicole-poore-58997b245",
         "https://www.linkedin.com/in/nicole-poore-state-senator-a4a79655"
       ]
     },
@@ -1052,6 +1085,7 @@
       "sources": [
         "https://ballotpedia.org/Raymond_Seigfried",
         "https://en.wikipedia.org/wiki/Ray_Seigfried",
+        "https://justfacts.votesmart.org/candidate/biography/184870/raymond-seigfried",
         "https://senatedems.delaware.gov/members/senate-district-5",
         "https://www.linkedin.com/in/raymondjseigfried"
       ]
@@ -1096,6 +1130,7 @@
         "https://ballotpedia.org/Ronald_Gray",
         "https://en.wikipedia.org/wiki/Ronald_E._Gray",
         "https://housegop.delaware.gov/members/house-district-38",
+        "https://justfacts.votesmart.org/candidate/biography/142596/ronald-gray",
         "https://legis.delaware.gov/AssemblyMember/150/Gray",
         "https://legis.delaware.gov/House",
         "https://legis.delaware.gov/json/House/GetRepresentatives",
@@ -1119,6 +1154,7 @@
       "sources": [
         "https://ballotpedia.org/Russ_Huxtable",
         "https://en.wikipedia.org/wiki/Russ_Huxtable",
+        "https://justfacts.votesmart.org/candidate/biography/209876/russ-huxtable",
         "https://legis.delaware.gov/AssemblyMember/152/Huxtable",
         "https://legis.delaware.gov/json/Senate/GetSenators",
         "https://legis.delaware.gov/LegislatorDetail?personId=24303",
@@ -1166,6 +1202,7 @@
       "sources": [
         "https://ballotpedia.org/Sean_M._Lynn",
         "https://en.wikipedia.org/wiki/Sean_Lynn",
+        "https://en.wikipedia.org/wiki/Sean_Lynn_(politician)",
         "https://housedems.delaware.gov/members/house-district-31",
         "https://legis.delaware.gov/AssemblyMember/150/Lynn",
         "https://legis.delaware.gov/House",
@@ -1215,6 +1252,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Sophie_Phillips",
+        "https://en.wikipedia.org/wiki/Sophie_Phillips",
         "https://housedems.delaware.gov/members/house-district-18",
         "https://legis.delaware.gov/AssemblyMember/152/Phillips",
         "https://legis.delaware.gov/json/House/GetRepresentatives",
@@ -1364,9 +1402,12 @@
       ],
       "sources": [
         "https://ballotpedia.org/Valerie_Jones_Giltner",
+        "https://en.wikipedia.org/wiki/Valerie_Jones_Giltner",
         "https://housegop.delaware.gov/members/house-district-37",
+        "https://justfacts.votesmart.org/candidate/biography/214110/valerie-giltner",
         "https://legis.delaware.gov/AssemblyMember/152/JonesGiltner",
-        "https://www.linkedin.com/in/valerie-giltner-rn-23b7087b"
+        "https://www.linkedin.com/in/valerie-giltner-rn-23b7087b",
+        "https://www.linkedin.com/in/valerie-jones-giltner-rn-23b7087b"
       ]
     },
     {
@@ -1414,7 +1455,8 @@
         "https://legis.delaware.gov/AssemblyMember/150/Bush",
         "https://legis.delaware.gov/House",
         "https://legis.delaware.gov/json/House/GetRepresentatives",
-        "https://legis.delaware.gov/LegislatorDetail?personId=369"
+        "https://legis.delaware.gov/LegislatorDetail?personId=369",
+        "https://www.linkedin.com/in/bill-bush-233b47302"
       ]
     },
     {

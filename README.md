@@ -20,6 +20,15 @@ Use `bun run dev:worker` when testing action logging, exact lawmaker lookup, or 
 `/api/*` route locally. Exact lawmaker lookup runs from owned static civic-data assets;
 no Open States API key is needed for visitor lookup.
 
+Federal lookup accepts a state, a five-digit ZIP, or both at `POST /api/federal-lawmakers`.
+A state alone returns its Energy & Commerce members and senators. A ZIP returns all matching House districts.
+Census maps ZIP areas, not street addresses. Some ZIP areas cross district or state lines.
+Vite dev and preview use the same files and lookup rules when the Worker is absent.
+
+`bun run data:congress` refreshes the 119th Congress files from the House Clerk, Senate, and Census.
+The importer needs Bun and Python 3 (standard library only). `bun run data:legislators` refreshes the state rosters.
+The build copies these files into `dist/civic-data/` and writes social metadata for each route in `ROUTE_META`.
+
 ## Build + deploy (Cloudflare)
 
 ```bash

@@ -3,9 +3,9 @@
   "name": "Arkansas",
   "sourceUrl": "https://data.openstates.org/people/current/ar.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
-  "count": 134,
-  "upperCount": 35,
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
+  "count": 132,
+  "upperCount": 33,
   "lowerCount": 99,
   "legislators": [
     {
@@ -96,6 +96,7 @@
         "https://arkleg.state.ar.us/Legislators/Detail?member=Holladay",
         "https://ballotpedia.org/Alex_Holladay",
         "https://en.wikipedia.org/wiki/Alex_Holladay",
+        "https://justfacts.votesmart.org/candidate/biography/212964/alex-holladay",
         "https://www.arkansashouse.org/district/70",
         "https://www.linkedin.com/in/alex-b-holladay-9b764a8"
       ]
@@ -140,6 +141,7 @@
       "sources": [
         "https://arkleg.state.ar.us/Legislators/Detail?member=A.+Collins",
         "https://ballotpedia.org/Andrew_Collins",
+        "https://ballotpedia.org/Andrew_Collins_(Arkansas)",
         "https://en.wikipedia.org/wiki/Andrew_Collins_(politician)",
         "https://justfacts.votesmart.org/candidate/biography/178505/andrew-collins",
         "https://www.arkansashouse.org/district/73",
@@ -178,38 +180,6 @@
       ]
     },
     {
-      "id": "ocd-person/30ea7268-a48a-424e-aadf-007b61874985",
-      "name": "Austin McCollum",
-      "state": "AR",
-      "chamber": "lower",
-      "district": "8",
-      "party": "Republican",
-      "email": "austin.mccollum@arkansashouse.org",
-      "links": [
-        "https://arkleg.state.ar.us/Legislators/Detail?member=McCollum",
-        "https://www.arkansashouse.org/district/8",
-        "https://www.arkleg.state.ar.us/Legislators/Detail?member=McCollum",
-        "https://www.arkleg.state.ar.us/Legislators/Detail?member=McCollum&ddBienniumSession=2019%2F2020F",
-        "https://www.arkleg.state.ar.us/Legislators/Detail?member=McCollum&ddBienniumSession=2021%2F2021R"
-      ],
-      "sources": [
-        "https://arkleg.state.ar.us/Legislators/Detail?member=McCollum",
-        "https://ballotpedia.org/Austin_McCollum",
-        "https://en.wikipedia.org/wiki/Austin_McCollum",
-        "https://justfacts.votesmart.org/candidate/biography/166178/austin-mccollum",
-        "https://www.arkansashouse.org/district/8",
-        "https://www.arkleg.state.ar.us/Legislators/Detail?member=McCollum",
-        "https://www.arkleg.state.ar.us/Legislators/Detail?member=McCollum&ddBienniumSession=2019%2F2020F",
-        "https://www.arkleg.state.ar.us/Legislators/Detail?member=McCollum&ddBienniumSession=2021%2F2021R",
-        "https://www.arkleg.state.ar.us/Legislators/Detail?member=McCollum&ddBienniumSession=2021%2F2021S1",
-        "https://www.arkleg.state.ar.us/Legislators/Detail?member=McCollum&ddBienniumSession=2021%2F2022F",
-        "https://www.arkleg.state.ar.us/Legislators/Detail?member=McCollum&ddBienniumSession=2023%2F2023R",
-        "https://www.arkleg.state.ar.us/Legislators/List",
-        "https://www.arkleg.state.ar.us/Legislators/List?sort=Type&by=desc&ddBienniumSession=2021%2F2021S1#SearchResults",
-        "https://www.arkleg.state.ar.us/Legislators/List?sort=Type&by=desc&ddBienniumSession=2023%2F2023R#SearchResults"
-      ]
-    },
-    {
       "id": "ocd-person/0dee8795-58dd-48a8-980e-044d8d2ac646",
       "name": "Bart Hester",
       "state": "AR",
@@ -232,6 +202,7 @@
         "https://arkleg.state.ar.us/Legislators/Detail?member=Hester",
         "https://ballotpedia.org/Bart_Hester",
         "https://en.wikipedia.org/wiki/Bart_Hester",
+        "https://justfacts.votesmart.org/candidate/biography/136734/bart-hester",
         "https://senate.arkansas.gov/senators/396",
         "https://senate.arkansas.gov/senators/bart-hester",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=Hester",
@@ -269,37 +240,26 @@
       ]
     },
     {
-      "id": "ocd-person/821d4077-0022-48a9-86b1-eb4d3bdef2e7",
-      "name": "Ben Gilmore",
+      "id": "ocd-person/a9eb9004-ed2b-41b1-a51a-81e59790718f",
+      "name": "Bill Teeter",
       "state": "AR",
-      "chamber": "upper",
-      "district": "1",
+      "chamber": "lower",
+      "district": "44",
       "party": "Republican",
-      "email": "ben.gilmore@senate.ar.gov",
+      "email": "bill.teeter@arkansashouse.org",
+      "phone": "479-747-0585",
+      "districtPhone": "479-747-0585",
       "links": [
-        "https://arkleg.state.ar.us/Legislators/Detail?member=Gilmore",
-        "https://senate.arkansas.gov/senators/583",
-        "https://senate.arkansas.gov/senators/ben-gilmore/",
-        "https://www.arkleg.state.ar.us/Bills/FTPDocument?path=%2FAssembly%2F2021%2FMember%20Profiles%2FSenator+Gilmore+-+Sentor+Bio.pdf",
-        "https://www.arkleg.state.ar.us/Bills/FTPDocument?path=%2FAssembly%2F2023%2FMember%20Profiles%2FSenator+Gilmore+-+Senator+Bio.pdf",
-        "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2F2023%2FMember%20Profiles%2FSenator+Gilmore+-+Senator+Bio.pdf",
-        "https://www.arkleg.state.ar.us/Legislators/Detail?member=Gilmore",
-        "https://www.arkleg.state.ar.us/Legislators/Detail?member=Gilmore&ddBienniumSession=2021%2F2021R",
-        "https://www.arkleg.state.ar.us/Legislators/Document?id=&filename=Senator+Gilmore+-+Sentor+Bio.pdf&source=Member+Profiles&ddBienniumSession=2021"
+        "https://arkleg.state.ar.us/Legislators/Detail?member=Teeter",
+        "https://www.arkansashouse.org/district/44/"
       ],
       "sources": [
-        "https://arkleg.state.ar.us/Legislators/Detail?member=Gilmore",
-        "https://ballotpedia.org/Ben_Gilmore",
-        "https://en.wikipedia.org/wiki/Ben_Gilmore",
-        "https://senate.arkansas.gov/senators/583",
-        "https://senate.arkansas.gov/senators/ben-gilmore",
-        "https://www.arkleg.state.ar.us/Legislators/Detail?member=Gilmore",
-        "https://www.arkleg.state.ar.us/Legislators/Detail?member=Gilmore&ddBienniumSession=2021%2F2021R",
-        "https://www.arkleg.state.ar.us/Legislators/Detail?member=Gilmore&ddBienniumSession=2021%2F2021S1",
-        "https://www.arkleg.state.ar.us/Legislators/Detail?member=Gilmore&ddBienniumSession=2023%2F2023R",
-        "https://www.arkleg.state.ar.us/Legislators/List?sort=Type&by=desc&ddBienniumSession=2021%2F2021S1#SearchResults",
-        "https://www.arkleg.state.ar.us/Legislators/List?sort=Type&by=desc&ddBienniumSession=2023%2F2023R#SearchResults",
-        "https://www.linkedin.com/in/gilmoreben"
+        "https://arkleg.state.ar.us/Legislators/Detail?member=Teeter",
+        "https://ballotpedia.org/Bill_Teeter",
+        "https://en.wikipedia.org/wiki/Bill_Teeter",
+        "https://justfacts.votesmart.org/candidate/biography/246581/bill-teeter",
+        "https://www.arkansashouse.org/district/44",
+        "https://www.linkedin.com/in/bill-teeter-37ab82360"
       ]
     },
     {
@@ -325,6 +285,7 @@
       "sources": [
         "https://arkleg.state.ar.us/Legislators/Detail?member=B.+Johnson",
         "https://ballotpedia.org/Blake_Johnson",
+        "https://ballotpedia.org/Blake_Johnson_(Arkansas)",
         "https://en.wikipedia.org/wiki/Blake_Johnson_(Arkansas_politician)",
         "https://justfacts.votesmart.org/candidate/biography/136741/blake-johnson",
         "https://senate.arkansas.gov/senators/509",
@@ -357,7 +318,9 @@
         "https://arkansashouse.org/district/24",
         "https://arkleg.state.ar.us/Legislators/Detail?member=Hall",
         "https://arkleg.state.ar.us/Legislators/Detail?member=Hall&ddBienniumSession=2025%2F2025R",
-        "https://ballotpedia.org/Brad_Hall_(Arkansas)"
+        "https://ballotpedia.org/Brad_Hall_(Arkansas)",
+        "https://en.wikipedia.org/wiki/Brad_Hall_(politician)",
+        "https://justfacts.votesmart.org/candidate/biography/212930/brad-hall"
       ]
     },
     {
@@ -486,6 +449,7 @@
         "https://arkleg.state.ar.us/Legislators/Detail?member=B.+McKenzie",
         "https://ballotpedia.org/Brit_McKenzie",
         "https://en.wikipedia.org/wiki/Brit_McKenzie",
+        "https://justfacts.votesmart.org/candidate/biography/202322/brit-mckenzie",
         "https://www.arkansashouse.org/district/7",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=B.+McKenzie&ddBienniumSession=2023%2F2023R",
         "https://www.arkleg.state.ar.us/Legislators/List?sort=Type&by=desc&ddBienniumSession=2023%2F2023R#SearchResults",
@@ -500,7 +464,7 @@
       "chamber": "lower",
       "district": "91",
       "party": "Republican",
-      "email": "bccci@cablelynx.com",
+      "email": "bruce.cozart@arkansashouse.org",
       "phone": "501-627-3232",
       "districtPhone": "501-627-3232",
       "links": [
@@ -513,6 +477,7 @@
       "sources": [
         "https://arkleg.state.ar.us/Legislators/Detail?member=Cozart",
         "https://ballotpedia.org/Bruce_Cozart",
+        "https://en.wikipedia.org/wiki/Bruce_Cozart",
         "https://justfacts.votesmart.org/candidate/biography/128788/bruce-cozart",
         "https://www.arkansashouse.org/district/91",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=Cozart",
@@ -539,6 +504,7 @@
         "https://arkleg.state.ar.us/Legislators/Detail?member=B.+King",
         "https://senate.arkansas.gov/senators/629",
         "https://senate.arkansas.gov/senators/bryan-king/",
+        "https://www.arkleg.state.ar.us/assembly/2019/2019R/Pages/MemberProfile.aspx?member=B.King",
         "https://www.arkleg.state.ar.us/Bills/FTPDocument?path=%2FAssembly%2F2023%2FMember%20Profiles%2FSenator+King+-+Senator+Bio.pdf",
         "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2F2023%2FMember%20Profiles%2FSenator+King+-+Senator+Bio.pdf",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=B.+King&ddBienniumSession=2023%2F2023R"
@@ -546,9 +512,11 @@
       "sources": [
         "https://arkleg.state.ar.us/Legislators/Detail?member=B.+King",
         "https://ballotpedia.org/Bryan_King",
+        "https://en.wikipedia.org/wiki/Bryan_King_(politician)",
         "https://justfacts.votesmart.org/candidate/biography/58362/bryan-king",
         "https://senate.arkansas.gov/senators/629",
         "https://senate.arkansas.gov/senators/bryan-king",
+        "https://www.arkleg.state.ar.us/assembly/2019/2019R/Pages/MemberProfile.aspx?member=B.King",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=B.+King&ddBienniumSession=2023%2F2023R",
         "https://www.arkleg.state.ar.us/Legislators/List?sort=Type&by=desc&ddBienniumSession=2023%2F2023R#SearchResults"
       ]
@@ -606,6 +574,7 @@
         "https://arkleg.state.ar.us/Legislators/Detail?member=Dalby",
         "https://ballotpedia.org/Carol_Dalby",
         "https://en.wikipedia.org/wiki/Carol_Dalby",
+        "https://justfacts.votesmart.org/candidate/biography/166137/carol-dalby",
         "https://www.arkansashouse.org/district/100",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=Dalby",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=Dalby&ddBienniumSession=2023%2F2023R",
@@ -683,9 +652,14 @@
         "https://arkleg.state.ar.us/Legislators/Detail?member=C.+Tucker",
         "https://senate.arkansas.gov/senators/582",
         "https://senate.arkansas.gov/senators/clarke-tucker/",
+        "https://www.arkleg.state.ar.us/assembly/2019/2019R/Pages/MemberProfile.aspx?member=Tucker",
+        "https://www.arkleg.state.ar.us/Bills/FTPDocument?path=%2FAssembly%2F2021%2FMember%20Profiles%2FSenator+Tucker+-+Senate+Bio.pdf",
         "https://www.arkleg.state.ar.us/Bills/FTPDocument?path=%2FAssembly%2F2023%2FMember%20Profiles%2FSenator+Tucker+-+Senator+Bio.pdf",
         "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2F2023%2FMember%20Profiles%2FSenator+Tucker+-+Senator+Bio.pdf",
-        "https://www.arkleg.state.ar.us/Legislators/Detail?member=C.+Tucker&ddBienniumSession=2023%2F2023R"
+        "https://www.arkleg.state.ar.us/Legislators/Detail?member=C.+Tucker&ddBienniumSession=2021%2F2021R",
+        "https://www.arkleg.state.ar.us/Legislators/Detail?member=C.+Tucker&ddBienniumSession=2023%2F2023R",
+        "https://www.arkleg.state.ar.us/Legislators/Document?id=&filename=Senator+Tucker+-+Senate+Bio.pdf&source=Member+Profiles&ddBienniumSession=2021",
+        "https://www.clarketucker.com/"
       ],
       "sources": [
         "https://arkleg.state.ar.us/Legislators/Detail?member=C.+Tucker",
@@ -695,7 +669,13 @@
         "https://senate.arkansas.gov/senators/582",
         "https://senate.arkansas.gov/senators/clarke-tucker",
         "https://senate.arkansas.gov/senators/clarke-tucker/",
+        "https://www.arkleg.state.ar.us/assembly/2019/2019R/Pages/MemberProfile.aspx?member=Tucker",
+        "https://www.arkleg.state.ar.us/Legislators/Detail?member=C.+Tucker&ddBienniumSession=2021%2F2021R",
+        "https://www.arkleg.state.ar.us/Legislators/Detail?member=C.+Tucker&ddBienniumSession=2021%2F2021S1",
+        "https://www.arkleg.state.ar.us/Legislators/Detail?member=C.+Tucker&ddBienniumSession=2021%2F2022F",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=C.+Tucker&ddBienniumSession=2023%2F2023R",
+        "https://www.arkleg.state.ar.us/Legislators/List",
+        "https://www.arkleg.state.ar.us/Legislators/List?sort=Type&by=desc&ddBienniumSession=2021%2F2021S1#SearchResults",
         "https://www.arkleg.state.ar.us/Legislators/List?sort=Type&by=desc&ddBienniumSession=2023%2F2023R#SearchResults",
         "https://www.linkedin.com/in/clarke-tucker-51b14894"
       ]
@@ -750,6 +730,7 @@
       "sources": [
         "https://arkleg.state.ar.us/Legislators/Detail?member=D.+Sullivan",
         "https://ballotpedia.org/Dan_Sullivan_(Arkansas)",
+        "https://en.wikipedia.org/wiki/Dan_Sullivan_(Arkansas_politician)",
         "https://justfacts.votesmart.org/candidate/biography/145172/dan-sullivan",
         "https://senate.arkansas.gov/senators/581",
         "https://senate.arkansas.gov/senators/dan-sullivan",
@@ -923,6 +904,7 @@
         "https://arkleg.state.ar.us/Legislators/Detail?member=Ennett",
         "https://ballotpedia.org/Denise_Ennett",
         "https://en.wikipedia.org/wiki/Denise_Jones_Ennett",
+        "https://justfacts.votesmart.org/candidate/biography/186689/denise-ennett",
         "https://www.arkansashouse.org/district/80",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=Ennett",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=Ennett&ddBienniumSession=2019%2F2020F",
@@ -957,6 +939,7 @@
         "https://arkleg.state.ar.us/Legislators/Detail?member=D.+Garner",
         "https://ballotpedia.org/Denise_Garner",
         "https://en.wikipedia.org/wiki/Denise_Garner",
+        "https://justfacts.votesmart.org/candidate/biography/178584/denise-garner",
         "https://www.arkansashouse.org/district/20",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=D.+Garner",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=D.+Garner&ddBienniumSession=2019%2F2020F",
@@ -1010,6 +993,7 @@
         "https://arkleg.state.ar.us/Legislators/Detail?member=Henley",
         "https://arkleg.state.ar.us/Legislators/Detail?member=Henley&ddBienniumSession=2025%2F2025R",
         "https://ballotpedia.org/Dolly_Henley",
+        "https://en.wikipedia.org/wiki/Dolly_Henley",
         "https://justfacts.votesmart.org/candidate/biography/212975/dolly-henley",
         "https://www.linkedin.com/in/dolly-henley-81288038"
       ]
@@ -1164,6 +1148,8 @@
         "https://arkleg.state.ar.us/Legislators/Detail?member=Barnes",
         "https://arkleg.state.ar.us/Legislators/Detail?member=Barnes&ddBienniumSession=2025%2F2025R",
         "https://ballotpedia.org/Glenn_Barnes",
+        "https://en.wikipedia.org/wiki/Glenn_Barnes",
+        "https://justfacts.votesmart.org/candidate/biography/212958/glenn-barnes",
         "https://www.linkedin.com/in/pastor-glenn-barnes-sr-87582aa9"
       ]
     },
@@ -1346,6 +1332,7 @@
         "https://arkleg.state.ar.us/Legislators/Detail?member=Eaton",
         "https://arkleg.state.ar.us/Legislators/Detail?member=Eaton&ddBienniumSession=2025%2F2025R",
         "https://ballotpedia.org/James_Eaton_(Arkansas)",
+        "https://en.wikipedia.org/wiki/James_Eaton_(politician)",
         "https://justfacts.votesmart.org/candidate/biography/212931/james-eaton"
       ]
     },
@@ -1444,6 +1431,7 @@
         "https://arkleg.state.ar.us/Legislators/Detail?member=Nazarenko",
         "https://arkleg.state.ar.us/Legislators/Detail?member=Nazarenko&ddBienniumSession=2025%2F2025R",
         "https://ballotpedia.org/Jason_Nazarenko",
+        "https://en.wikipedia.org/wiki/Jason_Nazarenko",
         "https://justfacts.votesmart.org/candidate/biography/212915/jason-nazarenko",
         "https://www.linkedin.com/in/nazarenkoja"
       ]
@@ -1483,7 +1471,6 @@
       "districtPhone": "870-226-9501",
       "links": [
         "https://arkleg.state.ar.us/Legislators/Detail?member=Wardlaw",
-        "https://www.arkansashouse.org/district/8",
         "https://www.arkansashouse.org/district/94",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=Wardlaw",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=Wardlaw&ddBienniumSession=2019%2F2020F",
@@ -1522,9 +1509,12 @@
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=J.+Moore&ddBienniumSession=2023%2F2023R"
       ],
       "sources": [
+        "https://arkelect.com/candidates/3545",
         "https://arkleg.state.ar.us/Legislators/Detail?member=J.+Moore",
         "https://ballotpedia.org/Jeremiah_Moore",
+        "https://en.wikipedia.org/wiki/Jeremiah_Moore_(politician)",
         "https://justfacts.votesmart.org/candidate/biography/202407/jeremiah-moore",
+        "https://moorelandandfarm.com",
         "https://www.arkansashouse.org/district/61",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=J.+Moore&ddBienniumSession=2023%2F2023R",
         "https://www.arkleg.state.ar.us/Legislators/List?sort=Type&by=desc&ddBienniumSession=2023%2F2023R#SearchResults",
@@ -1549,6 +1539,7 @@
       "sources": [
         "https://arkleg.state.ar.us/Legislators/Detail?member=Wooldridge",
         "https://ballotpedia.org/Jeremy_Wooldridge",
+        "https://en.wikipedia.org/wiki/Jeremy_Wooldridge",
         "https://justfacts.votesmart.org/candidate/biography/202311/jeremy-wooldridge",
         "https://www.arkansashouse.org/district/1",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=Wooldridge&ddBienniumSession=2023%2F2023R",
@@ -1571,6 +1562,7 @@
         "https://arkansashouse.org/district/35",
         "https://arkleg.state.ar.us/Legislators/Detail?member=McGruder",
         "https://ballotpedia.org/Jessie_McGruder",
+        "https://en.wikipedia.org/wiki/Jessie_McGruder",
         "https://justfacts.votesmart.org/candidate/biography/212939/jessie-mcgruder",
         "https://www.linkedin.com/in/jessie-mcgruder-61b69758"
       ]
@@ -1851,6 +1843,7 @@
       "sources": [
         "https://arkleg.state.ar.us/Legislators/Detail?member=J.+Payton",
         "https://ballotpedia.org/John_Payton_(Arkansas)",
+        "https://en.wikipedia.org/wiki/John_Payton_(politician)",
         "https://senate.arkansas.gov/senators/638",
         "https://senate.arkansas.gov/senators/john-payton",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=J.+Payton&ddBienniumSession=2023%2F2023R",
@@ -1953,46 +1946,6 @@
       ]
     },
     {
-      "id": "ocd-person/75b8a2ef-c463-4317-ba03-a368a2f203f2",
-      "name": "Jonathan Dismang",
-      "state": "AR",
-      "chamber": "upper",
-      "district": "18",
-      "party": "Republican",
-      "email": "jonathan.dismang@senate.ar.gov",
-      "phone": "501-682-6107",
-      "districtPhone": "501-682-6107",
-      "links": [
-        "https://arkleg.state.ar.us/Legislators/Detail?member=J.+Dismang",
-        "https://senate.arkansas.gov/senators/337",
-        "https://senate.arkansas.gov/senators/jonathan-dismang/",
-        "https://www.arkleg.state.ar.us/Bills/FTPDocument?path=%2FAssembly%2F2021%2FMember%20Profiles%2FSenator+Dismang+-+Senate+Bio.pdf",
-        "https://www.arkleg.state.ar.us/Bills/FTPDocument?path=%2FAssembly%2F2023%2FMember%20Profiles%2FSenator+Dismang+-+Senator+Bio.pdf",
-        "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2F2023%2FMember%20Profiles%2FSenator+Dismang+-+Senator+Bio.pdf",
-        "https://www.arkleg.state.ar.us/Legislators/Detail?member=J.+Dismang",
-        "https://www.arkleg.state.ar.us/Legislators/Detail?member=J.+Dismang&ddBienniumSession=2019%2F2020F",
-        "https://www.arkleg.state.ar.us/Legislators/Detail?member=J.+Dismang&ddBienniumSession=2021%2F2021R",
-        "https://www.arkleg.state.ar.us/Legislators/Document?id=&filename=Senator+Dismang+-+Senate+Bio.pdf&source=Member+Profiles&ddBienniumSession=2021",
-        "https://www.jonathandismang.com/"
-      ],
-      "sources": [
-        "https://arkleg.state.ar.us/Legislators/Detail?member=J.+Dismang",
-        "https://ballotpedia.org/Jonathan_Dismang",
-        "https://en.wikipedia.org/wiki/Jonathan_Dismang",
-        "https://justfacts.votesmart.org/candidate/biography/103777/jonathan-dismang",
-        "https://senate.arkansas.gov/senators/337",
-        "https://senate.arkansas.gov/senators/jonathan-dismang",
-        "https://www.arkleg.state.ar.us/Legislators/Detail?member=J.+Dismang",
-        "https://www.arkleg.state.ar.us/Legislators/Detail?member=J.+Dismang&ddBienniumSession=2019%2F2020F",
-        "https://www.arkleg.state.ar.us/Legislators/Detail?member=J.+Dismang&ddBienniumSession=2021%2F2021R",
-        "https://www.arkleg.state.ar.us/Legislators/Detail?member=J.+Dismang&ddBienniumSession=2021%2F2021S1",
-        "https://www.arkleg.state.ar.us/Legislators/Detail?member=J.+Dismang&ddBienniumSession=2023%2F2023R",
-        "https://www.arkleg.state.ar.us/Legislators/List?sort=Type&by=desc&ddBienniumSession=2021%2F2021S1#SearchResults",
-        "https://www.arkleg.state.ar.us/Legislators/List?sort=Type&by=desc&ddBienniumSession=2023%2F2023R#SearchResults",
-        "https://www.linkedin.com/in/jonathan-dismang-40aa4b33"
-      ]
-    },
-    {
       "id": "ocd-person/e0045c85-0471-4128-ba41-0454ff1470e6",
       "name": "Josh Bryant",
       "state": "AR",
@@ -2073,6 +2026,7 @@
       "sources": [
         "https://arkleg.state.ar.us/Legislators/Detail?member=J.+Mayberry",
         "https://ballotpedia.org/Julie_Mayberry",
+        "https://en.wikipedia.org/wiki/Julie_Mayberry",
         "https://justfacts.votesmart.org/candidate/biography/150265/julie-mayberry",
         "https://www.arkansashouse.org/district/92",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=J.+Mayberry",
@@ -2108,6 +2062,7 @@
         "https://arkleg.state.ar.us/Legislators/Detail?member=J.+Boyd",
         "https://ballotpedia.org/Justin_Boyd",
         "https://en.wikipedia.org/wiki/Justin_Boyd_(politician)",
+        "https://justfacts.votesmart.org/candidate/biography/150228/justin-boyd",
         "https://senate.arkansas.gov/senators/634",
         "https://senate.arkansas.gov/senators/justin-boyd",
         "https://senate.arkansas.gov/senators/justin-boyd/",
@@ -2166,6 +2121,7 @@
       "sources": [
         "https://arkleg.state.ar.us/Legislators/Detail?member=K.+Brown",
         "https://ballotpedia.org/Karilyn_Brown",
+        "https://en.wikipedia.org/wiki/Karilyn_Brown",
         "https://justfacts.votesmart.org/candidate/biography/146707/karilyn-brown",
         "https://www.arkansashouse.org/district/67",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=Brown&ddBienniumSession=2019%2F2020F",
@@ -2254,6 +2210,8 @@
       "sources": [
         "https://arkleg.state.ar.us/Legislators/Detail?member=K.+Moore",
         "https://ballotpedia.org/Kendra_Moore",
+        "https://en.wikipedia.org/wiki/Kendra_Moore",
+        "https://justfacts.votesmart.org/candidate/biography/202349/kendra-moore",
         "https://www.arkansashouse.org/district/23",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=K.+Moore&ddBienniumSession=2023%2F2023R",
         "https://www.arkleg.state.ar.us/Legislators/List?sort=Type&by=desc&ddBienniumSession=2023%2F2023R#SearchResults",
@@ -2281,7 +2239,8 @@
         "https://www.arkansashouse.org/district/64",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=K.+Ferguson",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=K.+Ferguson&ddBienniumSession=2023%2F2023R",
-        "https://www.arkleg.state.ar.us/Legislators/List?sort=Type&by=desc&ddBienniumSession=2023%2F2023R#SearchResults"
+        "https://www.arkleg.state.ar.us/Legislators/List?sort=Type&by=desc&ddBienniumSession=2023%2F2023R#SearchResults",
+        "https://www.linkedin.com/in/ken-ferguson-b93970123"
       ]
     },
     {
@@ -2298,15 +2257,13 @@
         "https://arkleg.state.ar.us/Legislators/Detail?member=K.+Hammer",
         "https://senate.arkansas.gov/senators/576",
         "https://senate.arkansas.gov/senators/kim-hammer/",
-        "https://thekimhammershow.com/",
         "https://www.arkleg.state.ar.us/Bills/FTPDocument?path=%2FAssembly%2F2021%2FMember%20Profiles%2FSenator+Hammer+-+Senate+Bio.pdf",
         "https://www.arkleg.state.ar.us/Bills/FTPDocument?path=%2FAssembly%2F2023%2FMember%20Profiles%2FSenator+Hammer+-+Senator+Bio.pdf",
         "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2F2023%2FMember%20Profiles%2FSenator+Hammer+-+Senator+Bio.pdf",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=K.+Hammer",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=K.+Hammer&ddBienniumSession=2019%2F2020F",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=K.+Hammer&ddBienniumSession=2021%2F2021R",
-        "https://www.arkleg.state.ar.us/Legislators/Document?id=&filename=Senator+Hammer+-+Senate+Bio.pdf&source=Member+Profiles&ddBienniumSession=2021",
-        "https://www.hammer4senate.com"
+        "https://www.arkleg.state.ar.us/Legislators/Document?id=&filename=Senator+Hammer+-+Senate+Bio.pdf&source=Member+Profiles&ddBienniumSession=2021"
       ],
       "sources": [
         "https://arkleg.state.ar.us/Legislators/Detail?member=K.+Hammer",
@@ -2454,6 +2411,7 @@
         "https://arkleg.state.ar.us/Legislators/Detail?member=Barnett",
         "https://arkleg.state.ar.us/Legislators/Detail?member=Barnett&ddBienniumSession=2025%2F2025R",
         "https://ballotpedia.org/Lincoln_Barnett",
+        "https://en.wikipedia.org/wiki/Lincoln_Barnett_(politician)",
         "https://www.linkedin.com/in/lincolnbarnett"
       ]
     },
@@ -2477,6 +2435,8 @@
       "sources": [
         "https://arkleg.state.ar.us/Legislators/Detail?member=Richmond",
         "https://ballotpedia.org/Marcus_Richmond",
+        "https://en.wikipedia.org/wiki/Marcus_Richmond",
+        "https://justfacts.votesmart.org/candidate/biography/135653/marcus-richmond",
         "https://www.arkansashouse.org/district/52",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=Richmond",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=Richmond&ddBienniumSession=2019%2F2020F",
@@ -2635,7 +2595,7 @@
       "chamber": "lower",
       "district": "55",
       "party": "Republican",
-      "email": "matt.brown@arkansashouse.org",
+      "email": "brownmk@gmail.com",
       "phone": "501-472-5848",
       "districtPhone": "501-472-5848",
       "links": [
@@ -2844,8 +2804,7 @@
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=Irvin",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=Irvin&ddBienniumSession=2019%2F2020F",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=Irvin&ddBienniumSession=2021%2F2021R",
-        "https://www.arkleg.state.ar.us/Legislators/Document?id=&filename=Senator+Irvin+-+Senate+Bio.pdf&source=Member+Profiles&ddBienniumSession=2021",
-        "https://www.senatorirvin.com"
+        "https://www.arkleg.state.ar.us/Legislators/Document?id=&filename=Senator+Irvin+-+Senate+Bio.pdf&source=Member+Profiles&ddBienniumSession=2021"
       ],
       "sources": [
         "https://arkleg.state.ar.us/Legislators/Detail?member=Irvin",
@@ -2942,6 +2901,8 @@
         "https://arkleg.state.ar.us/Legislators/Detail?member=Childress",
         "https://arkleg.state.ar.us/Legislators/Detail?member=Childress&ddBienniumSession=2025%2F2025R",
         "https://ballotpedia.org/Paul_Childress",
+        "https://en.wikipedia.org/wiki/Paul_Childress_(politician)",
+        "https://justfacts.votesmart.org/candidate/biography/212972/paul-childress",
         "https://www.linkedin.com/in/paul-childress-951959b6"
       ]
     },
@@ -2989,6 +2950,7 @@
         "https://arkleg.state.ar.us/Legislators/Detail?member=Torres",
         "https://arkleg.state.ar.us/Legislators/Detail?member=Torres&ddBiennium",
         "https://ballotpedia.org/Randy_Torres",
+        "https://en.wikipedia.org/wiki/Randy_Torres_(politician)",
         "https://www.linkedin.com/in/randy-torres-938aaa73"
       ]
     },
@@ -3092,7 +3054,7 @@
       "chamber": "lower",
       "district": "90",
       "party": "Republican",
-      "email": "richard@richardwomack.com",
+      "email": "richard.womack@arkansashouse.org",
       "phone": "870-403-6287",
       "districtPhone": "870-403-6287",
       "links": [
@@ -3261,8 +3223,7 @@
         "https://www.arkansashouse.org/district/60",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=Lynch",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=Lynch&ddBienniumSession=2019%2F2020F",
-        "https://www.arkleg.state.ar.us/Legislators/Detail?member=Lynch&ddBienniumSession=2021%2F2021R",
-        "https://www.rogerdlynch.com"
+        "https://www.arkleg.state.ar.us/Legislators/Detail?member=Lynch&ddBienniumSession=2021%2F2021R"
       ],
       "sources": [
         "https://arkleg.state.ar.us/Legislators/Detail?member=Lynch",
@@ -3298,6 +3259,7 @@
       "sources": [
         "https://arkleg.state.ar.us/Legislators/Detail?member=McNair",
         "https://ballotpedia.org/Ron_McNair",
+        "https://en.wikipedia.org/wiki/Ron_McNair_(politician)",
         "https://justfacts.votesmart.org/candidate/biography/150268/ron-mcnair",
         "https://www.arkansashouse.org/district/5",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=McNair",
@@ -3511,6 +3473,7 @@
       "sources": [
         "https://arkleg.state.ar.us/Legislators/Detail?member=S.+Flowers",
         "https://ballotpedia.org/Stephanie_Flowers",
+        "https://ballotpedia.org/Stephanie_Flowers_(Arkansas)",
         "https://en.wikipedia.org/wiki/Stephanie_Flowers",
         "https://justfacts.votesmart.org/candidate/biography/27988/stephanie-flowers",
         "https://senate.arkansas.gov/senators/339",
@@ -3687,6 +3650,7 @@
       "sources": [
         "https://arkleg.state.ar.us/Legislators/Detail?member=Unger",
         "https://ballotpedia.org/Steven_Unger_(Arkansas)",
+        "https://en.wikipedia.org/wiki/Steve_Unger",
         "https://justfacts.votesmart.org/candidate/biography/200658/steve-unger",
         "https://www.arkansashouse.org/district/19",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=Unger&ddBienniumSession=2023%2F2023R",
@@ -3733,6 +3697,8 @@
       "sources": [
         "https://arkleg.state.ar.us/Legislators/Detail?member=T.+Shephard",
         "https://ballotpedia.org/Tara_Shephard",
+        "https://en.wikipedia.org/wiki/Tara_Shephard",
+        "https://justfacts.votesmart.org/candidate/biography/202432/tara-shephard",
         "https://www.arkansashouse.org/district/79",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=T.+Shephard&ddBienniumSession=2023%2F2023R",
         "https://www.arkleg.state.ar.us/Legislators/List?sort=Type&by=desc&ddBienniumSession=2023%2F2023R#SearchResults",
@@ -3930,6 +3896,7 @@
       "sources": [
         "https://arkleg.state.ar.us/Legislators/Detail?member=Andrews",
         "https://ballotpedia.org/Wade_Andrews",
+        "https://en.wikipedia.org/wiki/Wade_Andrews",
         "https://justfacts.votesmart.org/candidate/biography/178484/wade-andrews",
         "https://www.arkansashouse.org/district/98",
         "https://www.arkleg.state.ar.us/Legislators/Detail?member=Andrews&ddBienniumSession=2023%2F2023R",

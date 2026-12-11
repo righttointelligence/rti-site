@@ -3,7 +3,7 @@
   "name": "Maryland",
   "sourceUrl": "https://data.openstates.org/people/current/md.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
   "count": 188,
   "upperCount": 47,
   "lowerCount": 141,
@@ -90,6 +90,24 @@
         "https://en.wikipedia.org/wiki/Aletheia_McCaskill",
         "https://justfacts.votesmart.org/candidate/181455/aletheia-mccaskill",
         "https://mgaleg.maryland.gov/mgawebsite/Members/Details/mccaskill01"
+      ]
+    },
+    {
+      "id": "ocd-person/39fb5148-7e60-4df3-b538-3bee07dd8a68",
+      "name": "Alex Harlan",
+      "state": "MD",
+      "chamber": "lower",
+      "district": "42A",
+      "party": "Republican",
+      "email": "alexander.harlan@house.maryland.gov",
+      "links": [
+        "https://mgaleg.maryland.gov/mgawebsite/Members/Details/harlan01"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Alexander_Harlan",
+        "https://en.wikipedia.org/wiki/Alex_Harlan",
+        "https://mgaleg.maryland.gov/mgawebsite/Members/Details/harlan01",
+        "https://www.linkedin.com/in/alexander-harlan-m-s-4b2312182"
       ]
     },
     {
@@ -885,6 +903,7 @@
       "sources": [
         "https://ballotpedia.org/Cory_V._McCray",
         "https://en.wikipedia.org/wiki/Cory_V._McCray",
+        "https://justfacts.votesmart.org/candidate/biography/150176/cory-mccray",
         "https://mgaleg.maryland.gov/mgawebsite/Members/Details/mccray02",
         "https://mgaleg.maryland.gov/webmga/frmMain.aspx?pid=sponpage&tab=subject6&id=mccray02&stab=01",
         "https://msa.maryland.gov/msa/mdmanual/05sen/html/msa17083.html",
@@ -1078,6 +1097,7 @@
         "https://ballotpedia.org/Dawn_Gile",
         "https://en.wikipedia.org/wiki/Dawn_Gile",
         "https://j.futurefacts.votesmart.io/candidate/biography/202175/dawn-gile",
+        "https://justfacts.votesmart.org/candidate/biography/202175/dawn-gile",
         "https://mgaleg.maryland.gov/mgawebsite/Members/Details/gile01",
         "https://msa.maryland.gov/msa/mdmanual/05sen/html/msa18497.html",
         "https://www.linkedin.com/in/dawn-gile"
@@ -1466,6 +1486,7 @@
         "https://mgaleg.maryland.gov/mgawebsite/Members/Details/jennings",
         "https://mgaleg.maryland.gov/webmga/frmMain.aspx?pid=sponpage&tab=subject6&id=jennings&stab=01",
         "https://msa.maryland.gov/msa/mdmanual/05sen/html/msa13980.html",
+        "https://www.linkedin.com/in/j-b-jennings-1404a26",
         "https://www.linkedin.com/in/senator-j-b-jennings-1404a26"
       ]
     },
@@ -1546,6 +1567,7 @@
         "https://ballotpedia.org/Jamila_Woods",
         "https://en.wikipedia.org/wiki/Jamila_Woods_(politician)",
         "https://mgaleg.maryland.gov/mgawebsite/Members/Details/woods01",
+        "https://www.linkedin.com/in/jamila-woods-189b4486",
         "https://www.linkedin.com/in/jamila-woods-mdiv-lgsw-cams-i-189b4486"
       ]
     },
@@ -1799,7 +1821,8 @@
         "https://justfacts.votesmart.org/candidate/biography/176086/jheanelle-wilkins",
         "https://mgaleg.maryland.gov/mgawebsite/Members/Details/wilkins01",
         "https://mgaleg.maryland.gov/webmga/frmMain.aspx?pid=sponpage&tab=subject6&id=wilkins01&stab=01",
-        "https://www.linkedin.com/in/jheanellewilkins"
+        "https://www.linkedin.com/in/jheanellewilkins",
+        "https://www.raben.co/people/jheanelle-wilkins"
       ]
     },
     {
@@ -1836,6 +1859,7 @@
       "sources": [
         "https://ballotpedia.org/Jim_Rosapepe",
         "https://en.wikipedia.org/wiki/James_Rosapepe",
+        "https://justfacts.votesmart.org/candidate/biography/6219/james-rosapepe",
         "https://mgaleg.maryland.gov/mgawebsite/Members/Details/rosapepe",
         "https://mgaleg.maryland.gov/webmga/frmMain.aspx?pid=sponpage&tab=subject6&id=rosapepe&stab=01"
       ]
@@ -3121,26 +3145,6 @@
       ]
     },
     {
-      "id": "ocd-person/7817a7bd-51a6-456a-a2df-4b9e3523d181",
-      "name": "Nino Mangione",
-      "state": "MD",
-      "chamber": "lower",
-      "district": "42A",
-      "party": "Republican",
-      "email": "nino.mangione@house.maryland.gov",
-      "links": [
-        "https://mgaleg.maryland.gov/mgawebsite/Members/Details/mangione01",
-        "https://mgaleg.maryland.gov/webmga/frmMain.aspx?pid=sponpage&tab=subject6&id=mangione01&stab=01"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Nino_Mangione",
-        "https://en.wikipedia.org/wiki/Nino_Mangione",
-        "https://justfacts.votesmart.org/candidate/biography/181672/nino-mangione",
-        "https://mgaleg.maryland.gov/mgawebsite/Members/Details/mangione01",
-        "https://mgaleg.maryland.gov/webmga/frmMain.aspx?pid=sponpage&tab=subject6&id=mangione01&stab=01"
-      ]
-    },
-    {
       "id": "ocd-person/ba217836-74e4-49ec-8eac-58d21e792e63",
       "name": "Pam Guzzone",
       "state": "MD",
@@ -3503,7 +3507,8 @@
         "https://mgaleg.maryland.gov/mgawebsite/Members/Details/henson02",
         "https://msa.maryland.gov/msa/mdmanual/05sen/html/msa18109.html",
         "https://msa.maryland.gov/msa/mdmanual/06hse/html/msa18109.html",
-        "https://www.linkedin.com/in/shaneka-johnson-97b6271b6"
+        "https://www.linkedin.com/in/shaneka-johnson-97b6271b6",
+        "https://www.linkedin.com/in/shaneka-johnson-esq-97b6271b6"
       ]
     },
     {

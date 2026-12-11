@@ -3,7 +3,7 @@
   "name": "Idaho",
   "sourceUrl": "https://data.openstates.org/people/current/id.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
   "count": 105,
   "upperCount": 35,
   "lowerCount": 70,
@@ -1617,7 +1617,7 @@
       "name": "John Vander Woude",
       "state": "ID",
       "chamber": "lower",
-      "district": "22A",
+      "district": "9A",
       "party": "Republican",
       "email": "jvanderwoude@house.idaho.gov",
       "phone": "208-888-4210",
@@ -1826,7 +1826,6 @@
       "phone": "208-684-4052",
       "districtPhone": "208-684-4052",
       "links": [
-        "https://legislature.idaho.gov/house/membershipSingle.cfm?ID=2129",
         "https://legislature.idaho.gov/legislators/membership/2023/id2129/",
         "https://legislature.idaho.gov/legislators/membership/2024/id2129/",
         "https://legislature.idaho.gov/legislators/membership/2026/id2129/",
@@ -2547,7 +2546,6 @@
       "phone": "208-332-1061",
       "districtPhone": "208-332-1061",
       "links": [
-        "https://legislature.idaho.gov/house/membershipSingle.cfm?ID=2134",
         "https://legislature.idaho.gov/legislators/membership/2023/id2134/",
         "https://legislature.idaho.gov/legislators/membership/2026/id2134/",
         "https://legislature.idaho.gov/legislators/membership/?yr=2018&district=26",

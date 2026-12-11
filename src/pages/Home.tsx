@@ -1,12 +1,19 @@
 import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 import Nav from "../components/Nav";
 import Footer from "../components/Footer";
 import NeuralBoot from "../components/NeuralBoot";
 import SignupForm from "../components/SignupForm";
 import LiveCounter from "../components/LiveCounter";
 import USMap from "../components/USMap";
+import UrgencyBanner from "../components/UrgencyBanner";
+import BillCard from "../components/BillCard";
+import { GUIDE_PATH, TRACE_PATH } from "../data/pageMeta";
+import { URGENT_BILLS } from "../data/traceAct";
 import { fetchCount } from "../lib/signup";
 import { useStats } from "../lib/useStats";
+
+const HOME_BILLS = URGENT_BILLS.slice(0, 4);
 
 const BEATS = [
   {
@@ -138,15 +145,17 @@ export default function Home() {
   return (
     <>
       <Nav />
+      <UrgencyBanner />
 
-      <header className="hero pad" id="top">
+      <header className="hero withbanner pad" id="top">
         {!isMobile && <NeuralBoot />}
         <div className="heroinner">
           <h1>Protect your right to run local&nbsp;AI.</h1>
           <div className="divider" />
           <p className="subcopy">
-            New state laws could put local AI behind a license — turning open models into something
-            you need permission to use.{" "}
+            A new federal bill, H.R. 11301, would put identity checks on downloading covered open
+            models. Urgent bills in New York and California could push open models off the sites
+            that host them.{" "}
             <b>Signing takes ten seconds. If you're down to do more, we've got a call script ready.</b>
           </p>
           <SignupForm />
@@ -160,6 +169,35 @@ export default function Home() {
       </header>
 
       <main>
+        <section className="billstrip pad" id="bills">
+          <div className="billstripinner">
+            <p className="idx">→ live bills + deadlines</p>
+            <p className="big">What's moving, and when.</p>
+            <p className="body">
+              One line each. Tap a bill to see what it means and the one thing to do about it.
+            </p>
+            <div className="billgrid">
+              {HOME_BILLS.map((bill) => (
+                <BillCard bill={bill} deep={false} key={bill.id} />
+              ))}
+            </div>
+            <div className="billstripfoot">
+              <Link className="cta billstripcta" to={TRACE_PATH}>
+                All {URGENT_BILLS.length} bills + call Congress →
+              </Link>
+              <Link className="guidecard" to={GUIDE_PATH}>
+                <span className="guidecardk">→ second action</span>
+                <b className="guidecardhead">Save the weights.</b>
+                <span className="guidecardbody">
+                  Keep a verified offline copy of open models you are licensed to use. A starter
+                  drive costs about $35.
+                </span>
+                <span className="actlink">Open the guide →</span>
+              </Link>
+            </div>
+          </div>
+        </section>
+
         {BEATS.map((b, i) => (
           <section className="beat pad" id={b.id} key={b.id}>
             <div className={`beatgrid${i % 2 === 1 ? " alt" : ""}`}>

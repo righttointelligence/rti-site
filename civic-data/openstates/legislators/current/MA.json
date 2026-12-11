@@ -3,10 +3,10 @@
   "name": "Massachusetts",
   "sourceUrl": "https://data.openstates.org/people/current/ma.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
-  "count": 198,
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
+  "count": 197,
   "upperCount": 40,
-  "lowerCount": 158,
+  "lowerCount": 157,
   "legislators": [
     {
       "id": "ocd-person/c3d23eba-caa6-4d2a-bbd2-5b8b2ca184ae",
@@ -191,7 +191,8 @@
       "email": "alice.peisch@mahouse.gov",
       "links": [
         "https://malegislature.gov/Legislators/Profile/AHP1",
-        "https://www.alicepeisch.org"
+        "https://www.alicepeisch.org",
+        "https://www.alicepeisch.org/"
       ],
       "sources": [
         "https://ballotpedia.org/Alice_Peisch",
@@ -221,6 +222,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Alyson_Sullivan",
+        "https://ballotpedia.org/Alyson_Sullivan-Almeida",
         "https://en.wikipedia.org/wiki/Alyson_Sullivan",
         "https://justfacts.votesmart.org/candidate/biography/184824/alyson-sullivan",
         "https://malegislature.gov/api/GeneralCourts/192/LegislativeMembers",
@@ -394,6 +396,7 @@
         "https://malegislature.gov/Legislators/Profile/BFR1"
       ],
       "sources": [
+        "https://ballotpedia.org/Brandy_Fluker-Reid",
         "https://ballotpedia.org/Brandy_Fluker_Oakley",
         "https://en.wikipedia.org/wiki/Brandy_Fluker_Oakley",
         "https://malegislature.gov/api/GeneralCourts/192/LegislativeMembers",
@@ -1540,6 +1543,7 @@
       "sources": [
         "https://ballotpedia.org/Hannah_Kane",
         "https://en.wikipedia.org/wiki/Hannah_Kane",
+        "https://justfacts.votesmart.org/candidate/biography/156164/hannah-kane",
         "https://malegislature.gov/api/GeneralCourts/192/LegislativeMembers",
         "https://malegislature.gov/api/GeneralCourts/192/LegislativeMembers/",
         "https://malegislature.gov/api/GeneralCourts/192/LegislativeMembers/HEK1",
@@ -1819,7 +1823,8 @@
         "https://malegislature.gov/api/GeneralCourts/193/LegislativeMembers/",
         "https://malegislature.gov/api/GeneralCourts/193/LegislativeMembers/J_L1",
         "https://malegislature.gov/Legislators/Profile/J_L1",
-        "https://www.linkedin.com/in/james-jay-livingstone-8586344"
+        "https://www.linkedin.com/in/james-jay-livingstone-8586344",
+        "https://www.linkedin.com/in/jay-livingstone-8586344"
       ]
     },
     {
@@ -4045,28 +4050,6 @@
       ]
     },
     {
-      "id": "ocd-person/49816a0c-b8e5-4586-859b-8a8f1ae9b6ab",
-      "name": "Rodney Elliott",
-      "state": "MA",
-      "chamber": "lower",
-      "district": "16th Middlesex",
-      "party": "Democratic",
-      "email": "rodney.elliott@mahouse.gov",
-      "links": [
-        "https://malegislature.gov/Legislators/Profile/RME1"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Rodney_Elliott",
-        "https://en.wikipedia.org/wiki/Rodney_Elliott",
-        "https://justfacts.votesmart.org/candidate/biography/77710/rodney-elliott",
-        "https://malegislature.gov/api/GeneralCourts/193/LegislativeMembers",
-        "https://malegislature.gov/api/GeneralCourts/193/LegislativeMembers/",
-        "https://malegislature.gov/api/GeneralCourts/193/LegislativeMembers/RME1",
-        "https://malegislature.gov/Legislators/Profile/RME1",
-        "https://www.linkedin.com/in/rodney-elliott-54858730"
-      ]
-    },
-    {
       "id": "ocd-person/e142d28d-e57a-4ff9-afa4-c3cd149f2114",
       "name": "Ron Mariano",
       "state": "MA",
@@ -4611,7 +4594,8 @@
         "https://malegislature.gov/api/GeneralCourts/193/LegislativeMembers/",
         "https://malegislature.gov/api/GeneralCourts/193/LegislativeMembers/TMS2",
         "https://malegislature.gov/Legislators/Profile/TMS2",
-        "https://www.linkedin.com/in/todd-smola-01aba36"
+        "https://www.linkedin.com/in/todd-smola-01aba36",
+        "https://www.linkedin.com/in/todd-smola-bbba277"
       ]
     },
     {

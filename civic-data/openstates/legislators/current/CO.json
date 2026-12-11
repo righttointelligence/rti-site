@@ -3,7 +3,7 @@
   "name": "Colorado",
   "sourceUrl": "https://data.openstates.org/people/current/co.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
   "count": 100,
   "upperCount": 35,
   "lowerCount": 65,
@@ -44,7 +44,10 @@
         "https://en.wikipedia.org/wiki/Alex_Valdez",
         "https://justfacts.votesmart.org/candidate/biography/181727/alex-valdez",
         "https://leg.colorado.gov/legislators",
-        "https://leg.colorado.gov/legislators/alex-valdez"
+        "https://leg.colorado.gov/legislators/alex-valdez",
+        "https://ncel.net/personnel/the-honorable-alex-valdez",
+        "https://www.cohousedems.com/team/alex-valdez",
+        "https://www.linkedin.com/in/alex-valdez-a2498b2aa"
       ]
     },
     {
@@ -63,6 +66,7 @@
         "https://en.wikipedia.org/wiki/Amy_Paschal",
         "https://justfacts.votesmart.org/candidate/biography/217141/amy-paschal",
         "https://leg.colorado.gov/legislators/amy-paschal",
+        "https://www.cohousedems.com/team/amy-paschal",
         "https://www.linkedin.com/in/amy-paschal"
       ]
     },
@@ -83,6 +87,7 @@
         "https://justfacts.votesmart.org/candidate/biography/196267/andrew-boesenecker",
         "https://leg.colorado.gov/legislators",
         "https://leg.colorado.gov/legislators/andrew-boesenecker",
+        "https://www.cohousedems.com/team/andrew-boesenecker",
         "https://www.linkedin.com/in/andrew-boesenecker-477657134"
       ]
     },
@@ -95,7 +100,8 @@
       "party": "Republican",
       "email": "anthony.hartsook.house@coleg.gov",
       "links": [
-        "https://leg.colorado.gov/legislators/anthony-hartsook"
+        "https://leg.colorado.gov/legislators/anthony-hartsook",
+        "https://www.coloradohouserepublicans.com/anthony-hartsook"
       ],
       "sources": [
         "https://anthonyhartsook.home.blog",
@@ -104,6 +110,9 @@
         "https://justfacts.votesmart.org/candidate/biography/204894/anthony-hartsook",
         "https://leg.colorado.gov/legislators",
         "https://leg.colorado.gov/legislators/anthony-hartsook",
+        "https://www.coloradohouserepublicans.com/anthony-hartsook",
+        "https://www.coloradohouserepublicans.com/anthony-hartsook#about",
+        "https://www.linkedin.com/in/anthony-hartsook",
         "https://www.linkedin.com/in/anthony-hartsook-a5a1ba3b"
       ]
     },
@@ -116,13 +125,16 @@
       "party": "Republican",
       "email": "ava.flanell.house@coleg.gov",
       "links": [
-        "https://leg.colorado.gov/legislators/ava-flanell"
+        "https://leg.colorado.gov/legislators/ava-flanell",
+        "https://www.coloradohouserepublicans.com/ava-flanell"
       ],
       "sources": [
         "https://ballotpedia.org/Ava_Flanell",
         "https://en.wikipedia.org/wiki/Ava_Flanell",
         "https://justfacts.votesmart.org/candidate/biography/228974/ava-flanell",
         "https://leg.colorado.gov/legislators/ava-flanell",
+        "https://www.coloradohouserepublicans.com/ava-flanell",
+        "https://www.coloradohouserepublicans.com/ava-flanell#about",
         "https://www.linkedin.com/in/avaflanell"
       ]
     },
@@ -162,7 +174,8 @@
         "https://en.wikipedia.org/wiki/Bob_Marshall_(Colorado_politician)",
         "https://justfacts.votesmart.org/candidate/biography/206203/robert-marshall",
         "https://leg.colorado.gov/legislators",
-        "https://leg.colorado.gov/legislators/bob-marshall"
+        "https://leg.colorado.gov/legislators/bob-marshall",
+        "https://www.cohousedems.com/team/bob-marshall"
       ]
     },
     {
@@ -199,6 +212,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Brianna_Titone",
+        "https://briannatitone.smugmug.com",
         "https://en.wikipedia.org/wiki/Brianna_Titone",
         "https://justfacts.votesmart.org/candidate/biography/181766/brianna-titone",
         "https://leg.colorado.gov/legislators",
@@ -331,13 +345,16 @@
       "party": "Republican",
       "email": "chris.richardson.house@coleg.gov",
       "links": [
-        "https://leg.colorado.gov/legislators/chris-richardson"
+        "https://leg.colorado.gov/legislators/chris-richardson",
+        "https://www.coloradohouserepublicans.com/chris-richardson"
       ],
       "sources": [
         "https://ballotpedia.org/Chris_Richardson_(Colorado)",
         "https://en.wikipedia.org/wiki/Chris_Richardson_(politician)",
         "https://justfacts.votesmart.org/candidate/biography/217179/chris-richardson",
         "https://leg.colorado.gov/legislators/chris-richardson",
+        "https://www.coloradohouserepublicans.com/chris-richardson",
+        "https://www.coloradohouserepublicans.com/chris-richardson#about",
         "https://www.linkedin.com/in/christopher-richardson-163a372"
       ]
     },
@@ -370,7 +387,8 @@
       "party": "Republican",
       "email": "dan.woog.house@coleg.gov",
       "links": [
-        "https://leg.colorado.gov/legislators/dan-woog"
+        "https://leg.colorado.gov/legislators/dan-woog",
+        "https://www.coloradohouserepublicans.com/dan-woog"
       ],
       "sources": [
         "https://ballotpedia.org/Dan_Woog",
@@ -378,6 +396,8 @@
         "https://justfacts.votesmart.org/candidate/biography/191765/dan-woog",
         "https://leg.colorado.gov/legislators",
         "https://leg.colorado.gov/legislators/dan-woog",
+        "https://www.coloradohouserepublicans.com/dan-woog",
+        "https://www.coloradohouserepublicans.com/dan-woog#about",
         "https://www.linkedin.com/in/dan-woog-9784b322"
       ]
     },
@@ -526,8 +546,7 @@
       "party": "Democratic",
       "email": "jacqueline.phillips.house@coleg.gov",
       "links": [
-        "https://leg.colorado.gov/legislators/jacque-phillips",
-        "https://leg.colorado.gov/legislators/jacqueline-phillips"
+        "https://leg.colorado.gov/legislators/jacque-phillips"
       ],
       "sources": [
         "https://ballotpedia.org/Jacque_Phillips",
@@ -548,14 +567,16 @@
       "party": "Democratic",
       "email": "james.coleman.senate@coleg.gov",
       "links": [
-        "https://leg.colorado.gov/legislators/james-coleman"
+        "https://leg.colorado.gov/legislators/james-coleman",
+        "https://www.senatedems.co/james-coleman"
       ],
       "sources": [
         "https://ballotpedia.org/James_Coleman_(Colorado)",
         "https://en.wikipedia.org/wiki/James_Coleman_(politician)",
         "https://leg.colorado.gov/legislators",
         "https://leg.colorado.gov/legislators/james-coleman",
-        "https://www.linkedin.com/in/james-coleman-54206612"
+        "https://www.linkedin.com/in/james-coleman-54206612",
+        "https://www.senatedems.co/james-coleman"
       ]
     },
     {
@@ -571,6 +592,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Jamie_Jackson_(Colorado)",
+        "https://en.wikipedia.org/wiki/Jamie_Jackson_(politician)",
         "https://leg.colorado.gov/legislators/jamie-jackson",
         "https://www.linkedin.com/in/jamie-jackson-denver"
       ]
@@ -584,7 +606,8 @@
       "party": "Democratic",
       "email": "janice.marchman.senate@coleg.gov",
       "links": [
-        "https://leg.colorado.gov/legislators/janice-marchman"
+        "https://leg.colorado.gov/legislators/janice-marchman",
+        "https://www.senatedems.co/janice-marchman"
       ],
       "sources": [
         "https://ballotpedia.org/Janice_Marchman",
@@ -592,7 +615,9 @@
         "https://justfacts.votesmart.org/candidate/biography/206115/janice-marchman",
         "https://leg.colorado.gov/legislators",
         "https://leg.colorado.gov/legislators/janice-marchman",
-        "https://www.linkedin.com/in/janice-marchman-a123a32b"
+        "https://www.linkedin.com/in/janice-marchman-a123a32b",
+        "https://www.linkedin.com/in/senatormarchmanteachesmath",
+        "https://www.senatedems.co/janice-marchman"
       ]
     },
     {
@@ -602,9 +627,10 @@
       "chamber": "upper",
       "district": "7",
       "party": "Republican",
-      "email": "janicerichsd7@gmail.com",
+      "email": "janice.rich.senate@coleg.gov",
       "links": [
-        "https://leg.colorado.gov/legislators/janice-rich"
+        "https://leg.colorado.gov/legislators/janice-rich",
+        "https://www.coloradosenaterepublicans.com/rich/"
       ],
       "sources": [
         "https://ballotpedia.org/Janice_Rich",
@@ -612,6 +638,7 @@
         "https://justfacts.votesmart.org/candidate/biography/181791/janice-rich",
         "https://leg.colorado.gov/legislators",
         "https://leg.colorado.gov/legislators/janice-rich",
+        "https://www.coloradosenaterepublicans.com/rich",
         "https://www.linkedin.com/in/janice-rich-12205032"
       ]
     },
@@ -647,9 +674,12 @@
       ],
       "sources": [
         "https://ballotpedia.org/Javier_Mabrey",
+        "https://en.wikipedia.org/wiki/Javier_Mabrey",
         "https://justfacts.votesmart.org/candidate/biography/206129/javier-mabrey",
         "https://leg.colorado.gov/legislators",
         "https://leg.colorado.gov/legislators/javier-mabrey",
+        "https://nhcsl.org/members/biography/rep_javier_mabrey",
+        "https://www.cohousedems.com/team/javier-mabrey",
         "https://www.linkedin.com/in/javier-mabrey-70571162"
       ]
     },
@@ -666,6 +696,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Jeff_Bridges",
+        "https://ballotpedia.org/Jeff_Bridges_(Colorado)",
         "https://en.wikipedia.org/wiki/Jeff_Bridges_(politician)",
         "https://justfacts.votesmart.org/candidate/biography/169966/jeff-bridges",
         "https://leg.colorado.gov/legislators",
@@ -710,6 +741,7 @@
         "https://justfacts.votesmart.org/candidate/biography/199555/jenny-willford",
         "https://leg.colorado.gov/legislators",
         "https://leg.colorado.gov/legislators/jenny-willford",
+        "https://www.linkedin.com/in/jenny-willford-b7389930a",
         "https://www.linkedin.com/in/jennyclaywillford"
       ]
     },
@@ -809,6 +841,7 @@
         "https://justfacts.votesmart.org/candidate/biography/181795/julie-mccluskie",
         "https://leg.colorado.gov/legislators",
         "https://leg.colorado.gov/legislators/julie-mccluskie",
+        "https://www.cohousedems.com/team/julie-mccluskie",
         "https://www.linkedin.com/in/juliemccluskie"
       ]
     },
@@ -826,8 +859,11 @@
       "sources": [
         "https://ballotpedia.org/Junie_Joseph",
         "https://en.wikipedia.org/wiki/Junie_Joseph",
+        "https://justfacts.votesmart.org/candidate/biography/199072/junie-joseph",
         "https://leg.colorado.gov/legislators",
         "https://leg.colorado.gov/legislators/junie-joseph",
+        "https://naahpusa.org/profile/junie-joseph",
+        "https://www.cohousedems.com/team/junie-joseph-",
         "https://www.linkedin.com/in/junie-j-27a44a75"
       ]
     },
@@ -945,6 +981,7 @@
         "https://justfacts.votesmart.org/candidate/biography/211356/kyle-brown",
         "https://leg.colorado.gov/legislators",
         "https://leg.colorado.gov/legislators/kyle-brown",
+        "https://www.cohousedems.com/team/kyle-brown",
         "https://www.linkedin.com/in/kyle-brown-0905677"
       ]
     },
@@ -998,14 +1035,16 @@
       "email": "larry.suckla.house@coleg.gov",
       "links": [
         "https://leg.colorado.gov/legislators/larry-don-suckla",
-        "https://leg.colorado.gov/legislators/larry-suckla"
+        "https://www.coloradohouserepublicans.com/larry-don-suckla"
       ],
       "sources": [
         "https://ballotpedia.org/Larry_Suckla",
         "https://en.wikipedia.org/wiki/Larry_Don_Suckla",
         "https://justfacts.votesmart.org/candidate/biography/149010/larry-suckla",
         "https://leg.colorado.gov/legislators/larry-don-suckla",
-        "https://leg.colorado.gov/legislators/larry-suckla"
+        "https://leg.colorado.gov/legislators/larry-suckla",
+        "https://www.coloradohouserepublicans.com/larry-don-suckla",
+        "https://www.coloradohouserepublicans.com/larry-don-suckla#about"
       ]
     },
     {
@@ -1043,6 +1082,7 @@
         "https://en.wikipedia.org/wiki/Lindsay_Gilchrist",
         "https://justfacts.votesmart.org/candidate/biography/217132/lindsay-gilchrist",
         "https://leg.colorado.gov/legislators/lindsay-gilchrist",
+        "https://www.cohousedems.com/team/lindsay-gilchrist",
         "https://www.gilchristandcompany.com/lindsay-gilchrist",
         "https://www.linkedin.com/in/lindsay-gilchrist-5a373214"
       ]
@@ -1076,7 +1116,8 @@
       "party": "Democratic",
       "email": "lisa.cutter.senate@coleg.gov",
       "links": [
-        "https://leg.colorado.gov/legislators/lisa-cutter"
+        "https://leg.colorado.gov/legislators/lisa-cutter",
+        "https://www.senatedems.co/lisa-cutter"
       ],
       "sources": [
         "https://ballotpedia.org/Lisa_Cutter",
@@ -1084,7 +1125,8 @@
         "https://justfacts.votesmart.org/candidate/biography/181764/lisa-cutter",
         "https://leg.colorado.gov/legislators",
         "https://leg.colorado.gov/legislators/lisa-cutter",
-        "https://www.linkedin.com/in/lisa-cutter-8525413"
+        "https://www.linkedin.com/in/lisa-cutter-8525413",
+        "https://www.senatedems.co/lisa-cutter"
       ]
     },
     {
@@ -1135,7 +1177,6 @@
       "party": "Democratic",
       "email": "lorena.garcia.house@coleg.gov",
       "links": [
-        "https://leg.colorado.gov/legislators/lorena-garc%C3%ADa",
         "https://leg.colorado.gov/legislators/lorena-garcia"
       ],
       "sources": [
@@ -1173,15 +1214,17 @@
       "chamber": "lower",
       "district": "65",
       "party": "Republican",
-      "email": "lori garciasander.house@coleg.gov",
+      "email": "lori.garciasander.house@coleg.gov",
       "links": [
-        "https://leg.colorado.gov/legislators/lori-garcia-sander"
+        "https://leg.colorado.gov/legislators/lori-garcia-sander",
+        "https://www.coloradohouserepublicans.com/lori-garcia-sander/"
       ],
       "sources": [
         "https://ballotpedia.org/Lori_Sander",
         "https://en.wikipedia.org/wiki/Lori_Garcia_Sander",
         "https://justfacts.votesmart.org/candidate/217188/lori-garcia-sander",
         "https://leg.colorado.gov/legislators/lori-garcia-sander",
+        "https://www.coloradohouserepublicans.com/lori-garcia-sander",
         "https://www.linkedin.com/in/lori-garcia-sander-bb2552325"
       ]
     },
@@ -1194,13 +1237,15 @@
       "party": "Republican",
       "email": "lynda.zamorawilson.senate@coleg.gov",
       "links": [
-        "https://leg.colorado.gov/legislators/lynda-zamora-wilson"
+        "https://leg.colorado.gov/legislators/lynda-zamora-wilson",
+        "https://www.coloradosenaterepublicans.com/zamorawilson/"
       ],
       "sources": [
         "https://ballotpedia.org/Lynda_Zamora_Wilson",
         "https://en.wikipedia.org/wiki/Lynda_Zamora_Wilson",
         "https://justfacts.votesmart.org/candidate/biography/206113/lynda-wilson",
         "https://leg.colorado.gov/legislators/lynda-zamora-wilson",
+        "https://www.coloradosenaterepublicans.com/zamorawilson",
         "https://www.linkedin.com/in/lyndazamora"
       ]
     },
@@ -1220,28 +1265,25 @@
         "https://en.wikipedia.org/wiki/Mandy_Lindsay",
         "https://justfacts.votesmart.org/candidate/biography/201403/mandy-lindsay",
         "https://leg.colorado.gov/legislators",
-        "https://leg.colorado.gov/legislators/mandy-lindsay"
+        "https://leg.colorado.gov/legislators/mandy-lindsay",
+        "https://www.cohousedems.com/team/mandy-lindsay"
       ]
     },
     {
-      "id": "ocd-person/ce4bd827-c1bc-4736-a580-f4f0215e727d",
-      "name": "Manny Rutinel",
+      "id": "ocd-person/135499ed-a471-4567-afcc-53c16112f0d6",
+      "name": "María González",
       "state": "CO",
       "chamber": "lower",
       "district": "32",
       "party": "Democratic",
-      "email": "manny.rutinel.house@coleg.gov",
+      "email": "maria.gonzalez.house@coleg.gov",
       "links": [
-        "https://leg.colorado.gov/legislators/manny-rutinel"
+        "https://leg.colorado.gov/legislators/maria-gonzalez"
       ],
       "sources": [
-        "https://ballotpedia.org/Manny_Rutinel",
-        "https://en.wikipedia.org/wiki/Manny_Rutinel",
-        "https://justfacts.votesmart.org/candidate/biography/212843/manny-rutinel",
-        "https://leg.colorado.gov/legislators",
-        "https://leg.colorado.gov/legislators/manny-rutinel",
-        "https://www.linkedin.com/in/mannyrutinel",
-        "https://www.mannyforcolorado.com/meetmanny"
+        "https://ballotpedia.org/Maria_Gonzalez_(Colorado)",
+        "https://leg.colorado.gov/legislators/maria-gonzalez",
+        "https://www.linkedin.com/in/realmariagonzalez"
       ]
     },
     {
@@ -1273,7 +1315,8 @@
       "party": "Democratic",
       "email": "marc.snyder.senate@coleg.gov",
       "links": [
-        "https://leg.colorado.gov/legislators/marc-snyder"
+        "https://leg.colorado.gov/legislators/marc-snyder",
+        "https://www.senatedems.co/marc-snyder"
       ],
       "sources": [
         "https://ballotpedia.org/Marc_Snyder",
@@ -1281,7 +1324,8 @@
         "https://justfacts.votesmart.org/candidate/biography/181752/marc-snyder",
         "https://leg.colorado.gov/legislators",
         "https://leg.colorado.gov/legislators/marc-snyder",
-        "https://www.linkedin.com/in/marc-snyder-5158716"
+        "https://www.linkedin.com/in/marc-snyder-5158716",
+        "https://www.senatedems.co/marc-snyder"
       ]
     },
     {
@@ -1313,14 +1357,17 @@
       "party": "Republican",
       "email": "mary.bradfield.house@coleg.gov",
       "links": [
-        "https://leg.colorado.gov/legislators/mary-bradfield"
+        "https://leg.colorado.gov/legislators/mary-bradfield",
+        "https://www.coloradohouserepublicans.com/mary-bradfield"
       ],
       "sources": [
         "https://ballotpedia.org/Mary_Bradfield",
         "https://en.wikipedia.org/wiki/Mary_Bradfield",
         "https://justfacts.votesmart.org/candidate/biography/191847/mary-bradfield",
         "https://leg.colorado.gov/legislators",
-        "https://leg.colorado.gov/legislators/mary-bradfield"
+        "https://leg.colorado.gov/legislators/mary-bradfield",
+        "https://www.coloradohouserepublicans.com/mary-bradfield",
+        "https://www.coloradohouserepublicans.com/mary-bradfield#about"
       ]
     },
     {
@@ -1415,8 +1462,10 @@
       "sources": [
         "https://ballotpedia.org/Meg_Froelich",
         "https://en.wikipedia.org/wiki/Meg_Froelich",
+        "https://j.futurefacts.votesmart.io/candidate/biography/169965/meg-froelich",
         "https://leg.colorado.gov/legislators",
         "https://leg.colorado.gov/legislators/meg-froelich",
+        "https://www.cohousedems.com/team/meg-froelich",
         "https://www.linkedin.com/in/meg-froelich-2b6a823"
       ]
     },
@@ -1437,6 +1486,7 @@
         "https://justfacts.votesmart.org/candidate/biography/206173/meghan-lukens",
         "https://leg.colorado.gov/legislators",
         "https://leg.colorado.gov/legislators/meghan-lukens",
+        "https://www.cohousedems.com/team/meghan-lukens",
         "https://www.linkedin.com/in/meghan-lukens-000a1513a"
       ]
     },
@@ -1453,6 +1503,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Michael_Carter_(Colorado)",
+        "https://en.wikipedia.org/wiki/Michael_Carter_(Colorado_politician)",
         "https://leg.colorado.gov/legislators/michael-carter",
         "https://www.linkedin.com/in/michael-carter-82a0196"
       ]
@@ -1546,13 +1597,16 @@
       "party": "Republican",
       "email": "rebecca.keltie.house@coleg.gov",
       "links": [
-        "https://leg.colorado.gov/legislators/rebecca-keltie"
+        "https://leg.colorado.gov/legislators/rebecca-keltie",
+        "https://www.coloradohouserepublicans.com/rebecca-keltie"
       ],
       "sources": [
         "https://ballotpedia.org/Rebecca_Keltie",
         "https://en.wikipedia.org/wiki/Rebecca_Keltie",
         "https://justfacts.votesmart.org/candidate/biography/195381/rebecca-keltie",
         "https://leg.colorado.gov/legislators/rebecca-keltie",
+        "https://www.coloradohouserepublicans.com/rebecca-keltie",
+        "https://www.coloradohouserepublicans.com/rebecca-keltie#about",
         "https://www.linkedin.com/in/rebecca-keltie-9155b63"
       ]
     },
@@ -1569,6 +1623,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Rebekah_Stewart",
+        "https://en.wikipedia.org/wiki/Rebekah_Stewart",
         "https://justfacts.votesmart.org/candidate/biography/211176/rebekah-stewart",
         "https://leg.colorado.gov/legislators/rebekah-stewart",
         "https://www.linkedin.com/in/rebekahforco",
@@ -1663,7 +1718,8 @@
       "party": "Republican",
       "email": "ron.weinberg.house@coleg.gov",
       "links": [
-        "https://leg.colorado.gov/legislators/ron-weinberg"
+        "https://leg.colorado.gov/legislators/ron-weinberg",
+        "https://www.coloradohouserepublicans.com/ron-weinberg"
       ],
       "sources": [
         "https://ballotpedia.org/Ron_Weinberg",
@@ -1671,6 +1727,8 @@
         "https://justfacts.votesmart.org/candidate/biography/211297/ron-weinberg",
         "https://leg.colorado.gov/legislators",
         "https://leg.colorado.gov/legislators/ron-weinberg",
+        "https://www.coloradohouserepublicans.com/ron-weinberg",
+        "https://www.coloradohouserepublicans.com/ron-weinberg#about",
         "https://www.linkedin.com/in/ron-weinberg-03129371"
       ]
     },
@@ -1743,13 +1801,17 @@
       "party": "Republican",
       "email": "scott.slaugh.house@coleg.gov",
       "links": [
-        "https://leg.colorado.gov/legislators/scott-slaugh"
+        "https://leg.colorado.gov/legislators/scott-slaugh",
+        "https://www.coloradohouserepublicans.com/scott-slaugh"
       ],
       "sources": [
         "https://ballotpedia.org/Scott_Slaugh",
         "https://en.wikipedia.org/wiki/Scott_Slaugh",
         "https://justfacts.votesmart.org/candidate/biography/229503/scott-slaugh",
         "https://leg.colorado.gov/legislators/scott-slaugh",
+        "https://weldcountygop.com/scott-slaugh-house-district-64",
+        "https://www.coloradohouserepublicans.com/scott-slaugh",
+        "https://www.coloradohouserepublicans.com/scott-slaugh#about",
         "https://www.linkedin.com/in/scott-slaugh-myfallriverhome"
       ]
     },
@@ -1769,6 +1831,7 @@
         "https://en.wikipedia.org/wiki/Sean_Camacho",
         "https://justfacts.votesmart.org/candidate/biography/206136/sean-camacho",
         "https://leg.colorado.gov/legislators/sean-camacho",
+        "https://www.cohousedems.com/team/sean-camacho",
         "https://www.linkedin.com/in/sean-camacho-86462063"
       ]
     },
@@ -1789,6 +1852,7 @@
         "https://justfacts.votesmart.org/candidate/biography/210740/sheila-lieder",
         "https://leg.colorado.gov/legislators",
         "https://leg.colorado.gov/legislators/sheila-lieder",
+        "https://www.cohousedems.com/team/sheila-lieder",
         "https://www.linkedin.com/in/sheilalieder"
       ]
     },
@@ -1829,6 +1893,7 @@
         "https://justfacts.votesmart.org/candidate/biography/189634/steven-woodrow",
         "https://leg.colorado.gov/legislators",
         "https://leg.colorado.gov/legislators/steven-woodrow",
+        "https://www.cohousedems.com/team/steven-woodrow",
         "https://www.linkedin.com/in/stevenlezell"
       ]
     },
@@ -1848,7 +1913,8 @@
         "https://en.wikipedia.org/wiki/Tammy_Story",
         "https://justfacts.votesmart.org/candidate/biography/169987/tammy-story",
         "https://leg.colorado.gov/legislators",
-        "https://leg.colorado.gov/legislators/tammy-story"
+        "https://leg.colorado.gov/legislators/tammy-story",
+        "https://www.cohousedems.com/team/tammy-story"
       ]
     },
     {

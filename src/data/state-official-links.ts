@@ -57,7 +57,7 @@ export const STATE_OFFICIAL_LINKS: Record<string, OfficialStateLinks> = {
   FL: {
     usaGovStatePage: "https://www.usa.gov/states/florida",
     stateGovernmentUrl: "https://www.myflorida.com/",
-    governorUrl: "https://flgov.com/eog/leadership/people/ron-desantis/contact",
+    governorUrl: "https://www.flgov.com/",
     attorneyGeneralUrl: "https://www.myfloridalegal.com/",
   },
   GA: {
@@ -87,7 +87,7 @@ export const STATE_OFFICIAL_LINKS: Record<string, OfficialStateLinks> = {
   IN: {
     usaGovStatePage: "https://www.usa.gov/states/indiana",
     stateGovernmentUrl: "https://www.in.gov/core/index.html",
-    governorUrl: "https://www.in.gov/gov/ask-mike/",
+    governorUrl: "https://www.in.gov/gov/contact-gov-braun/",
     attorneyGeneralUrl: "https://www.in.gov/attorneygeneral/",
   },
   IA: {
@@ -105,37 +105,37 @@ export const STATE_OFFICIAL_LINKS: Record<string, OfficialStateLinks> = {
   KY: {
     usaGovStatePage: "https://www.usa.gov/states/kentucky",
     stateGovernmentUrl: "https://www.kentucky.gov/Pages/home.aspx",
-    governorUrl: "https://governor.ky.gov/contact/contact-us",
+    governorUrl: "https://governor.ky.gov/services/constituent-services",
     attorneyGeneralUrl: "https://www.ag.ky.gov/Pages/default.aspx",
   },
   LA: {
     usaGovStatePage: "https://www.usa.gov/states/louisiana",
     stateGovernmentUrl: "https://www.louisiana.gov/",
-    governorUrl: "https://gov.louisiana.gov/page/contact",
+    governorUrl: "https://gov.louisiana.gov/contact-the-governors-office",
     attorneyGeneralUrl: "https://www.ag.state.la.us/",
   },
   ME: {
     usaGovStatePage: "https://www.usa.gov/states/maine",
     stateGovernmentUrl: "https://www.maine.gov/portal/index.html",
-    governorUrl: "https://www.maine.gov/governor/mills/contact",
+    governorUrl: "https://www.maine.gov/governor/",
     attorneyGeneralUrl: "https://www.maine.gov/ag/index.shtml",
   },
   MD: {
     usaGovStatePage: "https://www.usa.gov/states/maryland",
     stateGovernmentUrl: "https://www.maryland.gov/Pages/default.aspx",
     governorUrl: "https://md.accessgov.com/governor/Forms/Page/cs/contact-the-governor/1",
-    attorneyGeneralUrl: "https://www.marylandattorneygeneral.gov/",
+    attorneyGeneralUrl: "https://oag.maryland.gov/",
   },
   MA: {
     usaGovStatePage: "https://www.usa.gov/states/massachusetts",
     stateGovernmentUrl: "https://www.mass.gov/",
-    governorUrl: "https://www.mass.gov/forms/email-the-governors-office",
+    governorUrl: "https://www.mass.gov/info-details/email-the-governors-office",
     attorneyGeneralUrl: "https://www.mass.gov/orgs/office-of-the-attorney-general",
   },
   MI: {
     usaGovStatePage: "https://www.usa.gov/states/michigan",
     stateGovernmentUrl: "https://www.michigan.gov/som",
-    governorUrl: "https://www.michigan.gov/whitmer/contact",
+    governorUrl: "https://www.michigan.gov/governor",
     attorneyGeneralUrl: "https://www.michigan.gov/ag/",
   },
   MN: {
@@ -146,7 +146,7 @@ export const STATE_OFFICIAL_LINKS: Record<string, OfficialStateLinks> = {
   },
   MS: {
     usaGovStatePage: "https://www.usa.gov/states/mississippi",
-    stateGovernmentUrl: "https://www.ms.gov/",
+    stateGovernmentUrl: "https://www.mississippi.gov/",
     governorUrl: "https://governorreeves.ms.gov/",
     attorneyGeneralUrl: "https://attorneygenerallynnfitch.com/",
   },
@@ -207,7 +207,7 @@ export const STATE_OFFICIAL_LINKS: Record<string, OfficialStateLinks> = {
   ND: {
     usaGovStatePage: "https://www.usa.gov/states/north-dakota",
     stateGovernmentUrl: "https://www.nd.gov/",
-    governorUrl: "https://www.governor.nd.gov/contact",
+    governorUrl: "https://www.governor.nd.gov/contact-us",
     attorneyGeneralUrl: "https://attorneygeneral.nd.gov/",
   },
   OH: {
@@ -279,7 +279,7 @@ export const STATE_OFFICIAL_LINKS: Record<string, OfficialStateLinks> = {
   VA: {
     usaGovStatePage: "https://www.usa.gov/states/virginia",
     stateGovernmentUrl: "https://www.virginia.gov/",
-    governorUrl: "https://www.governor.virginia.gov/contact/",
+    governorUrl: "https://www.governor.virginia.gov/constituent-services/contact-the-governors-office/",
     attorneyGeneralUrl: "https://www.oag.state.va.us/",
   },
   WA: {
@@ -292,12 +292,12 @@ export const STATE_OFFICIAL_LINKS: Record<string, OfficialStateLinks> = {
     usaGovStatePage: "https://www.usa.gov/states/west-virginia",
     stateGovernmentUrl: "https://www.wv.gov/Pages/default.aspx",
     governorUrl: "https://wv.accessgov.com/governor/Forms/Page/submitcomment-governor/contact-governor/0",
-    attorneyGeneralUrl: "https://ago.wv.gov/Pages/default.aspx",
+    attorneyGeneralUrl: "https://ago.wv.gov/",
   },
   WI: {
     usaGovStatePage: "https://www.usa.gov/states/wisconsin",
     stateGovernmentUrl: "https://www.wisconsin.gov/Pages/Home.aspx",
-    governorUrl: "https://evers.wi.gov/Pages/connect.aspx",
+    governorUrl: "https://governor.wi.gov/",
     attorneyGeneralUrl: "https://www.doj.state.wi.us/",
   },
   WY: {

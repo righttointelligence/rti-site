@@ -3,7 +3,7 @@
   "name": "Wyoming",
   "sourceUrl": "https://data.openstates.org/people/current/wy.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
   "count": 93,
   "upperCount": 31,
   "lowerCount": 62,
@@ -175,6 +175,7 @@
         "https://www.wyoleg.gov/Legislators/2026/S/434",
         "https://wyoleg.gov/Legislators/2019/R/434",
         "https://wyoleg.gov/Legislators/2021/R/434",
+        "https://wyoleg.gov/Legislators/2025/S/434",
         "https://wyoleg.gov/LsoService/api/legislator/2021/S",
         "https://wyoleg.gov/LsoService/api/legislator/2023/S",
         "https://wyoleg.gov/LsoService/api/legislator/434"
@@ -1325,7 +1326,8 @@
         "https://justfacts.votesmart.org/candidate/218302/laura-taliaferro-pearson",
         "https://www.linkedin.com/in/laura-pearson-80352334",
         "https://wyoleg.gov/Legislators/2025/R/2138",
-        "https://wyoleg.gov/Legislators/2025/S/2138"
+        "https://wyoleg.gov/Legislators/2025/S/2138",
+        "https://wyoleg.gov/LsoService/api/legislator/2025/S"
       ]
     },
     {
@@ -1526,6 +1528,7 @@
         "https://ballotpedia.org/McKay_Erickson",
         "https://en.wikipedia.org/wiki/McKay_Erickson",
         "https://justfacts.votesmart.org/candidate/biography/218324/mckay-erickson",
+        "https://wyoleg.gov/Legislators/2025/H/2122",
         "https://wyoleg.gov/Legislators/2025/R/2122"
       ]
     },
@@ -1802,6 +1805,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Rob_Geringer",
+        "https://en.wikipedia.org/wiki/Rob_Geringer",
         "https://justfacts.votesmart.org/candidate/218339/rob-geringer",
         "https://www.linkedin.com/in/robgeringer",
         "https://wyoleg.gov/Legislators/2025/H/2142"
@@ -1850,6 +1854,7 @@
         "https://www.linkedin.com/in/scott-heiner-9a1a8420",
         "https://www.wyoleg.gov/Legislators/2023/H/2074",
         "https://wyoleg.gov/Legislators/2021/R/2074",
+        "https://wyoleg.gov/Legislators/2025/H/2074",
         "https://wyoleg.gov/LsoService/api/legislator/2021/H",
         "https://wyoleg.gov/LsoService/api/legislator/2023/H",
         "https://wyoleg.gov/LsoService/api/legislator/2074"
@@ -1991,6 +1996,7 @@
         "https://en.wikipedia.org/wiki/Taft_Love",
         "https://justfacts.votesmart.org/candidate/218298/taft-love",
         "https://www.linkedin.com/in/taft-love-231148101",
+        "https://wyoleg.gov/Legislators/2025/S/2145",
         "https://wyoleg.gov/Legislators/2026/R/2145"
       ]
     },

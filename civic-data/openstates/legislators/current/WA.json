@@ -3,7 +3,7 @@
   "name": "Washington",
   "sourceUrl": "https://data.openstates.org/people/current/wa.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
   "count": 147,
   "upperCount": 49,
   "lowerCount": 98,
@@ -110,7 +110,6 @@
       "links": [
         "https://AlexYbarra.houserepublicans.wa.gov/",
         "https://alexybarra.houserepublicans.wa.gov/",
-        "https://houserepublicans.wa.gov/Alex-Ybarra/",
         "https://leg.wa.gov/legislators/member/alex-ybarra",
         "https://www.leg.wa.gov/house/representatives/Pages/default.aspx"
       ],
@@ -1085,7 +1084,6 @@
         "https://drewmacewen.src.wastateleg.org/",
         "https://houserepublicans.wa.gov/Drew-MacEwen/",
         "https://leg.wa.gov/legislators/member/drew-macewen",
-        "https://src.wastateleg.org/drew-macewen/",
         "https://www.leg.wa.gov/house/representatives/Pages/default.aspx"
       ],
       "sources": [
@@ -1188,8 +1186,6 @@
       "party": "Democratic",
       "email": "emily.alvarado@leg.wa.gov",
       "links": [
-        "https://housedemocrats.wa.gov/Alvarado/",
-        "https://housedemocrats.wa.gov/alvarado/",
         "https://leg.wa.gov/legislators/member/emily-alvarado",
         "https://senatedemocrats.wa.gov/alvarado/"
       ],
@@ -1417,8 +1413,6 @@
       "party": "Democratic",
       "email": "javier.valdez@leg.wa.gov",
       "links": [
-        "https://housedemocrats.wa.gov/legislators/Javier-Valdez/",
-        "https://housedemocrats.wa.gov/Valdez/",
         "https://leg.wa.gov/legislators/member/javier-valdez",
         "https://sdc.wastateleg.org/Valdez/",
         "https://senatedemocrats.wa.gov/valdez/",
@@ -1582,8 +1576,6 @@
       "party": "Democratic",
       "email": "jessica.bateman@leg.wa.gov",
       "links": [
-        "https://housedemocrats.wa.gov/Bateman/",
-        "https://housedemocrats.wa.gov/bateman/",
         "https://leg.wa.gov/legislators/member/17117",
         "https://leg.wa.gov/legislators/member/jessica-bateman",
         "https://senatedemocrats.wa.gov/bateman/",
@@ -1822,8 +1814,6 @@
       "party": "Democratic",
       "email": "john.lovick@leg.wa.gov",
       "links": [
-        "https://housedemocrats.wa.gov/legislators/John-Lovick/",
-        "https://housedemocrats.wa.gov/Lovick/",
         "https://leg.wa.gov/legislators/member/john-lovick",
         "https://sdc.wastateleg.org/Lovick/",
         "https://senatedemocrats.wa.gov/lovick/",
@@ -2385,9 +2375,6 @@
       "party": "Democratic",
       "email": "marcus.riccelli@leg.wa.gov",
       "links": [
-        "https://housedemocrats.wa.gov/legislators/Marcus-Riccelli/",
-        "https://housedemocrats.wa.gov/Riccelli/",
-        "https://housedemocrats.wa.gov/riccelli/",
         "https://leg.wa.gov/legislators/member/marcus-riccelli",
         "https://senatedemocrats.wa.gov/riccelli/",
         "https://www.leg.wa.gov/house/representatives/Pages/default.aspx"
@@ -2740,9 +2727,6 @@
       "party": "Democratic",
       "email": "mike.chapman@leg.wa.gov",
       "links": [
-        "https://housedemocrats.wa.gov/Chapman/",
-        "https://housedemocrats.wa.gov/chapman/",
-        "https://housedemocrats.wa.gov/legislators/Mike-Chapman/",
         "https://leg.wa.gov/legislators/member/mike-chapman",
         "https://senatedemocrats.wa.gov/chapman/",
         "https://www.leg.wa.gov/house/representatives/Pages/default.aspx"
@@ -2952,8 +2936,6 @@
       "party": "Democratic",
       "email": "noel.frame@leg.wa.gov",
       "links": [
-        "https://housedemocrats.wa.gov/Frame/",
-        "https://housedemocrats.wa.gov/legislators/Noel-Frame/",
         "https://leg.wa.gov/legislators/member/noel-frame",
         "https://sdc.wastateleg.org/Frame/",
         "https://senatedemocrats.wa.gov/frame/",
@@ -3271,8 +3253,6 @@
       "party": "Democratic",
       "email": "sharon.shewmake@leg.wa.gov",
       "links": [
-        "https://housedemocrats.wa.gov/legislators/Sharon-Shewmake/",
-        "https://housedemocrats.wa.gov/Shewmake/",
         "https://leg.wa.gov/legislators/member/sharon-shewmake",
         "https://sdc.wastateleg.org/Shewmake/",
         "https://senatedemocrats.wa.gov/shewmake/",
@@ -3697,9 +3677,6 @@
       "party": "Democratic",
       "email": "tina.orwall@leg.wa.gov",
       "links": [
-        "https://housedemocrats.wa.gov/legislators/Tina-Orwall/",
-        "https://housedemocrats.wa.gov/Orwall/",
-        "https://housedemocrats.wa.gov/orwall/",
         "https://leg.wa.gov/legislators/member/tina-orwall",
         "https://senatedemocrats.wa.gov/orwall/",
         "https://www.leg.wa.gov/house/representatives/Pages/default.aspx"
@@ -3806,9 +3783,6 @@
       "party": "Democratic",
       "email": "vandana.slatter@leg.wa.gov",
       "links": [
-        "https://housedemocrats.wa.gov/legislators/Vandana-Slatter/",
-        "https://housedemocrats.wa.gov/Slatter/",
-        "https://housedemocrats.wa.gov/slatter/",
         "https://leg.wa.gov/legislators/member/vandana-slatter",
         "https://senatedemocrats.wa.gov/slatter/",
         "https://www.leg.wa.gov/house/representatives/Pages/default.aspx"
@@ -3836,7 +3810,6 @@
       "party": "Democratic",
       "email": "victoria.hunt@leg.wa.gov",
       "links": [
-        "https://housedemocrats.wa.gov/hunt/",
         "https://leg.wa.gov/legislators/member/victoria-hunt",
         "https://senatedemocrats.wa.gov/hunt/"
       ],

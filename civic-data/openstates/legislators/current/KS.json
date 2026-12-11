@@ -3,7 +3,7 @@
   "name": "Kansas",
   "sourceUrl": "https://data.openstates.org/people/current/ks.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
   "count": 165,
   "upperCount": 40,
   "lowerCount": 125,
@@ -39,10 +39,7 @@
       "email": "adam.smith@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_smith_adam_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_smith_adam_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_smith_adam_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_smith_adam_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_smith_adam_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_smith_adam_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Adam_Smith_(Kansas)",
@@ -67,10 +64,7 @@
       "email": "adam.thomas@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_thomas_adam_1/",
-        "https://www.kslegislature.gov/senators/sen_thomas_adam_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_thomas_adam_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_thomas_adam_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_thomas_adam_1/"
+        "https://www.kslegislature.gov/senators/sen_thomas_adam_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Adam_Thomas",
@@ -94,8 +88,7 @@
       "email": "adam.turk@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_turk_adam_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_turk_adam_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_turk_adam_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_turk_adam_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Adam_Turk",
@@ -183,8 +176,7 @@
       "email": "angela.martinez@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_martinez_angela_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_martinez_angela_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_martinez_angela_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_martinez_angela_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Angela_Martinez",
@@ -208,8 +200,7 @@
       "email": "angela.stiens@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_stiens_angela_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_stiens_angela_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_stiens_angela_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_stiens_angela_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Angela_Stiens",
@@ -231,9 +222,7 @@
       "email": "avery.anderson@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_anderson_avery_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_anderson_avery_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_anderson_avery_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_anderson_avery_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_anderson_avery_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Avery_Anderson_(Kansas)",
@@ -257,10 +246,7 @@
       "email": "barbara.ballard@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_ballard_barbara_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_ballard_barbara_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_ballard_barbara_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_ballard_barbara_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_ballard_barbara_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_ballard_barbara_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Barbara_Ballard",
@@ -285,10 +271,7 @@
       "email": "barb.wasinger@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_wasinger_barbara_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_wasinger_barbara_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_wasinger_barbara_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_wasinger_barbara_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_wasinger_barbara_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_wasinger_barbara_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Barbara_Wasinger",
@@ -313,9 +296,7 @@
       "email": "beverly.gossage@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_gossage_beverly_1/",
-        "https://www.kslegislature.gov/senators/sen_gossage_beverly_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/sen_gossage_beverly_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/sen_gossage_beverly_1/"
+        "https://www.kslegislature.gov/senators/sen_gossage_beverly_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Beverly_Gossage",
@@ -340,9 +321,7 @@
       "email": "william.clifford@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_clifford_william_1/",
-        "https://www.kslegislature.gov/senators/sen_clifford_william_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_clifford_bill_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_clifford_bill_1/"
+        "https://www.kslegislature.gov/senators/sen_clifford_william_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Bill_Clifford",
@@ -367,10 +346,7 @@
       "email": "bill.rhiley@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_rhiley_bill_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_rhiley_bill_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_rhiley_bill_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_rhiley_bill_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_rhiley_bill_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_rhiley_bill_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Bill_Rhiley",
@@ -395,10 +371,7 @@
       "email": "bill.sutton@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_sutton_william_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_sutton_william_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_sutton_william_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_sutton_william_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_sutton_william_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_sutton_william_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Bill_Sutton",
@@ -423,10 +396,7 @@
       "email": "blake.carpenter@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_carpenter_blake_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_carpenter_blake_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_carpenter_blake_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_carpenter_blake_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_carpenter_blake_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_carpenter_blake_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Blake_Carpenter",
@@ -452,8 +422,7 @@
       "email": "bob.lewis@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_lewis_bob_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_lewis_bob_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_lewis_bob_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_lewis_bob_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Bob_Lewis_(Kansas)",
@@ -522,8 +491,7 @@
       "email": "brandon.woodard@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_woodard_brandon_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_woodard_brandon_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_woodard_brandon_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_woodard_brandon_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Brandon_Woodard",
@@ -549,10 +517,7 @@
       "email": "brenda.dietrich@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_dietrich_brenda_1/",
-        "https://www.kslegislature.gov/senators/sen_dietrich_brenda_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_dietrich_brenda_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/sen_dietrich_brenda_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/sen_dietrich_brenda_1/"
+        "https://www.kslegislature.gov/senators/sen_dietrich_brenda_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Brenda_Dietrich",
@@ -578,9 +543,7 @@
       "email": "brett.fairchild@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_fairchild_brett_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_fairchild_brett_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_fairchild_brett_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_fairchild_brett_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_fairchild_brett_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Brett_Fairchild",
@@ -604,9 +567,7 @@
       "email": "brian.bergkamp@house.ks.gov",
       "links": [
         "https://kslegislature.gov/li/b2025_26/members/rep_bergkamp_brian_1/",
-        "https://www.kslegislature.gov/legislators/rep_bergkamp_brian_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_bergkamp_brian_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_bergkamp_brian_1/"
+        "https://www.kslegislature.gov/legislators/rep_bergkamp_brian_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Brian_Bergkamp",
@@ -654,9 +615,7 @@
       "email": "carl.turner@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_turner_carl_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_turner_carl_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_turner_carl_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_turner_carl_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_turner_carl_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Carl_Turner",
@@ -702,10 +661,7 @@
       "email": "caryn.tyson@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_tyson_caryn_1/",
-        "https://www.kslegislature.gov/senators/sen_tyson_caryn_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/sen_tyson_caryn_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/sen_tyson_caryn_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/sen_tyson_caryn_1/"
+        "https://www.kslegislature.gov/senators/sen_tyson_caryn_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Caryn_Tyson",
@@ -728,9 +684,7 @@
       "email": "chuck.smith@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_smith_charles_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_smith_charles_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_smith_charles_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_smith_charles_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_smith_charles_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Chuck_Smith_(Kansas)",
@@ -755,9 +709,7 @@
       "links": [
         "https://www.kslegislature.gov/b2025_26/legislators/rep_esau_charlotte_1/",
         "https://www.kslegislature.gov/legislators/rep_esau_charlotte_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_esau_charlotte_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_esau_charlotte_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_esau_charlotte_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_esau_charlotte_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Charlotte_Esau",
@@ -780,8 +732,7 @@
       "email": "chase.blasi@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_blasi_chase_1/",
-        "https://www.kslegislature.gov/senators/sen_blasi_chase_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/sen_blasi_chase_1/"
+        "https://www.kslegislature.gov/senators/sen_blasi_chase_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Chase_Blasi",
@@ -826,10 +777,7 @@
       "email": "chris.croft@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_croft_chris_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_croft_chris_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_croft_chris_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_croft_chris_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_croft_chris_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_croft_chris_1/"
       ],
       "sources": [
         "https://alec.org/person/rep-christopher-croft",
@@ -856,10 +804,7 @@
       "email": "cindy.holscher@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_holscher_cindy_1/",
-        "https://www.kslegislature.gov/senators/sen_holscher_cindy_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_holscher_cindy_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/sen_holscher_cindy_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/sen_holscher_cindy_1/"
+        "https://www.kslegislature.gov/senators/sen_holscher_cindy_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Cindy_Holscher",
@@ -883,10 +828,7 @@
       "email": "cindy.neighbor@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_neighbor_cindy_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_neighbor_cindy_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_neighbor_cindy_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_neighbor_cindy_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_neighbor_cindy_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_neighbor_cindy_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Cindy_Neighbor",
@@ -912,9 +854,7 @@
       "email": "clarke.sanders@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_sanders_clarke_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_sanders_clarke_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_sanders_clarke_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_sanders_clarke_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_sanders_clarke_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Clarke_Sanders",
@@ -976,9 +916,7 @@
       "email": "cyndi.howerton@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_howerton_cyndi_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_howerton_cyndi_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_howerton_cyndi_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_howerton_cyndi_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_howerton_cyndi_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Cyndi_Howerton",
@@ -1025,8 +963,7 @@
       "email": "dan.goddard@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_goddard_dan_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_goddard_dan_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_goddard_dan_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_goddard_dan_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Dan_Goddard",
@@ -1050,9 +987,7 @@
       "email": "dan.osman@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_osman_dan_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_osman_dan_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_osman_dan_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_osman_dan_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_osman_dan_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Dan_Osman",
@@ -1078,10 +1013,7 @@
       "email": "dan.hawkins@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_hawkins_daniel_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_hawkins_daniel_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_hawkins_daniel_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_hawkins_daniel_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_hawkins_daniel_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_hawkins_daniel_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Daniel_Hawkins_(Kansas)",
@@ -1106,8 +1038,7 @@
       "email": "david.buehler@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_buehler_david_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_buehler_david_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_buehler_david_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_buehler_david_1/"
       ],
       "sources": [
         "https://ballotpedia.org/David_Buehler",
@@ -1132,10 +1063,7 @@
       "email": "david.haley@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_haley_david_1/",
-        "https://www.kslegislature.gov/senators/sen_haley_david_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/sen_haley_david_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/sen_haley_david_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/sen_haley_david_1/"
+        "https://www.kslegislature.gov/senators/sen_haley_david_1/"
       ],
       "sources": [
         "https://ballotpedia.org/David_Haley",
@@ -1181,10 +1109,7 @@
       "email": "dinah.sykes@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_sykes_dinah_1/",
-        "https://www.kslegislature.gov/senators/sen_sykes_dinah_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/sen_sykes_dinah_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/sen_sykes_dinah_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/sen_sykes_dinah_1/"
+        "https://www.kslegislature.gov/senators/sen_sykes_dinah_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Dinah_Sykes",
@@ -1208,10 +1133,7 @@
       "email": "doug.blex@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_blex_doug_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_blex_doug_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_blex_doug_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_blex_doug_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_blex_doug_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_blex_doug_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Doug_Blex",
@@ -1258,8 +1180,7 @@
       "email": "duane.droge@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_droge_duane_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_droge_duane_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_droge_duane_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_droge_duane_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Duane_Droge",
@@ -1284,10 +1205,7 @@
       "email": "elaine.bowers@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_bowers_elaine_1/",
-        "https://www.kslegislature.gov/senators/sen_bowers_elaine_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/sen_bowers_elaine_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/sen_bowers_elaine_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/sen_bowers_elaine_1/"
+        "https://www.kslegislature.gov/senators/sen_bowers_elaine_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Elaine_Bowers",
@@ -1312,10 +1230,7 @@
       "email": "emil.bergquist@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_bergquist_emil_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_bergquist_emil_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_bergquist_emil_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_bergquist_emil_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_bergquist_emil_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_bergquist_emil_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Emil_Bergquist",
@@ -1340,9 +1255,7 @@
       "email": "ethan.corson@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_corson_ethan_1/",
-        "https://www.kslegislature.gov/senators/sen_corson_ethan_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/sen_corson_ethan_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/sen_corson_ethan_1/"
+        "https://www.kslegislature.gov/senators/sen_corson_ethan_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Ethan_Corson",
@@ -1367,8 +1280,7 @@
       "email": "ford.carr@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_carr_ford_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_carr_ford_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_carr_ford_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_carr_ford_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Ford_Carr",
@@ -1392,10 +1304,7 @@
       "email": "francis.awerkamp@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_awerkamp_francis_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_awerkamp_francis_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_awerkamp_francis_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_awerkamp_francis_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_awerkamp_francis_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_awerkamp_francis_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Francis_Awerkamp",
@@ -1419,8 +1328,7 @@
       "email": "fred.gardner@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_gardner_fred_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_gardner_fred_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_gardner_fred_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_gardner_fred_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Fred_Gardner",
@@ -1443,8 +1351,7 @@
       "email": "gary.white@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_white_gary_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_white_gary_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_white_gary_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_white_gary_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Gary_White",
@@ -1489,9 +1396,7 @@
       "email": "heather.meyer@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_meyer_heather_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_meyer_heather_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_meyer_heather_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_meyer_heather_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_meyer_heather_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Heather_Meyer",
@@ -1516,10 +1421,7 @@
       "email": "henry.helgerson@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_helgerson_henry_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_helgerson_henry_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_helgerson_henry_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_helgerson_henry_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_helgerson_henry_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_helgerson_henry_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Henry_Helgerson",
@@ -1542,10 +1444,7 @@
       "email": "jarrod.ousley@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_ousley_jarrod_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_ousley_jarrod_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_ousley_jarrod_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_ousley_jarrod_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_ousley_jarrod_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_ousley_jarrod_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Jarrod_Ousley",
@@ -1568,8 +1467,7 @@
       "email": "jason.goetz@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_goetz_jason_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_goetz_jason_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_goetz_jason_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_goetz_jason_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Jason_Goetz",
@@ -1615,10 +1513,7 @@
       "email": "jerry.stogsdill@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_stogsdill_jerry_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_stogsdill_jerry_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_stogsdill_jerry_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_stogsdill_jerry_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_stogsdill_jerry_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_stogsdill_jerry_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Jerry_Stogsdill",
@@ -1643,9 +1538,7 @@
       "email": "jesse.borjon@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_borjon_jesse_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_borjon_jesse_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_borjon_jesse_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_borjon_jesse_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_borjon_jesse_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Jesse_Borjon",
@@ -1692,9 +1585,7 @@
       "email": "jim.minnix@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_minnix_jim_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_minnix_jim_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_minnix_jim_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_minnix_jim_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_minnix_jim_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Jim_Minnix",
@@ -1719,9 +1610,7 @@
       "email": "joella.hoye@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_hoye_jo_ella_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_hoye_jo_ella_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_hoye_jo_ella_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_hoye_jo_ella_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_hoye_jo_ella_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Jo_Ella_Hoye",
@@ -1766,10 +1655,7 @@
       "email": "joe.seiwert@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_seiwert_joe_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_seiwert_joe_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_seiwert_joe_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_seiwert_joe_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_seiwert_joe_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_seiwert_joe_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Joe_Seiwert",
@@ -1794,10 +1680,7 @@
       "email": "john.alcala@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_alcala_john_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_alcala_john_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_alcala_john_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_alcala_john_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_alcala_john_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_alcala_john_1/"
       ],
       "sources": [
         "https://ballotpedia.org/John_Alcala",
@@ -1821,10 +1704,7 @@
       "email": "john.carmichael@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_carmichael_john_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_carmichael_john_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_carmichael_john_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_carmichael_john_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_carmichael_john_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_carmichael_john_1/"
       ],
       "sources": [
         "https://ballotpedia.org/John_Carmichael_(Kansas)",
@@ -1849,10 +1729,7 @@
       "email": "kc.ohaebosim@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_ohaebosim_kc_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_ohaebosim_kc_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_ohaebosim_kc_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_ohaebosim_kc_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_ohaebosim_kc_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_ohaebosim_kc_1/"
       ],
       "sources": [
         "https://ballotpedia.org/KC_Ohaebosim",
@@ -1877,10 +1754,7 @@
       "email": "kellie.warren@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_warren_kellie_1/",
-        "https://www.kslegislature.gov/senators/sen_warren_kellie_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_warren_kellie_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/sen_warren_kellie_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/sen_warren_kellie_1/"
+        "https://www.kslegislature.gov/senators/sen_warren_kellie_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Kellie_Warren",
@@ -1905,10 +1779,7 @@
       "email": "ken.corbet@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_corbet_ken_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_corbet_ken_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_corbet_ken_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_corbet_ken_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_corbet_ken_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_corbet_ken_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Ken_Corbet",
@@ -1932,10 +1803,7 @@
       "email": "ken.rahjes@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_rahjes_ken_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_rahjes_ken_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_rahjes_ken_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_rahjes_ken_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_rahjes_ken_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_rahjes_ken_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Ken_Rahjes",
@@ -1960,10 +1828,7 @@
       "email": "ken.collins@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_collins_kenneth_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_collins_kenneth_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_collins_kenneth_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_collins_kenneth_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_collins_kenneth_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_collins_kenneth_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Kenneth_Collins_(Kansas)",
@@ -1989,8 +1854,7 @@
       "email": "kenny.titus@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_titus_kenny_1/",
-        "https://www.kslegislature.gov/senators/sen_titus_kenny_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_titus_kenny_1/"
+        "https://www.kslegislature.gov/senators/sen_titus_kenny_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Kenny_Titus",
@@ -2035,8 +1899,7 @@
       "email": "kirk.haskins@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_haskins_kirk_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_haskins_kirk_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_haskins_kirk_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_haskins_kirk_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Kirk_Haskins",
@@ -2062,10 +1925,7 @@
       "email": "kristey.williams@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_williams_kristey_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_williams_kristey_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_williams_kristey_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_williams_kristey_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_williams_kristey_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_williams_kristey_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Kristey_Williams",
@@ -2092,10 +1952,7 @@
       "email": "kyle.hoffman@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_hoffman_kyle_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_hoffman_kyle_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_hoffman_kyle_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_hoffman_kyle_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_hoffman_kyle_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_hoffman_kyle_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Kyle_Hoffman",
@@ -2119,8 +1976,7 @@
       "email": "kyle.mcnorton@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_mcnorton_kyle_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_mcnorton_kyle_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_mcnorton_kyle_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_mcnorton_kyle_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Kyle_McNorton",
@@ -2167,9 +2023,7 @@
       "email": "lance.neelly@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_neelly_lance_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_neelly_lance_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_neelly_lance_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_neelly_lance_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_neelly_lance_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Lance_Neelly",
@@ -2192,10 +2046,7 @@
       "email": "larry.alley@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_alley_larry_1/",
-        "https://www.kslegislature.gov/senators/sen_alley_larry_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/sen_alley_larry_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/sen_alley_larry_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/sen_alley_larry_1/"
+        "https://www.kslegislature.gov/senators/sen_alley_larry_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Larry_Alley",
@@ -2222,7 +2073,6 @@
       "links": [
         "https://www.kslegislature.gov/legislators/rep_williams_laura_1/",
         "https://www.kslegislature.gov/li/b2025_26/members/rep_williams_laura_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_williams_laura_1/",
         "https://www.laurawilliamsforkansas.com/"
       ],
       "sources": [
@@ -2269,8 +2119,7 @@
       "email": "leah.howell@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_howell_leah_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_howell_leah_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_howell_leah_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_howell_leah_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Leah_Howell",
@@ -2295,10 +2144,7 @@
       "links": [
         "https://kslegislature.gov/li/b2025_26/members/rep_delperdang_leo_1/",
         "https://www.kslegislature.gov/legislators/rep_delperdang_leo_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_delperdang_leo_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_delperdang_leo_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_delperdang_leo_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_delperdang_leo_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_delperdang_leo_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Leo_Delperdang",
@@ -2324,8 +2170,7 @@
       "email": "lewis.bloom@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_bloom_lewis_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_bloom_lewis_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_bloom_lewis_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_bloom_lewis_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Lewis_Bloom",
@@ -2349,9 +2194,7 @@
       "email": "linda.featherston@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_featherston_linda_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_featherston_linda_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_featherston_linda_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_featherston_linda_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_featherston_linda_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Linda_Featherston",
@@ -2376,9 +2219,7 @@
       "email": "lindsay.vaughn@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_vaughn_lindsay_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_vaughn_lindsay_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_vaughn_lindsay_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_vaughn_lindsay_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_vaughn_lindsay_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Lindsay_Vaughn",
@@ -2402,9 +2243,7 @@
       "email": "lisa.moser@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_moser_lisa_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_moser_lisa_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_moser_lisa_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_moser_lisa_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_moser_lisa_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Lisa_Moser_(Kansas)",
@@ -2448,10 +2287,7 @@
       "email": "louis.ruiz@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_ruiz_louis_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_ruiz_louis_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_ruiz_louis_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_ruiz_louis_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_ruiz_louis_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_ruiz_louis_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Louis_Ruiz",
@@ -2476,8 +2312,7 @@
       "email": "lynn.melton@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_melton_lynn_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_melton_lynn_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_melton_lynn_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_melton_lynn_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Lynn_Melton",
@@ -2502,10 +2337,7 @@
       "email": "marci.francisco@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_francisco_marci_1/",
-        "https://www.kslegislature.gov/senators/sen_francisco_marci_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/sen_francisco_marci_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/sen_francisco_marci_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/sen_francisco_marci_1/"
+        "https://www.kslegislature.gov/senators/sen_francisco_marci_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Marci_Francisco",
@@ -2529,9 +2361,7 @@
       "email": "mari-lynn.poskin@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_poskin_mari_lynn_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_poskin_mari_lynn_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_poskin_mari_lynn_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_poskin_mari_lynn_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_poskin_mari_lynn_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Mari-Lynn_Poskin",
@@ -2556,10 +2386,7 @@
       "email": "mark.schreiber@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_schreiber_mark_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_schreiber_mark_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_schreiber_mark_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_schreiber_mark_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_schreiber_mark_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_schreiber_mark_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Mark_Schreiber_(Kansas)",
@@ -2587,8 +2414,6 @@
       "links": [
         "https://www.kslegislature.gov/legislators/rep_long_martin_1/",
         "https://www.kslegislature.gov/li/b2025_26/members/rep_long_martin_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_long_martin_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_long_martin_1/",
         "https://www.kslegislature.org/li_2022/b2021_22/members/rep_long_martin_1/"
       ],
       "sources": [
@@ -2634,8 +2459,7 @@
       "email": "melissa.oropeza@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_oropeza_melissa_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_oropeza_melissa_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_oropeza_melissa_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_oropeza_melissa_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Melissa_Oropeza",
@@ -2658,9 +2482,7 @@
       "email": "michael.fagg@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_fagg_michael_1/",
-        "https://www.kslegislature.gov/senators/sen_fagg_michael_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/sen_fagg_michael_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/sen_fagg_michael_1/"
+        "https://www.kslegislature.gov/senators/sen_fagg_michael_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Michael_Fagg",
@@ -2685,9 +2507,7 @@
       "email": "michael.murphy@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_murphy_michael_1/",
-        "https://www.kslegislature.gov/senators/sen_murphy_michael_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_murphy_michael_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_murphy_michael_1/"
+        "https://www.kslegislature.gov/senators/sen_murphy_michael_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Michael_Murphy_(Kansas)",
@@ -2711,10 +2531,7 @@
       "email": "mike.amyx@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_amyx_mike_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_amyx_mike_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_amyx_mike_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_amyx_mike_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_amyx_mike_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_amyx_mike_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Mike_Amyx",
@@ -2779,10 +2596,7 @@
       "email": "mike.petersen@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_petersen_mike_1/",
-        "https://www.kslegislature.gov/senators/sen_petersen_mike_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/sen_petersen_mike_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/sen_petersen_mike_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/sen_petersen_mike_1/"
+        "https://www.kslegislature.gov/senators/sen_petersen_mike_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Mike_Petersen_(Kansas)",
@@ -2825,10 +2639,7 @@
       "email": "mike.thompson@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_thompson_mike_1/",
-        "https://www.kslegislature.gov/senators/sen_thompson_mike_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/sen_thompson_mike_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/sen_thompson_mike_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/sen_thompson_mike_1/"
+        "https://www.kslegislature.gov/senators/sen_thompson_mike_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Mike_Thompson_(Kansas_state_senator)",
@@ -2852,8 +2663,7 @@
       "email": "nate.butler@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_butler_nathan_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_butler_nathan_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_butler_nathan_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_butler_nathan_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Nathan_Butler",
@@ -2877,10 +2687,7 @@
       "email": "nick.hoheisel@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_hoheisel_nick_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_hoheisel_nick_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_hoheisel_nick_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_hoheisel_nick_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_hoheisel_nick_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_hoheisel_nick_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Nick_Hoheisel",
@@ -2905,8 +2712,7 @@
       "email": "nikki.mcdonald@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_mcdonald_nikki_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_mcdonald_nikki_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_mcdonald_nikki_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_mcdonald_nikki_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Nikki_McDonald",
@@ -2930,10 +2736,7 @@
       "email": "oletha.faust-goudeau@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_faust_goudeau_oletha_1/",
-        "https://www.kslegislature.gov/senators/sen_faust_goudeau_oletha_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/sen_faust_goudeau_oletha_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/sen_faust_goudeau_oletha_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/sen_faust_goudeau_oletha_1/"
+        "https://www.kslegislature.gov/senators/sen_faust_goudeau_oletha_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Oletha_Faust-Goudeau",
@@ -2958,10 +2761,7 @@
       "email": "pam.curtis@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_curtis_pam_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_curtis_pam_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_curtis_pam_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_curtis_pam_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_curtis_pam_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_curtis_pam_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Pam_Curtis",
@@ -2986,10 +2786,7 @@
       "email": "pat.pettey@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_pettey_pat_1/",
-        "https://www.kslegislature.gov/senators/sen_pettey_pat_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/sen_pettey_pat_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/sen_pettey_pat_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/sen_pettey_pat_1/"
+        "https://www.kslegislature.gov/senators/sen_pettey_pat_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Pat_Pettey",
@@ -3013,9 +2810,7 @@
       "email": "pat.proctor@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_proctor_pat_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_proctor_pat_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_proctor_pat_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_proctor_pat_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_proctor_pat_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Pat_Proctor",
@@ -3061,10 +2856,7 @@
       "email": "paul.waggoner@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_waggoner_paul_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_waggoner_paul_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_waggoner_paul_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_waggoner_paul_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_waggoner_paul_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_waggoner_paul_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Paul_Waggoner",
@@ -3088,8 +2880,7 @@
       "email": "rebecca.schmoe@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_schmoe_rebecca_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_schmoe_rebecca_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_schmoe_rebecca_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_schmoe_rebecca_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Rebecca_Schmoe",
@@ -3112,10 +2903,7 @@
       "email": "renee.erickson@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_erickson_renee_1/",
-        "https://www.kslegislature.gov/senators/sen_erickson_renee_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_erickson_renee_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/sen_erickson_renee_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/sen_erickson_renee_1/"
+        "https://www.kslegislature.gov/senators/sen_erickson_renee_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Renee_Erickson",
@@ -3140,10 +2928,7 @@
       "email": "rick.billinger@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_billinger_rick_1/",
-        "https://www.kslegislature.gov/senators/sen_billinger_rick_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/sen_billinger_rick_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/sen_billinger_rick_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/sen_billinger_rick_1/"
+        "https://www.kslegislature.gov/senators/sen_billinger_rick_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Rick_Billinger",
@@ -3189,9 +2974,7 @@
       "email": "rick.kloos@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_kloos_rick_1/",
-        "https://www.kslegislature.gov/senators/sen_kloos_rick_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/sen_kloos_rick_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/sen_kloos_rick_1/"
+        "https://www.kslegislature.gov/senators/sen_kloos_rick_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Rick_Kloos",
@@ -3216,10 +2999,7 @@
       "email": "richard.wilborn@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_wilborn_rick_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_wilborn_rick_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/sen_wilborn_rick_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/sen_wilborn_rick_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/sen_wilborn_rick_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_wilborn_rick_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Rick_Wilborn",
@@ -3244,8 +3024,7 @@
       "email": "robyn.essex@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_essex_robyn_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_essex_robyn_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_essex_robyn_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_essex_robyn_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Robyn_Essex",
@@ -3269,8 +3048,7 @@
       "email": "ron.bryce@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_bryce_ron_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_bryce_ron_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_bryce_ron_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_bryce_ron_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Ron_Bryce",
@@ -3294,10 +3072,7 @@
       "email": "ronald.ellis@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_ellis_ronald_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_ellis_ronald_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_ellis_ronald_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_ellis_ronald_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_ellis_ronald_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_ellis_ronald_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Ronald_B._Ellis",
@@ -3321,9 +3096,7 @@
       "email": "ron.ryckman@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_ryckman_ronald_1/",
-        "https://www.kslegislature.gov/senators/sen_ryckman_ronald_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/sen_ryckman_ronald_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/sen_ryckman_ronald_1/"
+        "https://www.kslegislature.gov/senators/sen_ryckman_ronald_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Ronald_Ryckman",
@@ -3347,10 +3120,7 @@
       "email": "rui.xu@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_xu_rui_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_xu_rui_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_xu_rui_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_xu_rui_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_xu_rui_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_xu_rui_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Rui_Xu",
@@ -3375,9 +3145,7 @@
       "email": "samantha.poetter@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_poetter_samantha_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_poetter_samantha_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_poetter_samantha_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_poetter_samantha_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_poetter_samantha_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Samantha_Poetter",
@@ -3403,8 +3171,7 @@
       "email": "sandy.pickert@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_pickert_sandy_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_pickert_sandy_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_pickert_sandy_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_pickert_sandy_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Sandy_Pickert",
@@ -3429,8 +3196,7 @@
       "email": "scott.hill@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_hill_scott_1/",
-        "https://www.kslegislature.gov/senators/sen_hill_scott_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_hill_scott_1/"
+        "https://www.kslegislature.gov/senators/sen_hill_scott_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Scott_Hill",
@@ -3454,10 +3220,7 @@
       "email": "sean.tarwater@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_tarwater_sean_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_tarwater_sean_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_tarwater_sean_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_tarwater_sean_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_tarwater_sean_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_tarwater_sean_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Sean_Tarwater_Sr.",
@@ -3503,10 +3266,7 @@
       "email": "shannon.francis@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_francis_shannon_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_francis_shannon_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_francis_shannon_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_francis_shannon_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_francis_shannon_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_francis_shannon_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Shannon_Francis",
@@ -3573,8 +3333,7 @@
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/rep_miller_silas_1/",
         "https://www.kslegislature.gov/li/b2025_26/members/sen_miller_silas_1/",
-        "https://www.kslegislature.gov/senators/sen_miller_silas_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_miller_silas_1/"
+        "https://www.kslegislature.gov/senators/sen_miller_silas_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Silas_Miller",
@@ -3599,10 +3358,7 @@
       "email": "stephanie.clayton@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_clayton_stephanie_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_clayton_stephanie_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_clayton_stephanie_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_clayton_stephanie_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_clayton_stephanie_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_clayton_stephanie_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Stephanie_Clayton",
@@ -3629,10 +3385,7 @@
       "email": "stephen.owens@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_owens_stephen_1/",
-        "https://www.kslegislature.gov/senators/sen_owens_stephen_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_owens_stephen_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_owens_stephen_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_owens_stephen_1/"
+        "https://www.kslegislature.gov/senators/sen_owens_stephen_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Stephen_Owens",
@@ -3659,8 +3412,7 @@
       "email": "steve.brunk@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_brunk_steve_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_brunk_steve_1/",
-        "https://www.kslegislature.org/li/b2015_16/members/rep_brunk_steve_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_brunk_steve_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Steven_Brunk",
@@ -3683,8 +3435,6 @@
       "links": [
         "https://www.kslegislature.gov/legislators/rep_huebert_steve_1/",
         "https://www.kslegislature.gov/li/b2025_26/members/rep_huebert_steve_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_huebert_steve_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_huebert_steve_1/",
         "https://www.kslegislature.org/li_2022/b2021_22/members/rep_huebert_steve_1/"
       ],
       "sources": [
@@ -3709,9 +3459,7 @@
       "email": "steven.howe@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_howe_steven_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_howe_steven_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_howe_steven_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_howe_steven_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_howe_steven_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Steven_Howe",
@@ -3734,9 +3482,7 @@
       "email": "susan.estes@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_estes_susan_2/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_estes_susan_2/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_estes_susan_2/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_estes_susan_2/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_estes_susan_2/"
       ],
       "sources": [
         "https://ballotpedia.org/Susan_Estes",
@@ -3759,10 +3505,7 @@
       "email": "susan.humphries@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_humphries_susan_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_humphries_susan_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_humphries_susan_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_humphries_susan_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_humphries_susan_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_humphries_susan_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Susan_Humphries",
@@ -3788,10 +3531,7 @@
       "email": "susan.ruiz@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_ruiz_susan_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_ruiz_susan_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_ruiz_susan_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_ruiz_susan_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_ruiz_susan_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_ruiz_susan_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Susan_Ruiz_(Kansas)",
@@ -3838,10 +3578,7 @@
       "email": "sydney.carlin@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_carlin_sydney_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_carlin_sydney_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_carlin_sydney_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_carlin_sydney_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_carlin_sydney_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_carlin_sydney_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Sydney_Carlin",
@@ -3888,8 +3625,7 @@
       "email": "tim.shallenburger@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_shallenburger_tim_1/",
-        "https://www.kslegislature.gov/senators/sen_shallenburger_tim_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/sen_shallenburger_tim_1/"
+        "https://www.kslegislature.gov/senators/sen_shallenburger_tim_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Tim_Shallenburger",
@@ -3912,9 +3648,7 @@
       "email": "timothy.johnson@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_johnson_timothy_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_johnson_timothy_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_johnson_timothy_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_johnson_timothy_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_johnson_timothy_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Timothy_Johnson_(Kansas)",
@@ -3939,8 +3673,7 @@
       "email": "tobias.schlingensiepen@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_schlingensiepen_tobias_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_schlingensiepen_tobias_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_schlingensiepen_tobias_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_schlingensiepen_tobias_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Tobias_Schlingensiepen",
@@ -3966,9 +3699,7 @@
       "email": "tom.kessler@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_kessler_tom_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_kessler_tom_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_kessler_tom_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_kessler_tom_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_kessler_tom_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Tom_Kessler",
@@ -3992,10 +3723,7 @@
       "email": "tom.sawyer@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_sawyer_tom_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_sawyer_tom_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_sawyer_tom_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_sawyer_tom_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_sawyer_tom_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_sawyer_tom_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Tom_Sawyer_(Kansas)",
@@ -4020,10 +3748,7 @@
       "email": "torymarie.blew@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_blew_marie_1/",
-        "https://www.kslegislature.gov/senators/sen_blew_marie_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_arnberger_tory_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_arnberger_tory_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_arnberger_tory_1/"
+        "https://www.kslegislature.gov/senators/sen_blew_marie_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Tory_Arnberger",
@@ -4048,10 +3773,7 @@
       "email": "troy.waymaster@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_waymaster_troy_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_waymaster_troy_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_waymaster_troy_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_waymaster_troy_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_waymaster_troy_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_waymaster_troy_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Troy_L._Waymaster",
@@ -4076,10 +3798,7 @@
       "email": "ty.masterson@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_masterson_ty_1/",
-        "https://www.kslegislature.gov/senators/sen_masterson_ty_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/sen_masterson_ty_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/sen_masterson_ty_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/sen_masterson_ty_1/"
+        "https://www.kslegislature.gov/senators/sen_masterson_ty_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Ty_Masterson",
@@ -4103,10 +3822,7 @@
       "email": "valdenia.winn@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_winn_valdenia_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_winn_valdenia_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_winn_valdenia_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_winn_valdenia_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_winn_valdenia_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_winn_valdenia_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Valdenia_Winn",
@@ -4131,10 +3847,7 @@
       "email": "virgil.peck@senate.ks.gov",
       "links": [
         "https://www.kslegislature.gov/li/b2025_26/members/sen_peck_virgil_1/",
-        "https://www.kslegislature.gov/senators/sen_peck_virgil_1/",
-        "https://www.kslegislature.org/li/b2015_16/members/rep_peck_virgil_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/sen_peck_virgil_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/sen_peck_virgil_1/"
+        "https://www.kslegislature.gov/senators/sen_peck_virgil_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Virgil_Peck,_Jr.",
@@ -4159,10 +3872,7 @@
       "email": "virgil.weigel@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_weigel_virgil_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_weigel_virgil_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_weigel_virgil_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_weigel_virgil_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_weigel_virgil_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_weigel_virgil_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Virgil_Weigel",
@@ -4185,7 +3895,6 @@
       "party": "Democratic",
       "email": "wanda.paige@house.ks.gov",
       "links": [
-        "https://kslegislature.gov/li/b2023_24/members/rep_paige_wanda_1/",
         "https://www.kslegislature.gov/legislators/rep_paige_wanda_1/",
         "https://www.kslegislature.gov/li/b2025_26/members/rep_paige_wanda_1/"
       ],
@@ -4209,8 +3918,7 @@
       "email": "webster.roth@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_roth_webster_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_roth_webster_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_roth_webster_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_roth_webster_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Webster_Roth",
@@ -4235,10 +3943,7 @@
       "email": "will.carpenter@house.ks.gov",
       "links": [
         "https://www.kslegislature.gov/legislators/rep_carpenter_will_1/",
-        "https://www.kslegislature.gov/li/b2025_26/members/rep_carpenter_will_1/",
-        "https://www.kslegislature.org/li/b2019_20/members/rep_carpenter_will_1/",
-        "https://www.kslegislature.org/li/b2021_22/members/rep_carpenter_will_1/",
-        "https://www.kslegislature.org/li/b2023_24/members/rep_carpenter_will_1/"
+        "https://www.kslegislature.gov/li/b2025_26/members/rep_carpenter_will_1/"
       ],
       "sources": [
         "https://ballotpedia.org/Will_Carpenter",

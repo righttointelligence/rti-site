@@ -3,7 +3,7 @@
   "name": "North Carolina",
   "sourceUrl": "https://data.openstates.org/people/current/nc.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
   "count": 170,
   "upperCount": 50,
   "lowerCount": 120,
@@ -444,29 +444,6 @@
         "https://en.wikipedia.org/wiki/Bob_Brinson",
         "https://www.linkedin.com/in/robert-brinson",
         "https://www.ncleg.gov/Members/Biography/S/448"
-      ]
-    },
-    {
-      "id": "ocd-person/8911db0d-01aa-4e61-a0f5-727d07a5d232",
-      "name": "Bobby Hanig",
-      "state": "NC",
-      "chamber": "upper",
-      "district": "1",
-      "party": "Republican",
-      "email": "bobby.hanig@ncleg.gov",
-      "links": [
-        "https://www.ncleg.gov/Members/Biography/S/435",
-        "https://www.ncleg.gov/Members/Committees/S/435",
-        "https://www.ncleg.gov/Members/IntroducedBills/S/435",
-        "https://www.ncleg.gov/Members/Votes/S/435"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Robert_Hanig",
-        "https://en.wikipedia.org/wiki/Bobby_Hanig",
-        "https://justfacts.votesmart.org/candidate/biography/178365/bobby-hanig",
-        "https://www.linkedin.com/in/bobby-hanig-aa725943",
-        "https://www.ncleg.gov/Members/Biography/S/435",
-        "https://www.ncleg.gov/Members/MemberTable/S"
       ]
     },
     {
@@ -914,6 +891,23 @@
         "https://www.linkedin.com/in/dan-blue-8ba97724",
         "https://www.ncleg.gov/Members/Biography/S/268",
         "https://www.ncleg.gov/Members/MemberTable/S"
+      ]
+    },
+    {
+      "id": "ocd-person/443b38b0-1881-443c-ba43-70ffb1d7a9ea",
+      "name": "Dan Kiger",
+      "state": "NC",
+      "chamber": "lower",
+      "district": "90",
+      "party": "Republican",
+      "email": "dan.kiger@ncleg.gov",
+      "links": [
+        "https://www.ncleg.gov/Members/Biography/H/1004"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Dan_Kiger",
+        "https://www.linkedin.com/in/dan-kiger-79398a2a",
+        "https://www.ncleg.gov/Members/Biography/H/1004"
       ]
     },
     {
@@ -1766,6 +1760,22 @@
         "https://www.linkedin.com/in/jennifer-capps-balkcom-1477a36a",
         "https://www.ncleg.gov/Members/Biography/H/820",
         "https://www.ncleg.gov/Members/MemberTable/H"
+      ]
+    },
+    {
+      "id": "ocd-person/de679003-a07a-4f53-bb87-fd9bab0af532",
+      "name": "Jerry Tillett",
+      "state": "NC",
+      "chamber": "upper",
+      "district": "1",
+      "party": "Republican",
+      "email": "jerry.tillett@ncleg.gov",
+      "links": [
+        "https://www.ncleg.gov/Members/Biography/S/1003"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Jerry_R._Tillett",
+        "https://www.ncleg.gov/Members/Biography/S/1003"
       ]
     },
     {
@@ -3063,29 +3073,6 @@
         "https://justfacts.votesmart.org/candidate/biography/149812/sarah-crawford",
         "https://www.linkedin.com/in/sarah-crawford-60b1159",
         "https://www.ncleg.gov/Members/Biography/H/800",
-        "https://www.ncleg.gov/Members/MemberTable/H"
-      ]
-    },
-    {
-      "id": "ocd-person/09099128-27fc-463f-af36-28253d1e7a60",
-      "name": "Sarah Stevens",
-      "state": "NC",
-      "chamber": "lower",
-      "district": "90",
-      "party": "Republican",
-      "email": "sarah.stevens@ncleg.gov",
-      "links": [
-        "https://www.ncleg.gov/Members/Biography/H/592",
-        "https://www.ncleg.gov/Members/Committees/H/592",
-        "https://www.ncleg.gov/Members/IntroducedBills/H/592",
-        "https://www.ncleg.gov/Members/Votes/H/592"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Sarah_Stevens",
-        "https://en.wikipedia.org/wiki/Sarah_Stevens_(politician)",
-        "https://justfacts.votesmart.org/candidate/biography/103057/sarah-stevens",
-        "https://www.linkedin.com/in/rep-sarah-stevens-88494b35",
-        "https://www.ncleg.gov/Members/Biography/H/592",
         "https://www.ncleg.gov/Members/MemberTable/H"
       ]
     },

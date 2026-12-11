@@ -3,7 +3,7 @@
   "name": "Oregon",
   "sourceUrl": "https://data.openstates.org/people/current/or.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
   "count": 90,
   "upperCount": 30,
   "lowerCount": 60,
@@ -194,8 +194,7 @@
       "party": "Republican",
       "email": "sen.brucestarr@oregonlegislature.gov",
       "links": [
-        "https://www.oregonlegislature.gov/starr",
-        "https://www.oregonlegislature.gov/starrb"
+        "https://www.oregonlegislature.gov/starr"
       ],
       "sources": [
         "https://ballotpedia.org/Bruce_Starr",
@@ -361,6 +360,7 @@
         "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2023R1')/Legislators",
         "https://ballotpedia.org/Daniel_Nguyen",
         "https://en.wikipedia.org/wiki/Daniel_Nguyen_(politician)",
+        "https://www.linkedin.com/in/daniel-l-nguyen-87a46548",
         "https://www.linkedin.com/in/daniel-l-nguyen-mba-87a46548",
         "https://www.oregonlegislature.gov/nguyend"
       ]
@@ -514,6 +514,7 @@
         "https://www.oregonlegislature.gov/yunker"
       ],
       "sources": [
+        "https://ballotpedia.org/Dwayne_Yunker",
         "https://en.wikipedia.org/wiki/Dwayne_Yunker",
         "https://justfacts.votesmart.org/candidate/biography/214543/dwayne-yunker",
         "https://www.linkedin.com/in/dwayne-yunker-2b044b71",
@@ -1321,6 +1322,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Noah_Robinson_(Oregon)",
+        "https://en.wikipedia.org/wiki/Noah_Robinson",
         "https://justfacts.votesmart.org/candidate/biography/215468/noah-robinson",
         "https://www.oregonlegislature.gov/robinsonn",
         "https://www.oregonlegislature.gov/robinsonn/Pages/biography.aspx"
