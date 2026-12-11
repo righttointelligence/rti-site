@@ -3,7 +3,7 @@
   "name": "Indiana",
   "sourceUrl": "https://data.openstates.org/people/current/in.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
   "count": 150,
   "upperCount": 50,
   "lowerCount": 100,
@@ -114,8 +114,7 @@
       "party": "Democratic",
       "email": "s46@iga.in.gov",
       "links": [
-        "https://indianasenatedemocrats.org/senators/s46/",
-        "https://indianasenatedemocrats.orghttps://www.indianasenatedemocrats.org/s46"
+        "https://indianasenatedemocrats.org/senators/s46/"
       ],
       "sources": [
         "https://ballotpedia.org/Andrea_Hunley",
@@ -449,7 +448,6 @@
         "https://iga.in.gov/legislative/2021/legislators/legislator_carolyn_jackson_1",
         "https://iga.in.gov/legislative/2024/legislators/legislator_carolyn_jackson_1/",
         "https://iga.in.gov/legislative/2026/legislators/legislator_carolyn_jackson_1/",
-        "https://indianahousedemocrats.org/members/carolyn-b.-jackson",
         "https://www.indianahousedemocrats.org/members/carolyn-b-jackson"
       ],
       "sources": [
@@ -1013,7 +1011,6 @@
         "https://iga.in.gov/legislative/2021/legislators/legislator_david_niezgodski_1",
         "https://iga.in.gov/legislative/2021/legislators/legislator_david_niezgodski_1/",
         "https://indianasenatedemocrats.org/senators/s10/",
-        "https://indianasenatedemocrats.orghttps://www.indianasenatedemocrats.org/s10",
         "https://www.indianasenatedemocrats.org/senators/s10/"
       ],
       "sources": [
@@ -1360,7 +1357,6 @@
         "https://iga.in.gov/legislative/2021/legislators/legislator_fady_qaddoura_1",
         "https://iga.in.gov/legislative/2022/legislators/legislator_fady_qaddoura_1/",
         "https://indianasenatedemocrats.org/senators/s30/",
-        "https://indianasenatedemocrats.orghttps://www.indianasenatedemocrats.org/s30",
         "https://www.indianasenatedemocrats.org/senators/s30/"
       ],
       "sources": [
@@ -1451,7 +1447,6 @@
         "https://iga.in.gov/legislative/2021/legislators/legislator_greg_taylor_976",
         "https://iga.in.gov/legislative/2022/legislators/legislator_greg_taylor_976/",
         "https://indianasenatedemocrats.org/senators/s33/",
-        "https://indianasenatedemocrats.orghttps://www.indianasenatedemocrats.org/s33",
         "https://www.indianasenatedemocrats.org/senators/s33/"
       ],
       "sources": [
@@ -1510,7 +1505,6 @@
         "https://iga.in.gov/legislative/2021/legislators/legislator_gregory_porter_115/",
         "https://iga.in.gov/legislative/2024/legislators/legislator_gregory_porter_115/",
         "https://iga.in.gov/legislative/2026/legislators/legislator_gregory_porter_115/",
-        "https://indianahousedemocrats.org/members/gregory-w-porter",
         "https://www.indianahousedemocrats.org/members/greg-porter"
       ],
       "sources": [
@@ -1659,7 +1653,6 @@
         "https://iga.in.gov/legislative/2021/legislators/legislator_jd_ford_1",
         "https://iga.in.gov/legislative/2021/legislators/legislator_jd_ford_1/",
         "https://indianasenatedemocrats.org/senators/s29/",
-        "https://indianasenatedemocrats.orghttps://www.indianasenatedemocrats.org/s29",
         "https://www.indianasenatedemocrats.org/senators/s29/"
       ],
       "sources": [
@@ -1875,7 +1868,8 @@
         "https://justfacts.votesmart.org/candidate/biography/148529/jeff-raatz",
         "https://www.indianasenaterepublicans.com/raatz",
         "https://www.indianasenaterepublicans.com/senators",
-        "https://www.linkedin.com/in/jeff-raatz-1b14572"
+        "https://www.linkedin.com/in/jeff-raatz-1b14572",
+        "https://www.linkedin.com/in/jeffrey-raatz-1b14572"
       ]
     },
     {
@@ -2046,8 +2040,7 @@
         "https://iga.in.gov/legislative/2021/legislators/legislator_john_bartlett_942/",
         "https://iga.in.gov/legislative/2024/legislators/legislator_john_bartlett_942/",
         "https://iga.in.gov/legislative/2026/legislators/legislator_john_bartlett_942/",
-        "https://indianahousedemocrats.org/members/john-bartlett",
-        "https://indianahousedemocrats.org/members/john-l-bartlett"
+        "https://indianahousedemocrats.org/members/john-bartlett"
       ],
       "sources": [
         "https://api.iga.in.gov/2021/legislators/john_bartlett_942",
@@ -2426,7 +2419,6 @@
       "links": [
         "https://iga.in.gov/legislative/2021/legislators/legislator_lonnie_randolph_160",
         "https://indianasenatedemocrats.org/senators/s2/",
-        "https://indianasenatedemocrats.orghttps://www.indianasenatedemocrats.org/s2",
         "https://www.indianasenatedemocrats.org/senators/s2/"
       ],
       "sources": [
@@ -2641,7 +2633,6 @@
         "https://www.indianahouserepublicans.com/members/leadership/matt-lehman/?back=members"
       ],
       "sources": [
-        "http://www.mattlehman.com",
         "https://api.iga.in.gov/2021/legislators/matthew_lehman_987",
         "https://ballotpedia.org/Matthew_Lehman_(Indiana)",
         "https://en.wikipedia.org/wiki/Matt_Lehman",
@@ -2654,7 +2645,8 @@
         "https://www.indianahouserepublicans.com/members/",
         "https://www.indianahouserepublicans.com/members/leadership/matt-lehman",
         "https://www.indianahouserepublicans.com/members/leadership/matt-lehman/?back=members",
-        "https://www.linkedin.com/in/mattlehman1"
+        "https://www.linkedin.com/in/mattlehman1",
+        "https://www.mattlehman.com"
       ]
     },
     {
@@ -3337,7 +3329,6 @@
       "email": "s4@iga.in.gov",
       "links": [
         "https://indianasenatedemocrats.org/senators/s4/",
-        "https://indianasenatedemocrats.orghttps://www.indianasenatedemocrats.org/s4",
         "https://www.indianasenatedemocrats.org/senators/s4/"
       ],
       "sources": [
@@ -3552,8 +3543,7 @@
         "https://iga.in.gov/legislative/2026/legislators/legislator_shane_lindauer_1/",
         "https://www.indianahouserepublicans.com/members/general/rep.-shane-lindauer/",
         "https://www.indianahouserepublicans.com/members/general/shane-lindauer/",
-        "https://www.indianahouserepublicans.com/members/general/shane-lindauer/?back=members",
-        "https://www.indianahouserepublicans.com/members/leadership/shane-lindauer/?back=members"
+        "https://www.indianahouserepublicans.com/members/general/shane-lindauer/?back=members"
       ],
       "sources": [
         "https://api.iga.in.gov/2021/legislators/shane_lindauer_1",
@@ -3617,7 +3607,6 @@
         "https://iga.in.gov/legislative/2022/legislators/legislator_shelli_yoder_1/",
         "https://iga.in.gov/legislative/2025/legislators/legislator_shelli_yoder_1/",
         "https://indianasenatedemocrats.org/senators/s40/",
-        "https://indianasenatedemocrats.orghttps://www.indianasenatedemocrats.org/s40",
         "https://www.indianasenatedemocrats.org/senators/s40/"
       ],
       "sources": [

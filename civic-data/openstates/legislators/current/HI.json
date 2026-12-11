@@ -3,7 +3,7 @@
   "name": "Hawaii",
   "sourceUrl": "https://data.openstates.org/people/current/hi.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
   "count": 76,
   "upperCount": 25,
   "lowerCount": 51,
@@ -23,6 +23,7 @@
       "sources": [
         "https://ballotpedia.org/Adrian_Tam",
         "https://en.wikipedia.org/wiki/Adrian_Tam",
+        "https://justfacts.votesmart.org/candidate/biography/193650/adrian-tam",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=132",
         "https://www.capitol.hawaii.gov/members/legislators.aspx",
         "https://www.linkedin.com/in/adrian-tam-7552205a"
@@ -94,6 +95,7 @@
       "email": "senmckelvey@capitol.hawaii.gov",
       "links": [
         "https://capitol.hawaii.gov/memberpage.aspx?member=mckelvey&year=2019",
+        "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=241",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=241&year=2023",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=241&year=2024",
         "https://www.capitol.hawaii.gov/memberpage.aspx?member=mckelvey&year=2021",
@@ -105,6 +107,7 @@
         "https://capitol.hawaii.gov/members/legislators.aspx?chamber=H",
         "https://en.wikipedia.org/wiki/Angus_McKelvey",
         "https://justfacts.votesmart.org/candidate/biography/67875/angus-mckelvey",
+        "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=241",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=241&year=2023",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=241&year=2024",
         "https://www.capitol.hawaii.gov/memberpage.aspx?member=mckelvey&year=2021",
@@ -130,6 +133,7 @@
       "sources": [
         "https://ballotpedia.org/Brandon_Elefante",
         "https://en.wikipedia.org/wiki/Brandon_Elefante",
+        "https://justfacts.votesmart.org/candidate/biography/157761/brandon-elefante",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=229",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=229&year=2023",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=229&year=2024",
@@ -153,6 +157,7 @@
       "sources": [
         "https://ballotpedia.org/Brenton_Awa",
         "https://en.wikipedia.org/wiki/Brenton_Awa",
+        "https://justfacts.votesmart.org/candidate/biography/208439/brenton-awa",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=225",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=225&year=2024",
         "https://www.capitol.hawaii.gov/members/legislators.aspx"
@@ -167,12 +172,18 @@
       "party": "Democratic",
       "email": "senfukunaga@capitol.hawaii.gov",
       "links": [
+        "https://capitol.hawaii.gov//memberpage.aspx?member=fukunaga",
+        "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=168",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=168&year=2023",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=168&year=2024"
       ],
       "sources": [
         "https://ballotpedia.org/Carol_Fukunaga",
+        "https://capitol.hawaii.gov//memberpage.aspx?member=fukunaga",
+        "https://capitol.hawaii.gov/members/legislators.aspx?chamber=S",
         "https://en.wikipedia.org/wiki/Carol_Fukunaga",
+        "https://justfacts.votesmart.org/candidate/biography/3396/carol-fukunaga",
+        "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=168",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=168&year=2023",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=168&year=2024",
         "https://www.capitol.hawaii.gov/members/legislators.aspx",
@@ -200,12 +211,14 @@
         "https://capitol.hawaii.gov/memberpage.aspx?member=clee&year=2019",
         "https://capitol.hawaii.gov/members/legislators.aspx?chamber=H",
         "https://en.wikipedia.org/wiki/Chris_Lee_(Hawaii_politician)",
+        "https://justfacts.votesmart.org/candidate/biography/109631/chris-lee",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=193",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=193&year=2023",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=193&year=2024",
         "https://www.capitol.hawaii.gov/memberpage.aspx?member=senclee&year=2021",
         "https://www.capitol.hawaii.gov/memberpage.aspx?member=senclee&year=2022",
-        "https://www.capitol.hawaii.gov/members/legislators.aspx"
+        "https://www.capitol.hawaii.gov/members/legislators.aspx",
+        "https://www.linkedin.com/in/chrisleehawaii"
       ]
     },
     {
@@ -273,6 +286,7 @@
       "sources": [
         "https://ballotpedia.org/Cory_Chun",
         "https://en.wikipedia.org/wiki/Cory_Chun",
+        "https://justfacts.votesmart.org/candidate/biography/127631/cory-chun",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=252",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=252&year=2023",
         "https://www.capitol.hawaii.gov/members/legislators.aspx",
@@ -317,6 +331,23 @@
       ]
     },
     {
+      "id": "ocd-person/f0a277d4-dbc5-4dfe-952b-bdee42260d39",
+      "name": "Danielle Bass",
+      "state": "HI",
+      "chamber": "upper",
+      "district": "18",
+      "party": "Democratic",
+      "email": "senbass@capitol.hawaii.gov",
+      "links": [
+        "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=313"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Danielle_Bass",
+        "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=313",
+        "https://www.linkedin.com/in/danielle-bass-hawaii"
+      ]
+    },
+    {
       "id": "ocd-person/76c9a0ff-a9f0-47ac-bf3d-9f8ee134c411",
       "name": "Darius Kila",
       "state": "HI",
@@ -332,6 +363,7 @@
       "sources": [
         "https://ballotpedia.org/Darius_Kila",
         "https://en.wikipedia.org/wiki/Darius_Kila",
+        "https://justfacts.votesmart.org/candidate/biography/208501/darius-kila",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=266",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=266&year=2023",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=266&year=2024",
@@ -468,16 +500,20 @@
       "links": [
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=255",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=255&year=2023",
-        "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=255&year=2024"
+        "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=255&year=2024",
+        "https://www.repgarcia.com/"
       ],
       "sources": [
         "https://ballotpedia.org/Diamond_Garcia",
         "https://en.wikipedia.org/wiki/Diamond_Garcia",
+        "https://justfacts.votesmart.org/candidate/biography/183625/diamond-garcia",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=255",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=255&year=2023",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=255&year=2024",
         "https://www.capitol.hawaii.gov/members/legislators.aspx",
-        "https://www.linkedin.com/in/diamond-garcia-95b40682"
+        "https://www.linkedin.com/in/diamond-garcia-95b40682",
+        "https://www.repgarcia.com",
+        "https://www.repgarcia.com/representative-garcia"
       ]
     },
     {
@@ -490,6 +526,7 @@
       "email": "senkim@capitol.hawaii.gov",
       "links": [
         "https://capitol.hawaii.gov/memberpage.aspx?member=kim&year=2019",
+        "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=189",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=189&year=2023",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=189&year=2024",
         "https://www.capitol.hawaii.gov/memberpage.aspx?member=kim&year=2021",
@@ -500,6 +537,8 @@
         "https://capitol.hawaii.gov/memberpage.aspx?member=kim&year=2019",
         "https://capitol.hawaii.gov/members/legislators.aspx?chamber=S",
         "https://en.wikipedia.org/wiki/Donna_Mercado_Kim",
+        "https://justfacts.votesmart.org/candidate/biography/54119/donna-mercado-kim",
+        "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=189",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=189&year=2023",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=189&year=2024",
         "https://www.capitol.hawaii.gov/memberpage.aspx?member=kim&year=2021",
@@ -557,6 +596,7 @@
         "https://capitol.hawaii.gov/memberpage.aspx?member=kanuha&year=2019",
         "https://capitol.hawaii.gov/members/legislators.aspx?chamber=S",
         "https://en.wikipedia.org/wiki/Dru_Kanuha",
+        "https://justfacts.votesmart.org/candidate/biography/157781/dru-kanuha",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=184&year=2023",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=184&year=2024",
         "https://www.capitol.hawaii.gov/memberpage.aspx?member=kanuha&year=2021",
@@ -779,6 +819,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/Ikaika_Olds",
+        "https://en.wikipedia.org/wiki/Ikaika_Olds",
+        "https://justfacts.votesmart.org/candidate/biography/208461/ikaika-olds",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=300",
         "https://www.linkedin.com/in/ikaika-olds-ms-6b4a63121"
       ]
@@ -883,6 +925,7 @@
       "sources": [
         "https://ballotpedia.org/Jenna_Takenouchi",
         "https://en.wikipedia.org/wiki/Jenna_Takenouchi",
+        "https://justfacts.votesmart.org/candidate/biography/208470/jenna-takenouchi",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=290",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=290&year=2023",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=290&year=2024",
@@ -931,6 +974,7 @@
         "https://capitol.hawaii.gov/memberpage.aspx?member=Sanbuenaventura&year=2019",
         "https://capitol.hawaii.gov/members/legislators.aspx?chamber=H",
         "https://en.wikipedia.org/wiki/Joy_San_Buenaventura",
+        "https://justfacts.votesmart.org/candidate/biography/149758/joy-san-buenaventura",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=206&year=2023",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=206&year=2024",
         "https://www.capitol.hawaii.gov/memberpage.aspx?member=sanbuenaventura&year=2021",
@@ -1055,6 +1099,7 @@
       "sources": [
         "https://ballotpedia.org/Kim_Coco_Iwamoto",
         "https://en.wikipedia.org/wiki/Kim_Coco_Iwamoto",
+        "https://justfacts.votesmart.org/candidate/biography/172078/kim-iwamoto",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=301",
         "https://www.linkedin.com/in/kimcocoiwamoto"
       ]
@@ -1075,6 +1120,7 @@
       "sources": [
         "https://ballotpedia.org/Kirstin_Kahaloa",
         "https://en.wikipedia.org/wiki/Kirstin_Kahaloa",
+        "https://justfacts.votesmart.org/candidate/biography/208416/kirstin-kahaloa",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=264",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=264&year=2023",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=264&year=2024",
@@ -1102,6 +1148,7 @@
         "https://capitol.hawaii.gov/memberpage.aspx?member=fevella&year=2019",
         "https://capitol.hawaii.gov/members/legislators.aspx?chamber=S",
         "https://en.wikipedia.org/wiki/Kurt_Fevella",
+        "https://justfacts.votesmart.org/candidate/biography/109624/kurt-fevella",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=166&year=2023",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=166&year=2024",
         "https://www.capitol.hawaii.gov/memberpage.aspx?member=fevella&year=2021",
@@ -1182,6 +1229,7 @@
       "email": "senihara@capitol.hawaii.gov",
       "links": [
         "https://capitol.hawaii.gov/memberpage.aspx?member=ihara&year=2019",
+        "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=180",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=180&year=2023",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=180&year=2024",
         "https://www.capitol.hawaii.gov/memberpage.aspx?member=ihara&year=2021",
@@ -1193,6 +1241,7 @@
         "https://capitol.hawaii.gov/members/legislators.aspx?chamber=S",
         "https://en.wikipedia.org/wiki/Les_Ihara_Jr.",
         "https://justfacts.votesmart.org/candidate/biography/3392/les-ihara-jr",
+        "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=180",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=180&year=2023",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=180&year=2024",
         "https://www.capitol.hawaii.gov/memberpage.aspx?member=ihara&year=2021",
@@ -1344,6 +1393,7 @@
       "email": "sendecoite@capitol.hawaii.gov",
       "links": [
         "https://capitol.hawaii.gov/memberpage.aspx?member=decoite&year=2019",
+        "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=161",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=161&year=2023",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=161&year=2024",
         "https://www.capitol.hawaii.gov/memberpage.aspx?member=decoite&year=2021",
@@ -1355,6 +1405,8 @@
         "https://capitol.hawaii.gov/memberpage.aspx?member=decoite&year=2019",
         "https://capitol.hawaii.gov/members/legislators.aspx?chamber=H",
         "https://en.wikipedia.org/wiki/Lynn_DeCoite",
+        "https://justfacts.votesmart.org/candidate/biography/156191/lynn-decoite",
+        "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=161",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=161&year=2023",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=161&year=2024",
         "https://www.capitol.hawaii.gov/memberpage.aspx?member=decoite&year=2021",
@@ -1380,6 +1432,7 @@
       "sources": [
         "https://ballotpedia.org/Mahina_Poepoe",
         "https://en.wikipedia.org/wiki/Mahina_Poepoe",
+        "https://justfacts.votesmart.org/candidate/biography/208450/mahina-poepoe",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=284",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=284&year=2023",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=284&year=2024",
@@ -1436,35 +1489,6 @@
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=297",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=297&year=2024",
         "https://www.linkedin.com/in/matthias-kusch-0b9a256"
-      ]
-    },
-    {
-      "id": "ocd-person/511d674b-1e98-4a1f-8af2-24f986a165d9",
-      "name": "Michelle Kidani",
-      "state": "HI",
-      "chamber": "upper",
-      "district": "18",
-      "party": "Democratic",
-      "email": "senkidani@capitol.hawaii.gov",
-      "links": [
-        "https://capitol.hawaii.gov/memberpage.aspx?member=kidani&year=2019",
-        "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=188&year=2023",
-        "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=188&year=2024",
-        "https://www.capitol.hawaii.gov/memberpage.aspx?member=kidani&year=2021",
-        "https://www.capitol.hawaii.gov/memberpage.aspx?member=kidani&year=2022"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Michelle_Kidani",
-        "https://capitol.hawaii.gov/memberpage.aspx?member=kidani&year=2019",
-        "https://capitol.hawaii.gov/members/legislators.aspx?chamber=S",
-        "https://en.wikipedia.org/wiki/Michelle_Kidani",
-        "https://justfacts.votesmart.org/candidate/biography/109575/michelle-kidani",
-        "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=188&year=2023",
-        "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=188&year=2024",
-        "https://www.capitol.hawaii.gov/memberpage.aspx?member=kidani&year=2021",
-        "https://www.capitol.hawaii.gov/memberpage.aspx?member=kidani&year=2022",
-        "https://www.capitol.hawaii.gov/members/legislators.aspx",
-        "https://www.linkedin.com/in/michelle-kidani-b9745b13"
       ]
     },
     {
@@ -1582,6 +1606,7 @@
       "sources": [
         "https://ballotpedia.org/Rachele_Fernandez_Lamosao",
         "https://en.wikipedia.org/wiki/Rachele_Lamosao",
+        "https://justfacts.votesmart.org/candidate/biography/208480/rachele-lamosao",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=270",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=270&year=2023",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=270&year=2024",
@@ -1656,13 +1681,17 @@
       "email": "sendecorte@capitol.hawaii.gov",
       "links": [
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=308",
-        "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=308&year=2024"
+        "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=308&year=2024",
+        "https://www.senatordecorte.com/"
       ],
       "sources": [
         "https://ballotpedia.org/Samantha_DeCorte",
+        "https://en.wikipedia.org/wiki/Samantha_DeCorte",
+        "https://justfacts.votesmart.org/candidate/biography/208438/samantha-decorte",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=308",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=308&year=2024",
-        "https://www.linkedin.com/in/samantha-decorte-96880245"
+        "https://www.linkedin.com/in/samantha-decorte-96880245",
+        "https://www.senatordecorte.com"
       ]
     },
     {
@@ -1686,6 +1715,7 @@
         "https://capitol.hawaii.gov/memberpage.aspx?member=Matayoshi&year=2019",
         "https://capitol.hawaii.gov/members/legislators.aspx?chamber=H",
         "https://en.wikipedia.org/wiki/Scot_Matayoshi",
+        "https://justfacts.votesmart.org/candidate/biography/183682/scot-matayoshi",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=89",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=89&year=2023",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=89&year=2024",
@@ -1754,7 +1784,8 @@
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=198&year=2024",
         "https://www.capitol.hawaii.gov/memberpage.aspx?member=moriwaki&year=2021",
         "https://www.capitol.hawaii.gov/memberpage.aspx?member=moriwaki&year=2022",
-        "https://www.capitol.hawaii.gov/members/legislators.aspx"
+        "https://www.capitol.hawaii.gov/members/legislators.aspx",
+        "https://www.senatormoriwaki.com/about"
       ]
     },
     {
@@ -1786,6 +1817,7 @@
       "email": "senchang@capitol.hawaii.gov",
       "links": [
         "https://capitol.hawaii.gov/memberpage.aspx?member=chang&year=2019",
+        "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=157",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=157&year=2023",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=157&year=2024",
         "https://www.capitol.hawaii.gov/memberpage.aspx?member=chang&year=2021",
@@ -1796,13 +1828,16 @@
         "https://capitol.hawaii.gov/memberpage.aspx?member=chang&year=2019",
         "https://capitol.hawaii.gov/members/legislators.aspx?chamber=S",
         "https://en.wikipedia.org/wiki/Stanley_Chang",
+        "https://justfacts.votesmart.org/candidate/biography/129305/stanley-chang",
+        "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=157",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=157&year=2023",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=157&year=2024",
         "https://www.capitol.hawaii.gov/memberpage.aspx?member=chang&year=2021",
         "https://www.capitol.hawaii.gov/memberpage.aspx?member=chang&year=2022",
         "https://www.capitol.hawaii.gov/members/legislators.aspx",
         "https://www.linkedin.com/in/stanleypchang",
-        "https://www.senatorchang.com"
+        "https://www.senatorchang.com",
+        "https://www.senatorchang.com/meet-senator-chang"
       ]
     },
     {
@@ -1819,6 +1854,7 @@
       "sources": [
         "https://ballotpedia.org/Susan_Lee_Loy",
         "https://en.wikipedia.org/wiki/Sue_Lee_Loy",
+        "https://justfacts.votesmart.org/candidate/biography/187897/susan-keohokapu-lee-loy",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=298"
       ]
     },
@@ -1910,6 +1946,7 @@
         "https://capitol.hawaii.gov/memberpage.aspx?member=hashimoto&year=2019",
         "https://capitol.hawaii.gov/members/legislators.aspx?chamber=H",
         "https://en.wikipedia.org/wiki/Troy_Hashimoto",
+        "https://justfacts.votesmart.org/candidate/biography/180032/troy-hashimoto",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=293",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=293&year=2023",
         "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=293&year=2024",

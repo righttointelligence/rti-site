@@ -3,10 +3,10 @@
   "name": "Pennsylvania",
   "sourceUrl": "https://data.openstates.org/people/current/pa.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
-  "count": 252,
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
+  "count": 253,
   "upperCount": 50,
-  "lowerCount": 202,
+  "lowerCount": 203,
   "legislators": [
     {
       "id": "ocd-person/844f3ed7-03df-420f-81bd-3f547c12e61e",
@@ -198,28 +198,6 @@
       ]
     },
     {
-      "id": "ocd-person/19dca465-48d8-4b4a-84e2-79ef9797c986",
-      "name": "Ana Tiburcio",
-      "state": "PA",
-      "chamber": "lower",
-      "district": "22",
-      "party": "Democratic",
-      "email": "reptiburcio@pahouse.net",
-      "phone": "484-656-7744",
-      "districtPhone": "484-656-7744",
-      "links": [
-        "https://www.pahouse.com/Tiburcio/",
-        "https://www.palegis.us/house/members/bio/2062/rep-tiburcio"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Ana_Tiburcio",
-        "https://en.wikipedia.org/wiki/Ana_Tiburcio",
-        "https://www.linkedin.com/in/ana-tiburcio-8bba6571",
-        "https://www.pahouse.com/Tiburcio",
-        "https://www.palegis.us/house/members/bio/2062/rep-tiburcio"
-      ]
-    },
-    {
       "id": "ocd-person/628312bf-7920-44b7-b226-90c92f92a123",
       "name": "Andre Carroll",
       "state": "PA",
@@ -285,34 +263,6 @@
         "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
         "https://www.palegis.us/house/members/bio/1946/rep-kuzma",
         "https://www.repkuzma.com"
-      ]
-    },
-    {
-      "id": "ocd-person/999d1ffd-b893-4aac-9fbb-ae43b3039038",
-      "name": "Anita Kulik",
-      "state": "PA",
-      "chamber": "lower",
-      "district": "45",
-      "party": "Democratic",
-      "email": "akulik@pahouse.net",
-      "phone": "412-264-4260",
-      "districtPhone": "412-264-4260",
-      "links": [
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1744",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.pahouse.com/kotik",
-        "https://www.palegis.us/house/members/bio/1744/rep-kulik"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Anita_Astorino_Kulik",
-        "https://en.wikipedia.org/wiki/Anita_Astorino_Kulik",
-        "https://en.wikipedia.org/wiki/Anita_Kulik",
-        "https://justfacts.votesmart.org/candidate/biography/167765/anita-kulik",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1744",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.pahouse.com/kotik",
-        "https://www.palegis.us/house/members/bio/1744/rep-kulik"
       ]
     },
     {
@@ -486,6 +436,25 @@
       ]
     },
     {
+      "id": "ocd-person/4e3f8814-ae6e-4d67-9a0f-8b2c9c5a7d74",
+      "name": "Ben Humble",
+      "state": "PA",
+      "chamber": "lower",
+      "district": "50",
+      "party": "Republican",
+      "links": [
+        "https://www.palegis.us/house/members/bio/2068/rep-humble",
+        "https://www.rephumble.com/"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Ben_Humble",
+        "https://en.wikipedia.org/wiki/Ben_Humble_(politician)",
+        "https://www.linkedin.com/in/ben-humble-83910a167",
+        "https://www.palegis.us/house/members/bio/2068/rep-humble",
+        "https://www.rephumble.com"
+      ]
+    },
+    {
       "id": "ocd-person/1f2c3093-8ce7-41f7-8df0-6cd14ddd354b",
       "name": "Ben Waxman",
       "state": "PA",
@@ -539,6 +508,24 @@
         "https://www.pahouse.com/sanchez",
         "https://www.pahouse.com/Sanchez/About/Biography",
         "https://www.palegis.us/house/members/bio/1849/rep-sanchez"
+      ]
+    },
+    {
+      "id": "ocd-person/f268d5f4-8364-452f-a179-b951115d197f",
+      "name": "Brad Chambers",
+      "state": "PA",
+      "chamber": "lower",
+      "district": "41",
+      "party": "Democratic",
+      "links": [
+        "https://www.palegis.us/house/members/bio/2084/rep-chambers",
+        "https://www.pahouse.com/chambers/"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Brad_Chambers_(Pennsylvania)",
+        "https://www.linkedin.com/in/bradforpa",
+        "https://www.pahouse.com/chambers",
+        "https://www.palegis.us/house/members/bio/2084/rep-chambers"
       ]
     },
     {
@@ -618,32 +605,6 @@
       ]
     },
     {
-      "id": "ocd-person/1a6e36d3-ff44-4e21-bb9d-397a56482b34",
-      "name": "Brett Miller",
-      "state": "PA",
-      "chamber": "lower",
-      "district": "41",
-      "party": "Republican",
-      "email": "bmiller@pahousegop.com",
-      "phone": "717-295-5050",
-      "districtPhone": "717-295-5050",
-      "links": [
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1699",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.palegis.us/house/members/bio/1699/rep-b-miller",
-        "https://www.repmiller.com/"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Brett_Miller",
-        "https://en.wikipedia.org/wiki/Brett_Miller_(politician)",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1699",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.palegis.us/house/members/bio/1699/rep-b-miller",
-        "https://www.repmiller.com"
-      ]
-    },
-    {
       "id": "ocd-person/0f035e7e-d035-4d8c-bc5b-876ba70452cc",
       "name": "Brian Munroe",
       "state": "PA",
@@ -720,6 +681,22 @@
       ]
     },
     {
+      "id": "ocd-person/de500f64-b081-4ec4-849e-cb011f30ee11",
+      "name": "Brian Wrightson",
+      "state": "PA",
+      "chamber": "upper",
+      "district": "40",
+      "party": "Democratic",
+      "links": [
+        "https://www.palegis.us/senate/members/bio/2093/sen-wrightson"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Brian_Wrightson",
+        "https://en.wikipedia.org/wiki/Brian_Wrightson",
+        "https://www.palegis.us/senate/members/bio/2093/sen-wrightson"
+      ]
+    },
+    {
       "id": "ocd-person/e5149ed2-f2bb-4054-8064-e2331ffaf1c0",
       "name": "Bridget Malloy Kosierowski",
       "state": "PA",
@@ -748,60 +725,40 @@
       ]
     },
     {
-      "id": "ocd-person/fd5d0580-766c-482c-a12f-e4689e0bcf30",
-      "name": "Bryan Cutler",
+      "id": "ocd-person/374bdb16-088a-4e9c-91f9-0ddfc0230452",
+      "name": "Brittany Bloam",
       "state": "PA",
       "chamber": "lower",
-      "district": "100",
-      "party": "Republican",
-      "email": "bcutler@pahousegop.com",
-      "phone": "717-284-1965",
-      "districtPhone": "717-284-1965",
+      "district": "45",
+      "party": "Democratic",
       "links": [
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1105",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.palegis.us/house/members/bio/1105/rep-cutler",
-        "https://www.repcutler.com/"
+        "https://www.palegis.us/house/members/bio/2081/rep-bloam",
+        "https://www.pahouse.com/Bloam/"
       ],
       "sources": [
-        "https://ballotpedia.org/Bryan_Cutler",
-        "https://en.wikipedia.org/wiki/Bryan_Cutler",
-        "https://justfacts.votesmart.org/candidate/biography/59785/bryan-cutler",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1105",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.linkedin.com/in/bryan-cutler-0a59723",
-        "https://www.palegis.us/house/members/bio/1105/rep-cutler",
-        "https://www.repcutler.com",
-        "https://www.repcutler.com/about"
+        "https://ballotpedia.org/Brittany_Bloam",
+        "https://www.linkedin.com/in/brittanybloam",
+        "https://www.pahouse.com/Bloam",
+        "https://www.palegis.us/house/members/bio/2081/rep-bloam"
       ]
     },
     {
-      "id": "ocd-person/9b9857aa-5fad-4678-a4f9-7e40bc642f64",
-      "name": "Bud Cook",
+      "id": "ocd-person/3b8a6b7f-2d33-45d0-87f8-7acf019874e3",
+      "name": "Bryan Allen",
       "state": "PA",
       "chamber": "lower",
-      "district": "50",
-      "party": "Republican",
-      "email": "bcook@pahousegop.com",
-      "phone": "724-929-2660",
-      "districtPhone": "724-929-2660",
+      "district": "18",
+      "party": "Democratic",
       "links": [
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1745",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.palegis.us/house/members/bio/1745/rep-cook",
-        "https://www.repbudcook.com/"
+        "https://www.palegis.us/house/members/bio/2080/rep-allen",
+        "https://www.pahouse.com/Allen/"
       ],
       "sources": [
-        "https://ballotpedia.org/Bud_Cook",
-        "https://en.wikipedia.org/wiki/Bud_Cook_(politician)",
-        "https://justfacts.votesmart.org/candidate/biography/150729/bud-cook",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1745",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.linkedin.com/in/budcookep",
-        "https://www.palegis.us/house/members/bio/1745/rep-cook",
-        "https://www.repbudcook.com"
+        "https://ballotpedia.org/Bryan_Allen",
+        "https://en.wikipedia.org/wiki/Bryan_Allen_(politician)",
+        "https://www.linkedin.com/in/bryan-allen-a807297",
+        "https://www.pahouse.com/Allen",
+        "https://www.palegis.us/house/members/bio/2080/rep-allen"
       ]
     },
     {
@@ -970,6 +927,23 @@
       ]
     },
     {
+      "id": "ocd-person/085a683a-2eab-4793-b6e5-59e91c07c6a3",
+      "name": "Ce-Ce Gerlach",
+      "state": "PA",
+      "chamber": "lower",
+      "district": "22",
+      "party": "Democratic",
+      "links": [
+        "https://www.palegis.us/house/members/bio/2075/rep-gerlach",
+        "https://www.pahouse.com/Gerlach/"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Cecilia_Gerlach",
+        "https://www.pahouse.com/Gerlach",
+        "https://www.palegis.us/house/members/bio/2075/rep-gerlach"
+      ]
+    },
+    {
       "id": "ocd-person/851902e6-5649-4c0c-948a-57fb9c1dd40d",
       "name": "Chad Reichard",
       "state": "PA",
@@ -1012,6 +986,24 @@
       ]
     },
     {
+      "id": "ocd-person/94a4425a-6e88-46f8-a736-b25260cb5a92",
+      "name": "Chris Johnson",
+      "state": "PA",
+      "chamber": "lower",
+      "district": "200",
+      "party": "Democratic",
+      "links": [
+        "https://www.palegis.us/house/members/bio/2088/rep-johnson",
+        "https://www.pahouse.com/Johnson/"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Chris_Johnson_(Pennsylvania)",
+        "https://www.linkedin.com/in/cmjohnson323",
+        "https://www.pahouse.com/Johnson",
+        "https://www.palegis.us/house/members/bio/2088/rep-johnson"
+      ]
+    },
+    {
       "id": "ocd-person/d83a0679-02c9-469b-89ed-11f9b46166c5",
       "name": "Chris Pielli",
       "state": "PA",
@@ -1034,6 +1026,22 @@
         "https://www.linkedin.com/in/christopher-pielli-52170683",
         "https://www.pahouse.com/Pielli",
         "https://www.palegis.us/house/members/bio/1975/rep-pielli"
+      ]
+    },
+    {
+      "id": "ocd-person/86976590-e925-4d0b-9223-ee766148adb4",
+      "name": "Chris Thomas",
+      "state": "PA",
+      "chamber": "upper",
+      "district": "24",
+      "party": "Democratic",
+      "links": [
+        "https://www.palegis.us/senate/members/bio/2094/sen-thomas"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Christopher_Thomas_(Pennsylvania_state_senator_candidate)",
+        "https://en.wikipedia.org/wiki/Christopher_Thomas_(Pennsylvania_politician)",
+        "https://www.palegis.us/senate/members/bio/2094/sen-thomas"
       ]
     },
     {
@@ -1118,34 +1126,6 @@
       ]
     },
     {
-      "id": "ocd-person/e6a8e555-0d65-4a1f-9673-56ad1e3c7855",
-      "name": "Chris Rabb",
-      "state": "PA",
-      "chamber": "lower",
-      "district": "200",
-      "party": "Democratic",
-      "email": "reprabb@pahouse.net",
-      "phone": "215-242-7300",
-      "districtPhone": "215-242-7300",
-      "links": [
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1760",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.pahouse.com/Rabb/",
-        "https://www.palegis.us/house/members/bio/1760/rep-rabb"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Christopher_Rabb",
-        "https://en.wikipedia.org/wiki/Chris_Rabb",
-        "https://justfacts.votesmart.org/candidate/biography/167968/christopher-rabb",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1760",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.linkedin.com/in/chrisrabb",
-        "https://www.pahouse.com/Rabb",
-        "https://www.palegis.us/house/members/bio/1760/rep-rabb"
-      ]
-    },
-    {
       "id": "ocd-person/626de4be-b2f3-4a37-bbbc-ede598381d6b",
       "name": "Clint Owlett",
       "state": "PA",
@@ -1197,33 +1177,6 @@
         "https://www.linkedin.com/in/craig-staats-b9102147",
         "https://www.palegis.us/house/members/bio/1707/rep-staats",
         "https://www.repstaats.com"
-      ]
-    },
-    {
-      "id": "ocd-person/e17c51da-556e-4afe-aad4-137ee3a0881e",
-      "name": "Craig Williams",
-      "state": "PA",
-      "chamber": "lower",
-      "district": "160",
-      "party": "Republican",
-      "email": "craig.williams@pahousegop.com",
-      "phone": "610-358-5925",
-      "districtPhone": "610-358-5925",
-      "links": [
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1916",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.palegis.us/house/members/bio/1916/rep-c-williams",
-        "https://www.repcraigwilliams.com/"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Craig_Williams_(Pennsylvania)",
-        "https://en.wikipedia.org/wiki/Wendell_Craig_Williams",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1916",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.linkedin.com/in/craig-williams-86001138",
-        "https://www.palegis.us/house/members/bio/1916/rep-c-williams",
-        "https://www.repcraigwilliams.com"
       ]
     },
     {
@@ -1613,6 +1566,25 @@
       ]
     },
     {
+      "id": "ocd-person/01d50576-8ff0-4a80-9fdd-ab5adf46a6af",
+      "name": "Dave Nissley",
+      "state": "PA",
+      "chamber": "lower",
+      "district": "100",
+      "party": "Republican",
+      "links": [
+        "https://www.palegis.us/house/members/bio/2070/rep-nissley",
+        "https://www.repnissley.com/"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Dave_Nissley",
+        "https://en.wikipedia.org/wiki/Dave_Nissley",
+        "https://www.linkedin.com/in/david-nissley-58315554",
+        "https://www.palegis.us/house/members/bio/2070/rep-nissley",
+        "https://www.repnissley.com"
+      ]
+    },
+    {
       "id": "ocd-person/2a2df3c1-9ede-46b7-8d73-896b1e317aff",
       "name": "Dave Argall",
       "state": "PA",
@@ -1660,6 +1632,7 @@
         "https://ballotpedia.org/David_H._Zimmerman",
         "https://en.wikipedia.org/wiki/David_H._Zimmerman",
         "https://justfacts.votesmart.org/candidate/biography/150903/david-zimmerman",
+        "https://repzimmerman.com/about",
         "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1711",
         "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
         "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
@@ -1668,34 +1641,6 @@
         "https://www.palegis.us/house/members/bio/1711/rep-zimmerman",
         "https://www.repzimmerman.com",
         "https://www.repzimmerman.com/contact"
-      ]
-    },
-    {
-      "id": "ocd-person/fb4a0115-dd63-4e25-8d36-0ea6afc55faf",
-      "name": "David Maloney",
-      "state": "PA",
-      "chamber": "lower",
-      "district": "130",
-      "party": "Republican",
-      "email": "dmaloney@pahousegop.com",
-      "phone": "610-369-3010",
-      "districtPhone": "610-369-3010",
-      "links": [
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1226",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.palegis.us/house/members/bio/1226/rep-maloney",
-        "https://www.repmaloney.com/"
-      ],
-      "sources": [
-        "https://ballotpedia.org/David_Maloney",
-        "https://en.wikipedia.org/wiki/David_Maloney_(politician)",
-        "https://justfacts.votesmart.org/candidate/biography/119606/david-maloney-sr",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1226",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.linkedin.com/in/david-maloney-1b450836",
-        "https://www.palegis.us/house/members/bio/1226/rep-maloney",
-        "https://www.repmaloney.com"
       ]
     },
     {
@@ -1790,31 +1735,6 @@
       ]
     },
     {
-      "id": "ocd-person/5913495d-53f8-4c39-8507-650cfe51c08b",
-      "name": "Donna Scheuren",
-      "state": "PA",
-      "chamber": "lower",
-      "district": "147",
-      "party": "Republican",
-      "email": "dscheuren@pahousegop.gov",
-      "phone": "215-256-6030",
-      "districtPhone": "215-256-6030",
-      "links": [
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1973",
-        "https://www.palegis.us/house/members/bio/1973/rep-scheuren",
-        "https://www.repscheuren.com"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Donna_Scheuren",
-        "https://en.wikipedia.org/wiki/Donna_Scheuren",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1973",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
-        "https://www.linkedin.com/in/donna-m-scheuren-a87a0913",
-        "https://www.palegis.us/house/members/bio/1973/rep-scheuren",
-        "https://www.repscheuren.com"
-      ]
-    },
-    {
       "id": "ocd-person/cda65f80-13e8-463c-88fa-6f5569a599bf",
       "name": "Doug Mastriano",
       "state": "PA",
@@ -1897,30 +1817,20 @@
       ]
     },
     {
-      "id": "ocd-person/c1cb6f95-37c8-4e25-802e-80387e70ad74",
-      "name": "Eddie Pashinski",
+      "id": "ocd-person/85ff64c6-12c5-4af6-be41-6e21f9500168",
+      "name": "Eileen Hartnett Albillar",
       "state": "PA",
-      "chamber": "lower",
-      "district": "121",
+      "chamber": "upper",
+      "district": "6",
       "party": "Democratic",
-      "email": "reppashinski@pahouse.net",
-      "phone": "570-825-5934",
-      "districtPhone": "570-825-5934",
       "links": [
-        "https://pahouse.com/Pashinski",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1112",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.palegis.us/house/members/bio/1112/rep-pashinski"
+        "https://www.palegis.us/senate/members/bio/2092/sen-albillar"
       ],
       "sources": [
-        "https://ballotpedia.org/Eddie_Day_Pashinski",
-        "https://en.wikipedia.org/wiki/Eddie_Day_Pashinski",
-        "https://pahouse.com/Pashinski",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1112",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.linkedin.com/in/rep-eddie-pashinski-3ba9bb12",
-        "https://www.palegis.us/house/members/bio/1112/rep-pashinski"
+        "https://ballotpedia.org/Eileen_Hartnett_Albillar",
+        "https://en.wikipedia.org/wiki/Eileen_Hartnett_Albillar",
+        "https://www.linkedin.com/in/eileen-hartnett-albillar-msw-089b663",
+        "https://www.palegis.us/senate/members/bio/2092/sen-albillar"
       ]
     },
     {
@@ -1976,6 +1886,26 @@
         "https://www.pahouse.com/fiedler",
         "https://www.pahouse.com/Fiedler/About/Biography",
         "https://www.palegis.us/house/members/bio/1861/rep-fiedler"
+      ]
+    },
+    {
+      "id": "ocd-person/977cb39a-d068-4a70-8185-87050fffb597",
+      "name": "Elizabeth Moro",
+      "state": "PA",
+      "chamber": "lower",
+      "district": "160",
+      "party": "Democratic",
+      "links": [
+        "https://www.palegis.us/house/members/bio/2083/rep-moro",
+        "https://www.pahouse.com/Moro/"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Elizabeth_Moro",
+        "https://civilgraces.com",
+        "https://en.wikipedia.org/wiki/Elizabeth_Moro",
+        "https://www.linkedin.com/in/civilgraces",
+        "https://www.pahouse.com/Moro",
+        "https://www.palegis.us/house/members/bio/2083/rep-moro"
       ]
     },
     {
@@ -2082,39 +2012,6 @@
       ]
     },
     {
-      "id": "ocd-person/611d3c65-f30f-4dde-8f80-7db4ec405a36",
-      "name": "Frank Farry",
-      "state": "PA",
-      "chamber": "upper",
-      "district": "6",
-      "party": "Republican",
-      "email": "ffarry@pasen.gov",
-      "phone": "215-638-1784",
-      "districtPhone": "215-638-1784",
-      "links": [
-        "https://senatorfarry.com/",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1169",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=1169",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/senate_bio.cfm?id=1169",
-        "https://www.palegis.us/senate/members/bio/1169/sen-farry"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Frank_Farry",
-        "https://en.wikipedia.org/wiki/Frank_Farry",
-        "https://justfacts.votesmart.org/candidate/biography/102588/frank-farry-iii",
-        "https://senatorfarry.com",
-        "https://senatorfarry.com/about",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1169",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=S&sort=alpha",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/senate_bio.cfm?id=1169",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=1169",
-        "https://www.palegis.us/senate/members/bio/1169/sen-farry"
-      ]
-    },
-    {
       "id": "ocd-person/a60da669-bae3-4e1d-a241-370a7ad2c769",
       "name": "Frank Burns",
       "state": "PA",
@@ -2148,6 +2045,8 @@
       "district": "190",
       "party": "Democratic",
       "email": "repgreen@pahouse.net",
+      "phone": "267-439-4732",
+      "districtPhone": "267-439-4732",
       "links": [
         "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1874",
         "https://www.pahouse.com/Green",
@@ -2161,36 +2060,6 @@
         "https://www.linkedin.com/in/ronigreenbuildingpower",
         "https://www.pahouse.com/Green",
         "https://www.palegis.us/house/members/bio/1874/rep-green"
-      ]
-    },
-    {
-      "id": "ocd-person/3088ff8e-d2d9-46b9-8ea3-bd35af9438c2",
-      "name": "Gary Day",
-      "state": "PA",
-      "chamber": "lower",
-      "district": "187",
-      "party": "Republican",
-      "email": "gday@pahousegop.com",
-      "phone": "610-965-9933",
-      "districtPhone": "610-965-9933",
-      "links": [
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1190",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.palegis.us/house/members/bio/1190/rep-day",
-        "https://www.staterepgaryday.com/"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Gary_Day",
-        "https://ballotpedia.org/Gary_Day_(Pennsylvania)",
-        "https://en.wikipedia.org/wiki/Gary_Day_(politician)",
-        "https://justfacts.votesmart.org/candidate/biography/102632/gary-day",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1190",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.linkedin.com/in/gary-day-9926a686",
-        "https://www.palegis.us/house/members/bio/1190/rep-day",
-        "https://www.staterepgaryday.com",
-        "https://www.staterepgaryday.com/about"
       ]
     },
     {
@@ -2230,6 +2099,7 @@
       "chamber": "lower",
       "district": "196",
       "party": "Republican",
+      "email": "gmargetas@pahousegop.com",
       "phone": "717-767-3947",
       "districtPhone": "717-767-3947",
       "links": [
@@ -2268,6 +2138,7 @@
         "https://www.linkedin.com/in/ginahackettcurryms",
         "https://www.pahouse.com/Curry",
         "https://www.pahouse.com/Curry/About/Biography",
+        "https://www.pahouse.com/Curry/Contact",
         "https://www.palegis.us/house/members/bio/1932/rep-curry"
       ]
     },
@@ -2332,30 +2203,21 @@
       ]
     },
     {
-      "id": "ocd-person/7a1f510f-12e0-4018-b6da-556b404399be",
-      "name": "Greg Vitali",
+      "id": "ocd-person/4a48a6a7-2bec-4403-8c76-604b539021e5",
+      "name": "Hadley Haas",
       "state": "PA",
       "chamber": "lower",
-      "district": "166",
+      "district": "44",
       "party": "Democratic",
-      "email": "repvitali@pahouse.net",
-      "phone": "610-789-3900",
-      "districtPhone": "610-789-3900",
       "links": [
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=210",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.pahouse.com/vitali",
-        "https://www.palegis.us/house/members/bio/210/rep-vitali"
+        "https://www.palegis.us/house/members/bio/2089/rep-haas",
+        "https://www.pahouse.com/haas/"
       ],
       "sources": [
-        "https://ballotpedia.org/Gregory_Vitali",
-        "https://en.wikipedia.org/wiki/Greg_Vitali",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=210",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.linkedin.com/in/greg-vitali-6ba94a20",
-        "https://www.pahouse.com/vitali",
-        "https://www.palegis.us/house/members/bio/210/rep-vitali"
+        "https://ballotpedia.org/Hadley_Haas",
+        "https://en.wikipedia.org/wiki/Hadley_Haas",
+        "https://www.pahouse.com/haas",
+        "https://www.palegis.us/house/members/bio/2089/rep-haas"
       ]
     },
     {
@@ -2511,29 +2373,6 @@
       ]
     },
     {
-      "id": "ocd-person/fea0b7c4-d51a-463f-964a-75722678083b",
-      "name": "James Malone",
-      "state": "PA",
-      "chamber": "upper",
-      "district": "36",
-      "party": "Democratic",
-      "email": "malone@pasenate.com",
-      "phone": "717-627-0036",
-      "districtPhone": "717-627-0036",
-      "links": [
-        "https://www.palegis.us/senate/members/bio/2061/sen-malone"
-      ],
-      "sources": [
-        "https://ballotpedia.org/James_Malone_(Pennsylvania)",
-        "https://en.wikipedia.org/wiki/James_Malone_(American_politician)",
-        "https://justfacts.votesmart.org/candidate/biography/220801/james-malone",
-        "https://www.dlcc.org/candidates/james-malone",
-        "https://www.linkedin.com/in/jamesandrewmalone",
-        "https://www.palegis.us/senate/members/bio/2061/sen-james-malone",
-        "https://www.palegis.us/senate/members/bio/2061/sen-malone"
-      ]
-    },
-    {
       "id": "ocd-person/82938e14-97ce-44f0-942f-5bd2d7c532ba",
       "name": "Jamie Barton",
       "state": "PA",
@@ -2632,34 +2471,6 @@
         "https://www.linkedin.com/in/jared-solomon-8298825",
         "https://www.pahouse.com/Solomon",
         "https://www.palegis.us/house/members/bio/1761/rep-solomon"
-      ]
-    },
-    {
-      "id": "ocd-person/ecd51b53-a59b-4b92-b203-c1d24f748cb1",
-      "name": "Jarrett Coleman",
-      "state": "PA",
-      "chamber": "upper",
-      "district": "16",
-      "party": "Republican",
-      "email": "jcoleman@pasen.gov",
-      "phone": "267-551-3744",
-      "districtPhone": "267-551-3744",
-      "links": [
-        "https://senatorcoleman.com/",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=2008",
-        "https://www.palegis.us/senate/members/bio/2008/sen-coleman"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Jarrett_Coleman",
-        "https://en.wikipedia.org/wiki/Jarrett_Coleman",
-        "https://justfacts.votesmart.org/candidate/biography/204866/jarrett-coleman",
-        "https://mrcolemangoestoharrisburg.com/about",
-        "https://senatorcoleman.com",
-        "https://senatorcoleman.com/about",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=S&sort=alpha",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=2008",
-        "https://www.linkedin.com/in/jarrett-coleman-718b7813b",
-        "https://www.palegis.us/senate/members/bio/2008/sen-coleman"
       ]
     },
     {
@@ -2798,6 +2609,24 @@
       ]
     },
     {
+      "id": "ocd-person/0a07af41-7b3a-4a1b-ad9a-9a2fd42d8e1b",
+      "name": "Jeff Warren",
+      "state": "PA",
+      "chamber": "lower",
+      "district": "137",
+      "party": "Democratic",
+      "links": [
+        "https://www.palegis.us/house/members/bio/2086/rep-j-warren",
+        "https://www.pahouse.com/JWarren/"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Jeff_Warren_(Pennsylvania_state_house_candidate)",
+        "https://www.linkedin.com/in/jeffrey-warren-885a6856",
+        "https://www.pahouse.com/JWarren",
+        "https://www.palegis.us/house/members/bio/2086/rep-j-warren"
+      ]
+    },
+    {
       "id": "ocd-person/65b852b7-0c73-487d-aaf4-2b6648fa6383",
       "name": "Jen Mazzocco",
       "state": "PA",
@@ -2913,6 +2742,24 @@
         "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
         "https://www.pahouse.com/benham",
         "https://www.palegis.us/house/members/bio/1899/rep-benham"
+      ]
+    },
+    {
+      "id": "ocd-person/d9bb5305-10fa-427a-92ba-2ceeb2f1d7dc",
+      "name": "Jessica McClay",
+      "state": "PA",
+      "chamber": "lower",
+      "district": "121",
+      "party": "Democratic",
+      "links": [
+        "https://www.palegis.us/house/members/bio/2077/rep-mcclay",
+        "https://www.pahouse.com/McClay/"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Jessica_McClay",
+        "https://en.wikipedia.org/wiki/Jessica_McClay",
+        "https://www.pahouse.com/McClay",
+        "https://www.palegis.us/house/members/bio/2077/rep-mcclay"
       ]
     },
     {
@@ -3099,34 +2946,6 @@
       ]
     },
     {
-      "id": "ocd-person/0e873ea0-c8a2-4fbb-a408-de0c5bd36de9",
-      "name": "Joe Emrick",
-      "state": "PA",
-      "chamber": "lower",
-      "district": "137",
-      "party": "Republican",
-      "email": "jemrick@pahousegop.com",
-      "phone": "484-544-0146",
-      "districtPhone": "484-544-0146",
-      "links": [
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1207",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.palegis.us/house/members/bio/1207/rep-emrick",
-        "https://www.repemrick.com/"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Joe_Emrick",
-        "https://en.wikipedia.org/wiki/Joe_Emrick",
-        "https://justfacts.votesmart.org/candidate/biography/47029/joe-emrick",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1207",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.palegis.us/house/members/bio/1207/rep-emrick",
-        "https://www.palegis.us/house/members/bio/1207/representative-joe-emrick",
-        "https://www.repemrick.com"
-      ]
-    },
-    {
       "id": "ocd-person/acc00fca-50e5-46f7-8676-d502ecfc94ac",
       "name": "Joe Hamm",
       "state": "PA",
@@ -3154,31 +2973,6 @@
         "https://www.palegis.us/house/members/bio/1904/representative-joe-hamm",
         "https://www.repjoehamm.com",
         "https://www.repjoehamm.com/"
-      ]
-    },
-    {
-      "id": "ocd-person/b1beaa5c-93d2-479e-9408-47c7687cd212",
-      "name": "Joe Hogan",
-      "state": "PA",
-      "chamber": "lower",
-      "district": "142",
-      "party": "Republican",
-      "email": "jhogan@pahousegop.com",
-      "phone": "215-942-4067",
-      "districtPhone": "215-942-4067",
-      "links": [
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1971",
-        "https://www.palegis.us/house/members/bio/1971/rep-hogan",
-        "https://www.rephogan.com/"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Joseph_Hogan_(Pennsylvania)",
-        "https://en.wikipedia.org/wiki/Joe_Hogan_(Pennsylvania_politician)",
-        "https://justfacts.votesmart.org/candidate/biography/119701/joseph-hogan",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1971",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
-        "https://www.palegis.us/house/members/bio/1971/rep-hogan",
-        "https://www.rephogan.com"
       ]
     },
     {
@@ -3345,34 +3139,6 @@
       ]
     },
     {
-      "id": "ocd-person/8c1966e4-80f4-4a98-bf55-b1de0b9705b3",
-      "name": "John Lawrence",
-      "state": "PA",
-      "chamber": "lower",
-      "district": "13",
-      "party": "Republican",
-      "email": "jlawrenc@pahousegop.com",
-      "phone": "610-869-1602",
-      "districtPhone": "610-869-1602",
-      "links": [
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1215",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.palegis.us/house/members/bio/1215/rep-lawrence",
-        "https://www.replawrence.com/"
-      ],
-      "sources": [
-        "https://ballotpedia.org/John_Lawrence_(Pennsylvania)",
-        "https://en.wikipedia.org/wiki/John_Lawrence_(Pennsylvania_politician)",
-        "https://justfacts.votesmart.org/candidate/biography/60111/john-lawrence",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1215",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.linkedin.com/in/john-lawrence-0710327",
-        "https://www.palegis.us/house/members/bio/1215/rep-lawrence",
-        "https://www.replawrence.com"
-      ]
-    },
-    {
       "id": "ocd-person/b6a10f6b-3f2e-42df-adf9-7184222af2c2",
       "name": "John Schlegel",
       "state": "PA",
@@ -3407,8 +3173,6 @@
       "district": "9",
       "party": "Democratic",
       "email": "kane@pasenate.com",
-      "phone": "610-447-5845",
-      "districtPhone": "610-447-5845",
       "links": [
         "https://pasenatorkane.com/",
         "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=1925",
@@ -3658,6 +3422,25 @@
       ]
     },
     {
+      "id": "ocd-person/0320f786-ac49-4c38-9b4d-5f2566d9c05f",
+      "name": "Judy Trombetta",
+      "state": "PA",
+      "chamber": "lower",
+      "district": "166",
+      "party": "Democratic",
+      "email": "reptrombetta@pahouse.net",
+      "links": [
+        "https://www.palegis.us/house/members/bio/2085/rep-trombetta",
+        "https://www.pahouse.com/Trombetta/"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Judy_Trombetta",
+        "https://www.linkedin.com/in/judy-trombetta-7797756b",
+        "https://www.pahouse.com/Trombetta",
+        "https://www.palegis.us/house/members/bio/2085/rep-trombetta"
+      ]
+    },
+    {
       "id": "ocd-person/b6ed7151-9ea4-4828-b639-785f9e358eb1",
       "name": "Judy Ward",
       "state": "PA",
@@ -3740,34 +3523,6 @@
       ]
     },
     {
-      "id": "ocd-person/26925ace-f614-409d-80a2-9b6a42e7ddb5",
-      "name": "K.C. Tomlinson",
-      "state": "PA",
-      "chamber": "lower",
-      "district": "18",
-      "party": "Republican",
-      "email": "ktomlinson@pahousegop.com",
-      "phone": "215-750-1017",
-      "districtPhone": "215-750-1017",
-      "links": [
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1876",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.palegis.us/house/members/bio/1876/rep-tomlinson",
-        "https://www.reptomlinson.com/"
-      ],
-      "sources": [
-        "https://ballotpedia.org/K.C._Tomlinson",
-        "https://en.wikipedia.org/wiki/K.C._Tomlinson",
-        "https://justfacts.votesmart.org/candidate/biography/189908/kathleen-tomlinson",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1876",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.palegis.us/house/members/bio/1876/rep-tomlinson",
-        "https://www.palegis.us/house/members/bio/1876/representative-kathleen-tomlinson",
-        "https://www.reptomlinson.com"
-      ]
-    },
-    {
       "id": "ocd-person/36348b5e-47fe-404a-b6c3-99359115846c",
       "name": "Kathy Rapp",
       "state": "PA",
@@ -3819,27 +3574,6 @@
         "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/senators_alpha.cfm",
         "https://www.palegis.us/senate/members/bio/1802/sen-muth",
         "https://www.senatormuth.com"
-      ]
-    },
-    {
-      "id": "ocd-person/99c32bc9-33c2-4394-94e6-2f9d0ff43133",
-      "name": "Keith Harris",
-      "state": "PA",
-      "chamber": "lower",
-      "district": "195",
-      "party": "Democratic",
-      "email": "kharris@pahouse.net",
-      "phone": "215-684-3738",
-      "districtPhone": "215-684-3738",
-      "links": [
-        "https://www.pahouse.com/KHarris/",
-        "https://www.palegis.us/house/members/bio/2020/rep-kharris"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Keith_S._Harris_(Pennsylvania)",
-        "https://en.wikipedia.org/wiki/Keith_Harris_(politician)",
-        "https://www.pahouse.com/KHarris",
-        "https://www.palegis.us/house/members/bio/2020/rep-kharris"
       ]
     },
     {
@@ -3924,6 +3658,23 @@
         "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/senators_alpha.cfm",
         "https://www.linkedin.com/in/kim-ward-1a348618",
         "https://www.palegis.us/senate/members/bio/1188/sen-k-ward"
+      ]
+    },
+    {
+      "id": "ocd-person/df6fc854-79f6-4507-ad86-a6f9d655f90d",
+      "name": "Kristin Egan",
+      "state": "PA",
+      "chamber": "lower",
+      "district": "142",
+      "party": "Democratic",
+      "links": [
+        "https://www.palegis.us/house/members/bio/2090/rep-egan",
+        "https://www.pahouse.com/Egan/"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Kristin_Egan",
+        "https://www.pahouse.com/Egan",
+        "https://www.palegis.us/house/members/bio/2090/rep-egan"
       ]
     },
     {
@@ -4107,6 +3858,7 @@
         "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1735",
         "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
         "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
+        "https://www.linkedin.com/in/leanne-krueger-5726563",
         "https://www.linkedin.com/in/leanne-krueger-braneky-5726563",
         "https://www.pahouse.com/Krueger",
         "https://www.pahouse.com/Krueger/About/Biography",
@@ -4339,6 +4091,24 @@
       ]
     },
     {
+      "id": "ocd-person/0120322d-c73e-43a8-beda-9bc0439ecb08",
+      "name": "Madelyn Alvarino",
+      "state": "PA",
+      "chamber": "lower",
+      "district": "13",
+      "party": "Democratic",
+      "links": [
+        "https://www.palegis.us/house/members/bio/2087/rep-alvarino",
+        "https://www.pahouse.com/Alvarino/"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Madelyn_Alvarino",
+        "https://en.wikipedia.org/wiki/Madelyn_Alvarino",
+        "https://www.pahouse.com/Alvarino",
+        "https://www.palegis.us/house/members/bio/2087/rep-alvarino"
+      ]
+    },
+    {
       "id": "ocd-person/96711736-a47d-4bd6-bcc3-92297ec01516",
       "name": "Malcolm Kenyatta",
       "state": "PA",
@@ -4471,6 +4241,24 @@
       ]
     },
     {
+      "id": "ocd-person/26d1c817-642d-4491-804d-eb3dde34104c",
+      "name": "Margaret Burke",
+      "state": "PA",
+      "chamber": "lower",
+      "district": "147",
+      "party": "Democratic",
+      "links": [
+        "https://www.palegis.us/house/members/bio/2082/rep-burke",
+        "https://www.pahouse.com/Burke/"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Margaret_Burke",
+        "https://en.wikipedia.org/wiki/Margaret_Burke_(politician)",
+        "https://www.pahouse.com/Burke",
+        "https://www.palegis.us/house/members/bio/2082/rep-burke"
+      ]
+    },
+    {
       "id": "ocd-person/323c52e8-f841-4a0b-a49e-91103949fbc8",
       "name": "Maria Collett",
       "state": "PA",
@@ -4526,6 +4314,23 @@
         "https://www.palegis.us/house/members/bio/1209/rep-gillen",
         "https://www.palegis.us/house/members/bio/1209/representative-mark-gillen",
         "https://www.repgillen.com"
+      ]
+    },
+    {
+      "id": "ocd-person/a9cb78b3-a613-438e-b8d0-d9002364b170",
+      "name": "Mark Pinsley",
+      "state": "PA",
+      "chamber": "upper",
+      "district": "16",
+      "party": "Democratic",
+      "links": [
+        "https://www.palegis.us/senate/members/bio/2095/sen-pinsley"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Mark_Pinsley",
+        "https://en.wikipedia.org/wiki/Mark_Pinsley",
+        "https://www.linkedin.com/in/mpinsley",
+        "https://www.palegis.us/senate/members/bio/2095/sen-pinsley"
       ]
     },
     {
@@ -4641,35 +4446,6 @@
       ]
     },
     {
-      "id": "ocd-person/2b9c199b-dd4e-477a-a5d0-849180c956a0",
-      "name": "Mary Jo Daley",
-      "state": "PA",
-      "chamber": "lower",
-      "district": "148",
-      "party": "Democratic",
-      "email": "repmaryjodaley@pahouse.net",
-      "phone": "610-832-1679",
-      "districtPhone": "610-832-1679",
-      "links": [
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1622",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.pahouse.com/MDaley/",
-        "https://www.palegis.us/house/members/bio/1622/rep-daley"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Mary_Jo_Daley",
-        "https://en.wikipedia.org/wiki/Mary_Jo_Daley",
-        "https://justfacts.votesmart.org/candidate/biography/143452/mary-jo-daley",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1622",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.linkedin.com/in/mary-jo-daley-21a87722",
-        "https://www.pahouse.com/MDaley",
-        "https://www.palegis.us/house/members/bio/1622/rep-daley",
-        "https://www.palegis.us/house/members/bio/1622/rep-mary-jo-daley"
-      ]
-    },
-    {
       "id": "ocd-person/ac9d319c-4df3-489a-890e-f7daba8c4bda",
       "name": "Mary Isaacson",
       "state": "PA",
@@ -4753,6 +4529,40 @@
       ]
     },
     {
+      "id": "ocd-person/c7850785-1f1b-489e-b38a-95e5a026030a",
+      "name": "Megan Griffin-Shelley",
+      "state": "PA",
+      "chamber": "lower",
+      "district": "148",
+      "party": "Democratic",
+      "links": [
+        "https://www.palegis.us/house/members/bio/2072/rep-griffin-shelley",
+        "https://www.pahouse.com/Griffin-Shelley/"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Megan_Griffin-Shelley",
+        "https://en.wikipedia.org/wiki/Megan_Griffin-Shelley",
+        "https://www.linkedin.com/in/megangs",
+        "https://www.pahouse.com/Griffin-Shelley",
+        "https://www.palegis.us/house/members/bio/2072/rep-griffin-shelley"
+      ]
+    },
+    {
+      "id": "ocd-person/7da79e00-1a0d-4ea4-aadc-bff4a72ec0f6",
+      "name": "Melissa Brewer",
+      "state": "PA",
+      "chamber": "lower",
+      "district": "130",
+      "party": "Republican",
+      "links": [
+        "https://www.palegis.us/house/members/bio/2069/rep-brewer"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Melissa_Brewer",
+        "https://www.palegis.us/house/members/bio/2069/rep-brewer"
+      ]
+    },
+    {
       "id": "ocd-person/610a353c-8973-48ea-a4d4-dac21efc3422",
       "name": "Missy Cerrato",
       "state": "PA",
@@ -4803,6 +4613,25 @@
         "https://www.pahouse.com/shusterman",
         "https://www.pahouse.com/Shusterman/About/Biography",
         "https://www.palegis.us/house/members/bio/1851/rep-shusterman"
+      ]
+    },
+    {
+      "id": "ocd-person/63af6c8c-2104-4a0b-b27d-f659cf69d968",
+      "name": "Meriam Sabih",
+      "state": "PA",
+      "chamber": "lower",
+      "district": "131",
+      "party": "Democratic",
+      "links": [
+        "https://www.palegis.us/house/members/bio/2091/rep-sabih",
+        "https://www.pahouse.com/Sabih/"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Meriam_Sabih",
+        "https://en.wikipedia.org/wiki/Meriam_Sabih",
+        "https://www.linkedin.com/in/meriam-sabih",
+        "https://www.pahouse.com/Sabih",
+        "https://www.palegis.us/house/members/bio/2091/rep-sabih"
       ]
     },
     {
@@ -4942,33 +4771,6 @@
         "https://www.linkedin.com/in/mike-jones-96221a4",
         "https://www.palegis.us/house/members/bio/1842/rep-m-jones",
         "https://www.repmikejones.com"
-      ]
-    },
-    {
-      "id": "ocd-person/b4559406-2139-4c7c-9ce9-7a2a604a8a95",
-      "name": "Milou Mackenzie",
-      "state": "PA",
-      "chamber": "lower",
-      "district": "131",
-      "party": "Republican",
-      "email": "mmackenzie@pahousegop.com",
-      "phone": "215-679-3152",
-      "districtPhone": "215-679-3152",
-      "links": [
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1909",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.palegis.us/house/members/bio/1909/rep-m-mackenzie",
-        "https://www.repmiloumackenziepa.com/"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Milou_Mackenzie",
-        "https://en.wikipedia.org/wiki/Milou_Mackenzie",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1909",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.palegis.us/house/members/bio/1909/rep-m-mackenzie",
-        "https://www.repmiloumackenziepa.com",
-        "https://www.repmiloumackenziepa.com/"
       ]
     },
     {
@@ -5175,7 +4977,6 @@
         "https://pasenatornick.com/",
         "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1900",
         "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.pahouse.com/pisciottano/",
         "https://www.palegis.us/house/members/bio/1900/rep-pisciottano",
         "https://www.palegis.us/senate/members/bio/1900/sen-pisciottano"
       ],
@@ -5187,10 +4988,29 @@
         "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1900",
         "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
         "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
+        "https://www.linkedin.com/in/nick-pisciottano",
         "https://www.linkedin.com/in/nick-pisciottano-cpa-38670541",
         "https://www.pahouse.com/pisciottano",
         "https://www.palegis.us/house/members/bio/1900/rep-pisciottano",
         "https://www.palegis.us/senate/members/bio/1900/sen-pisciottano"
+      ]
+    },
+    {
+      "id": "ocd-person/af38be09-4e61-4853-8502-e359404e6f31",
+      "name": "Nicky Woods",
+      "state": "PA",
+      "chamber": "lower",
+      "district": "98",
+      "party": "Republican",
+      "links": [
+        "https://www.palegis.us/house/members/bio/2078/rep-woods",
+        "https://www.repwoods.com/"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Nicky_Woods",
+        "https://en.wikipedia.org/wiki/Nicky_Woods",
+        "https://www.palegis.us/house/members/bio/2078/rep-woods",
+        "https://www.repwoods.com"
       ]
     },
     {
@@ -5361,7 +5181,6 @@
         "https://pasenatorkim.com/",
         "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1636",
         "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.pahouse.com/Kim/",
         "https://www.palegis.us/house/members/bio/1636/rep-kim",
         "https://www.palegis.us/senate/members/bio/1636/sen-kim"
       ],
@@ -5546,6 +5365,23 @@
       ]
     },
     {
+      "id": "ocd-person/f5e62c86-58b8-40f2-a89d-5ba1cc4cea4b",
+      "name": "Rachel Cuevas",
+      "state": "PA",
+      "chamber": "lower",
+      "district": "187",
+      "party": "Democratic",
+      "links": [
+        "https://www.pahouse.com/Cuevas/"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Rachel_Cuevas",
+        "https://en.wikipedia.org/wiki/Rachel_Cuevas",
+        "https://www.linkedin.com/in/rachel-cuevas-99a46530",
+        "https://www.pahouse.com/Cuevas"
+      ]
+    },
+    {
       "id": "ocd-person/a737f4d4-5b45-469b-8d51-98c7aa78183a",
       "name": "Regina Young",
       "state": "PA",
@@ -5637,8 +5473,8 @@
       "district": "89",
       "party": "Republican",
       "email": "rkauffma@pahousegop.com",
-      "phone": "717-532-1707",
-      "districtPhone": "717-532-1707",
+      "phone": "717-264-3943",
+      "districtPhone": "717-264-3943",
       "links": [
         "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1022",
         "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
@@ -5788,40 +5624,6 @@
       ]
     },
     {
-      "id": "ocd-person/3e2840e6-f904-43be-911e-235b906458a5",
-      "name": "Rosemary Brown",
-      "state": "PA",
-      "chamber": "upper",
-      "district": "40",
-      "party": "Republican",
-      "email": "rbrown@pasen.gov",
-      "phone": "570-213-5705",
-      "districtPhone": "570-213-5705",
-      "links": [
-        "https://senatorbrown40.com/",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1200",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=1200",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/senate_bio.cfm?id=1200",
-        "https://www.palegis.us/senate/members/bio/1200/sen-brown"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Rosemary_Brown",
-        "https://en.wikipedia.org/wiki/Rosemary_Brown_(American_politician)",
-        "https://justfacts.votesmart.org/candidate/119664/rosemary-brown",
-        "https://justfacts.votesmart.org/candidate/biography/119664/rosemary-brown",
-        "https://senatorbrown40.com",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1200",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=S&sort=alpha",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/senate_bio.cfm?id=1200",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=1200",
-        "https://www.linkedin.com/in/rosemary-m-brown-5b142221",
-        "https://www.palegis.us/senate/members/bio/1200/sen-brown"
-      ]
-    },
-    {
       "id": "ocd-person/5348e28d-bbbe-493f-8f77-a509cb315abe",
       "name": "Russ Diamond",
       "state": "PA",
@@ -5904,6 +5706,25 @@
         "https://www.linkedin.com/in/ryan-warner-20519140",
         "https://www.palegis.us/house/members/bio/1708/rep-warner",
         "https://www.repwarner.com"
+      ]
+    },
+    {
+      "id": "ocd-person/d17c0884-ebd9-4d22-917d-ca634f0c594a",
+      "name": "Sara Agerton",
+      "state": "PA",
+      "chamber": "lower",
+      "district": "88",
+      "party": "Democratic",
+      "email": "repagerton@pahouse.net",
+      "links": [
+        "https://www.pahouse.com/Agerton/",
+        "https://www.palegis.us/house/members/bio/2071/rep-agerton"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Sara_Agerton",
+        "https://www.linkedin.com/in/sara-agerton-b8b36b14",
+        "https://www.pahouse.com/Agerton",
+        "https://www.palegis.us/house/members/bio/2071/rep-agerton"
       ]
     },
     {
@@ -6014,6 +5835,23 @@
       ]
     },
     {
+      "id": "ocd-person/327f6705-9250-4f8c-aa01-0c7bea0c3970",
+      "name": "Scott Timko",
+      "state": "PA",
+      "chamber": "lower",
+      "district": "12",
+      "party": "Republican",
+      "links": [
+        "https://www.palegis.us/house/members/bio/2076/rep-timko",
+        "https://www.reptimko.com/"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Scott_Timko",
+        "https://www.palegis.us/house/members/bio/2076/rep-timko",
+        "https://www.reptimko.com"
+      ]
+    },
+    {
       "id": "ocd-person/d8624d56-a38e-4918-98ac-d7795569ad06",
       "name": "Sean Dougherty",
       "state": "PA",
@@ -6066,58 +5904,21 @@
       ]
     },
     {
-      "id": "ocd-person/7c0b9792-8ece-4ae8-b0f3-f5d4b79ff9f1",
-      "name": "Shelby Labs",
+      "id": "ocd-person/6447639c-c00e-48f2-a76f-48768bb211d7",
+      "name": "Sierra McNeil",
       "state": "PA",
       "chamber": "lower",
-      "district": "143",
-      "party": "Republican",
-      "email": "slabs@pahousegop.com",
-      "phone": "215-489-2126",
-      "districtPhone": "215-489-2126",
+      "district": "195",
+      "party": "Democratic",
       "links": [
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1911",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.palegis.us/house/members/bio/1911/rep-labs",
-        "https://www.repshelbylabs.net/"
+        "https://www.palegis.us/house/members/bio/2073/rep-s-mcneil",
+        "https://www.pahouse.com/McNeil/"
       ],
       "sources": [
-        "https://ballotpedia.org/Shelby_Labs",
-        "https://en.wikipedia.org/wiki/Shelby_Labs",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1911",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.palegis.us/house/members/bio/1911/rep-labs",
-        "https://www.repshelbylabs.net"
-      ]
-    },
-    {
-      "id": "ocd-person/9e4954ab-971c-4620-9f9d-ebb68311e3f1",
-      "name": "Sheryl Delozier",
-      "state": "PA",
-      "chamber": "lower",
-      "district": "88",
-      "party": "Republican",
-      "email": "sdelozie@pahousegop.com",
-      "phone": "717-761-4665",
-      "districtPhone": "717-761-4665",
-      "links": [
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1167",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.palegis.us/house/members/bio/1167/rep-delozier",
-        "https://www.repdelozier.com/"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Sheryl_Delozier",
-        "https://en.wikipedia.org/wiki/Sheryl_M._Delozier",
-        "https://justfacts.votesmart.org/candidate/biography/102563/sheryl-delozier",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1167",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.linkedin.com/in/sheryl-delozier-913534b",
-        "https://www.palegis.us/house/members/bio/1167/rep-delozier",
-        "https://www.repdelozier.com",
-        "https://www.repdelozier.com/about"
+        "https://ballotpedia.org/Sierra_McNeil",
+        "https://www.linkedin.com/in/sierra-mcneil-msw-86a06bb7",
+        "https://www.pahouse.com/McNeil",
+        "https://www.palegis.us/house/members/bio/2073/rep-s-mcneil"
       ]
     },
     {
@@ -6423,6 +6224,25 @@
       ]
     },
     {
+      "id": "ocd-person/d6bd55e5-e960-401e-bbe7-6abb0043a745",
+      "name": "Tim Hayes",
+      "state": "PA",
+      "chamber": "lower",
+      "district": "143",
+      "party": "Democratic",
+      "links": [
+        "https://www.palegis.us/house/members/bio/2074/rep-hayes",
+        "https://www.pahouse.com/Hayes/"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Tim_Hayes_(Pennsylvania)",
+        "https://en.wikipedia.org/wiki/Tim_Hayes_(politician)",
+        "https://www.linkedin.com/in/tim-hayes-mpa",
+        "https://www.pahouse.com/Hayes",
+        "https://www.palegis.us/house/members/bio/2074/rep-hayes"
+      ]
+    },
+    {
       "id": "ocd-person/686cdc9c-8133-4c1b-a7f0-34b420884559",
       "name": "Tim Twardzik",
       "state": "PA",
@@ -6595,15 +6415,13 @@
       "id": "ocd-person/7f6b3c0e-4446-4243-ae49-d2d33ab30273",
       "name": "Tom Jones",
       "state": "PA",
-      "chamber": "lower",
-      "district": "98",
+      "chamber": "upper",
+      "district": "36",
       "party": "Republican",
-      "email": "tjones@pahousegop.com",
-      "phone": "717-367-5525",
-      "districtPhone": "717-367-5525",
       "links": [
         "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1957",
         "https://www.palegis.us/house/members/bio/1957/rep-t-jones",
+        "https://www.palegis.us/senate/members/bio/1957/sen-jones",
         "https://www.reptomjones.com/"
       ],
       "sources": [
@@ -6613,66 +6431,8 @@
         "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1957",
         "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
         "https://www.palegis.us/house/members/bio/1957/rep-t-jones",
+        "https://www.palegis.us/senate/members/bio/1957/sen-jones",
         "https://www.reptomjones.com"
-      ]
-    },
-    {
-      "id": "ocd-person/d9ad47a6-7e74-45f2-93a5-1b7e40ad36db",
-      "name": "Tracy Pennycuick",
-      "state": "PA",
-      "chamber": "upper",
-      "district": "24",
-      "party": "Republican",
-      "email": "tpennycuick@pasen.gov",
-      "phone": "215-541-2388",
-      "districtPhone": "215-541-2388",
-      "links": [
-        "https://senatorpennycuick.com/",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1912",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=1912",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/senate_bio.cfm?id=1912",
-        "https://www.palegis.us/senate/members/bio/1912/sen-pennycuick"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Tracy_Pennycuick",
-        "https://en.wikipedia.org/wiki/Tracy_Pennycuick",
-        "https://senatorpennycuick.com",
-        "https://senatorpennycuick.com/about",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1912",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=S&sort=alpha",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/senate_bio.cfm?id=1912",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=1912",
-        "https://www.linkedin.com/in/tracy-pennycuick-1219371b",
-        "https://www.linkedin.com/in/tracy-pennycuick-627ab8260",
-        "https://www.palegis.us/senate/members/bio/1912/sen-pennycuick"
-      ]
-    },
-    {
-      "id": "ocd-person/590df273-5587-46bd-98dc-f3943cd1ddd8",
-      "name": "Valerie Gaydos",
-      "state": "PA",
-      "chamber": "lower",
-      "district": "44",
-      "party": "Republican",
-      "email": "vgaydos@pahousegop.com",
-      "phone": "412-262-3780",
-      "districtPhone": "412-262-3780",
-      "links": [
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1831",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.palegis.us/house/members/bio/1831/rep-gaydos"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Valerie_Gaydos",
-        "https://en.wikipedia.org/wiki/Valerie_Gaydos",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1831",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/mbrList.cfm?body=H&sort=alpha",
-        "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/representatives_alpha.cfm",
-        "https://www.linkedin.com/in/valeriegaydos",
-        "https://www.palegis.us/house/members/bio/1831/rep-gaydos"
       ]
     },
     {

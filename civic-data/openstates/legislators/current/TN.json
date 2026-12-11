@@ -3,10 +3,10 @@
   "name": "Tennessee",
   "sourceUrl": "https://data.openstates.org/people/current/tn.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
-  "count": 132,
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
+  "count": 131,
   "upperCount": 33,
-  "lowerCount": 99,
+  "lowerCount": 98,
   "legislators": [
     {
       "id": "ocd-person/b3bd4f95-946f-4b4b-b58f-ab78345847b7",
@@ -1328,31 +1328,6 @@
         "https://justfacts.votesmart.org/candidate/biography/206893/jody-barrett",
         "https://wapp.capitol.tn.gov/apps/LegislatorInfo/directory.aspx?chamber=H",
         "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H69"
-      ]
-    },
-    {
-      "id": "ocd-person/7a3177a1-118c-48ce-bbb8-17ebb1240e00",
-      "name": "Joe Towns",
-      "state": "TN",
-      "chamber": "lower",
-      "district": "84",
-      "party": "Democratic",
-      "email": "rep.joe.towns@capitol.tn.gov",
-      "links": [
-        "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H84",
-        "https://wapp.capitol.tn.gov/apps/legislatorinfo/member?district=H84",
-        "https://www.capitol.tn.gov/house/members/h84.html"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Joe_Towns_Jr.",
-        "https://en.wikipedia.org/wiki/Joe_Towns",
-        "https://justfacts.votesmart.org/candidate/biography/24457/joe-towns-jr",
-        "https://wapp.capitol.tn.gov/apps/LegislatorInfo/directory.aspx?chamber=H",
-        "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H84",
-        "https://wapp.capitol.tn.gov/apps/legislatorinfo/member?district=H84",
-        "https://www.capitol.tn.gov/house/members",
-        "https://www.capitol.tn.gov/house/members/",
-        "https://www.capitol.tn.gov/house/members/h84.html"
       ]
     },
     {

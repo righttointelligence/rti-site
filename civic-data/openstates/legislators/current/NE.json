@@ -3,7 +3,7 @@
   "name": "Nebraska",
   "sourceUrl": "https://data.openstates.org/people/current/ne.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
   "count": 49,
   "upperCount": 49,
   "lowerCount": 0,
@@ -37,7 +37,7 @@
       "chamber": "upper",
       "district": "40",
       "party": "Nonpartisan",
-      "email": "bdekay@leg.ne.gov",
+      "email": "barry.dekay@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=40"
       ],
@@ -57,7 +57,7 @@
       "chamber": "upper",
       "district": "21",
       "party": "Nonpartisan",
-      "email": "bballard@leg.ne.gov",
+      "email": "beau.ballard@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=21",
         "https://www.beauballard.com/"
@@ -79,7 +79,7 @@
       "chamber": "upper",
       "district": "16",
       "party": "Nonpartisan",
-      "email": "bhansen@leg.ne.gov",
+      "email": "ben.hansen@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=16",
         "https://news.legislature.ne.gov/dist16",
@@ -106,7 +106,7 @@
       "chamber": "upper",
       "district": "49",
       "party": "Nonpartisan",
-      "email": "bandersen@leg.ne.gov",
+      "email": "bob.andersen@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=49"
       ],
@@ -183,7 +183,7 @@
       "chamber": "upper",
       "district": "18",
       "party": "Nonpartisan",
-      "email": "carmendariz@leg.ne.gov",
+      "email": "christy.armendariz@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=18"
       ],
@@ -202,7 +202,7 @@
       "chamber": "upper",
       "district": "33",
       "party": "Nonpartisan",
-      "email": "dlonowski@leg.ne.gov",
+      "email": "dan.lonowski@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=33"
       ],
@@ -221,10 +221,9 @@
       "chamber": "upper",
       "district": "35",
       "party": "Nonpartisan",
-      "email": "dquick@leg.ne.gov",
+      "email": "dan.quick@leg.ne.gov",
       "links": [
-        "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=35",
-        "https://news.legislature.ne.gov/dist35"
+        "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=35"
       ],
       "sources": [
         "https://ballotpedia.org/Dan_Quick",
@@ -241,7 +240,7 @@
       "chamber": "upper",
       "district": "46",
       "party": "Nonpartisan",
-      "email": "dconrad@leg.ne.gov",
+      "email": "danielle.conrad@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=46"
       ],
@@ -259,7 +258,7 @@
       "chamber": "upper",
       "district": "38",
       "party": "Nonpartisan",
-      "email": "dmurman@leg.ne.gov",
+      "email": "dave.murman@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=38",
         "https://news.legislature.ne.gov/dist38",
@@ -301,7 +300,7 @@
       "chamber": "upper",
       "district": "29",
       "party": "Nonpartisan",
-      "email": "ebostar@leg.ne.gov",
+      "email": "eliot.bostar@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=29",
         "https://news.legislature.ne.gov/dist29/"
@@ -343,7 +342,7 @@
       "chamber": "upper",
       "district": "26",
       "party": "Nonpartisan",
-      "email": "gdungan@leg.ne.gov",
+      "email": "george.dungan@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=26"
       ],
@@ -363,7 +362,7 @@
       "chamber": "upper",
       "district": "17",
       "party": "Nonpartisan",
-      "email": "gmeyer@leg.ne.gov",
+      "email": "glen.meyer@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=17"
       ],
@@ -400,7 +399,7 @@
       "chamber": "upper",
       "district": "28",
       "party": "Nonpartisan",
-      "email": "jraybould@leg.ne.gov",
+      "email": "jane.raybould@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=28"
       ],
@@ -458,7 +457,7 @@
       "chamber": "upper",
       "district": "14",
       "party": "Nonpartisan",
-      "email": "jarch@leg.ne.gov",
+      "email": "john.arch@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=14",
         "https://news.legislature.ne.gov/dist14",
@@ -484,7 +483,7 @@
       "chamber": "upper",
       "district": "9",
       "party": "Nonpartisan",
-      "email": "jcavanaugh@leg.ne.gov",
+      "email": "john.cavanaugh@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=9",
         "https://news.legislature.ne.gov/dist09/"
@@ -507,7 +506,7 @@
       "chamber": "upper",
       "district": "20",
       "party": "Nonpartisan",
-      "email": "jfredrickson@leg.ne.gov",
+      "email": "john.fredrickson@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=20"
       ],
@@ -527,10 +526,9 @@
       "chamber": "upper",
       "district": "31",
       "party": "Nonpartisan",
-      "email": "kkauth@leg.ne.gov",
+      "email": "kathleen.kauth@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=31",
-        "https://news.legislature.ne.gov/dist31/",
         "https://www.nebraskalegislature.gov/senators/landing-pages/index.php?District=31"
       ],
       "sources": [
@@ -553,7 +551,7 @@
       "chamber": "upper",
       "district": "34",
       "party": "Nonpartisan",
-      "email": "llippincott@leg.ne.gov",
+      "email": "loren.lippincott@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=34"
       ],
@@ -572,7 +570,7 @@
       "chamber": "upper",
       "district": "6",
       "party": "Nonpartisan",
-      "email": "mcavanaugh@leg.ne.gov",
+      "email": "machaela.cavanaugh@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=6",
         "https://news.legislature.ne.gov/dist06",
@@ -615,7 +613,7 @@
       "chamber": "upper",
       "district": "8",
       "party": "Nonpartisan",
-      "email": "mhunt@leg.ne.gov",
+      "email": "megan.hunt@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=8",
         "https://news.legislature.ne.gov/dist08",
@@ -641,7 +639,7 @@
       "chamber": "upper",
       "district": "12",
       "party": "Nonpartisan",
-      "email": "mriepe@leg.ne.gov",
+      "email": "merv.riepe@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=12"
       ],
@@ -651,6 +649,7 @@
         "https://justfacts.votesmart.org/candidate/biography/148457/merv-riepe",
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=12",
         "https://nebraskalegislature.gov/senators/senator_list.php",
+        "https://news.legislature.ne.gov/dist12",
         "https://www.linkedin.com/in/mervin-riepe-ba052311"
       ]
     },
@@ -661,7 +660,7 @@
       "chamber": "upper",
       "district": "42",
       "party": "Nonpartisan",
-      "email": "mjacobson@leg.ne.gov",
+      "email": "mike.jacobson@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=42",
         "https://news.legislature.ne.gov/dist42/"
@@ -707,7 +706,7 @@
       "chamber": "upper",
       "district": "30",
       "party": "Nonpartisan",
-      "email": "mdorn@leg.ne.gov",
+      "email": "myron.dorn@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=30",
         "https://news.legislature.ne.gov/dist30",
@@ -730,7 +729,7 @@
       "chamber": "upper",
       "district": "47",
       "party": "Nonpartisan",
-      "email": "pstrommen@leg.ne.gov",
+      "email": "paul.strommen@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=47"
       ],
@@ -748,7 +747,7 @@
       "chamber": "upper",
       "district": "4",
       "party": "Nonpartisan",
-      "email": "bvongillern@leg.ne.gov",
+      "email": "brad.vongillern@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=4"
       ],
@@ -768,7 +767,7 @@
       "chamber": "upper",
       "district": "36",
       "party": "Nonpartisan",
-      "email": "rholdcroft@leg.ne.gov",
+      "email": "rick.holdcroft@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=36"
       ],
@@ -787,7 +786,7 @@
       "chamber": "upper",
       "district": "45",
       "party": "Nonpartisan",
-      "email": "rsanders@leg.ne.gov",
+      "email": "rita.sanders@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=45",
         "https://news.legislature.ne.gov/dist45/"
@@ -810,7 +809,7 @@
       "chamber": "upper",
       "district": "2",
       "party": "Nonpartisan",
-      "email": "rclements@leg.ne.gov",
+      "email": "robert.clements@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=2",
         "https://news.legislature.ne.gov/dist02",
@@ -834,7 +833,7 @@
       "chamber": "upper",
       "district": "19",
       "party": "Nonpartisan",
-      "email": "rdover@leg.ne.gov",
+      "email": "robert.dover@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=19"
       ],
@@ -854,7 +853,7 @@
       "chamber": "upper",
       "district": "37",
       "party": "Nonpartisan",
-      "email": "sclouse@leg.ne.gov",
+      "email": "stan.clouse@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=37"
       ],
@@ -873,7 +872,7 @@
       "chamber": "upper",
       "district": "43",
       "party": "Nonpartisan",
-      "email": "tstorer@leg.ne.gov",
+      "email": "tanya.storer@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=43"
       ],
@@ -892,7 +891,7 @@
       "chamber": "upper",
       "district": "44",
       "party": "Nonpartisan",
-      "email": "tibach@leg.ne.gov",
+      "email": "teresa.ibach@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=44"
       ],
@@ -912,7 +911,7 @@
       "chamber": "upper",
       "district": "11",
       "party": "Nonpartisan",
-      "email": "tmckinney@leg.ne.gov",
+      "email": "terrell.mckinney@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=11",
         "https://news.legislature.ne.gov/dist11/"
@@ -935,7 +934,7 @@
       "chamber": "upper",
       "district": "32",
       "party": "Nonpartisan",
-      "email": "tbrandt@leg.ne.gov",
+      "email": "tom.brandt@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=32",
         "https://news.legislature.ne.gov/dist32",
@@ -958,7 +957,7 @@
       "chamber": "upper",
       "district": "39",
       "party": "Nonpartisan",
-      "email": "tsorrentino@leg.ne.gov",
+      "email": "tony.sorrentino@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=39"
       ],
@@ -977,7 +976,7 @@
       "chamber": "upper",
       "district": "3",
       "party": "Nonpartisan",
-      "email": "vrountree@leg.ne.gov",
+      "email": "victor.rountree@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=3"
       ],
@@ -995,7 +994,7 @@
       "chamber": "upper",
       "district": "10",
       "party": "Nonpartisan",
-      "email": "wdeboer@leg.ne.gov",
+      "email": "wendy.deboer@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=10",
         "https://news.legislature.ne.gov/dist10",
@@ -1019,7 +1018,7 @@
       "chamber": "upper",
       "district": "15",
       "party": "Nonpartisan",
-      "email": "dwordekemper@leg.ne.gov",
+      "email": "dave.wordekemper@leg.ne.gov",
       "links": [
         "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=15"
       ],

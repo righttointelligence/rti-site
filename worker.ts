@@ -1,5 +1,7 @@
 import puppeteer from "@cloudflare/puppeteer";
 import { COUNTRY_CODES } from "./src/data/countries";
+import { VALID_STATES } from "./tools/civic-data/lib/states";
+import { FederalLookupError, resolveFederalLawmakers } from "./src/lib/federalLawmakers";
 
 type Env = {
   ACTIONS_DB: D1Database;
@@ -24,58 +26,6 @@ type D1PreparedStatement = {
   all<T = unknown>(): Promise<{ results?: T[] }>;
 };
 
-const VALID_STATES = new Set([
-  "AL",
-  "AK",
-  "AZ",
-  "AR",
-  "CA",
-  "CO",
-  "CT",
-  "DE",
-  "FL",
-  "GA",
-  "HI",
-  "ID",
-  "IL",
-  "IN",
-  "IA",
-  "KS",
-  "KY",
-  "LA",
-  "ME",
-  "MD",
-  "MA",
-  "MI",
-  "MN",
-  "MS",
-  "MO",
-  "MT",
-  "NE",
-  "NV",
-  "NH",
-  "NJ",
-  "NM",
-  "NY",
-  "NC",
-  "ND",
-  "OH",
-  "OK",
-  "OR",
-  "PA",
-  "RI",
-  "SC",
-  "SD",
-  "TN",
-  "TX",
-  "UT",
-  "VT",
-  "VA",
-  "WA",
-  "WV",
-  "WI",
-  "WY",
-]);
 const VALID_ACTIONS = new Set(["call", "voicemail", "email_fallback"]);
 
 type Lawmaker = {
@@ -378,6 +328,21 @@ async function handleCount(env: Env): Promise<Response> {
   // The homepage polls this every 10s per viewer. Memory cache means a warm
   // isolate answers everyone in its colo with a 2-row D1 read per 8s.
   return cachedJson("count", 8_000, async () => ({ ok: true, total: await countTotal(env) }), 8);
+}
+
+async function handleFederalLookup(request: Request, env: Env): Promise<Response> {
+  let input: unknown;
+  try {
+    input = await request.json();
+  } catch {
+    return json({ error: "invalid_json" }, { status: 400 });
+  }
+  try {
+    return json(await resolveFederalLawmakers(input, path => readAssetJson(request, env, path)));
+  } catch (err) {
+    if (err instanceof FederalLookupError) return json({ error: err.message }, { status: err.status });
+    return json({ error: "federal_assets_unavailable" }, { status: 502 });
+  }
 }
 
 async function handleLawmakerLookup(request: Request, env: Env): Promise<Response> {
@@ -753,6 +718,11 @@ export default {
     }
     if (url.pathname === "/api/actions" && request.method === "OPTIONS") {
       return new Response(null, { status: 204 });
+    }
+    if (url.pathname === "/api/federal-lawmakers") {
+      if (request.method === "POST") return handleFederalLookup(request, env);
+      if (request.method === "OPTIONS") return new Response(null, { status: 204 });
+      return json({ error: "method_not_allowed" }, { status: 405, headers: { allow: "POST, OPTIONS" } });
     }
     if (url.pathname === "/api/lawmakers" && request.method === "POST") {
       return handleLawmakerLookup(request, env);

@@ -3,11 +3,28 @@
   "name": "West Virginia",
   "sourceUrl": "https://data.openstates.org/people/current/wv.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
   "count": 134,
   "upperCount": 34,
   "lowerCount": 100,
   "legislators": [
+    {
+      "id": "ocd-person/feedb0b5-72da-4529-ab31-630805452e1a",
+      "name": "Aaron Holley",
+      "state": "WV",
+      "chamber": "lower",
+      "district": "22",
+      "party": "Republican",
+      "email": "aaron.holley@wvhouse.gov",
+      "links": [
+        "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Holley"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Aaron_Holley",
+        "https://en.wikipedia.org/wiki/Aaron_Holley",
+        "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Holley"
+      ]
+    },
     {
       "id": "ocd-person/76544899-58ec-4065-a3e8-4a4d8a12b4eb",
       "name": "Adam Burkhammer",
@@ -178,6 +195,8 @@
       "district": "8",
       "party": "Republican",
       "email": "bill.bell@wvhouse.gov",
+      "phone": "304-340-3226",
+      "districtPhone": "304-340-3226",
       "links": [
         "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Bell"
       ],
@@ -187,29 +206,6 @@
         "https://justfacts.votesmart.org/candidate/225189/william-bell",
         "https://www.linkedin.com/in/billbell87",
         "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Bell"
-      ]
-    },
-    {
-      "id": "ocd-person/84ae4ee5-01d1-402d-8267-787a78dd58e5",
-      "name": "Bill Flanigan",
-      "state": "WV",
-      "chamber": "lower",
-      "district": "4",
-      "party": "Republican",
-      "email": "bill.flanigan@wvhouse.gov",
-      "phone": "304-650-2550",
-      "districtPhone": "304-650-2550",
-      "links": [
-        "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Flanigan",
-        "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Flanigan"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Bill_Flanigan",
-        "https://en.wikipedia.org/wiki/Bill_Flanigan",
-        "https://justfacts.votesmart.org/candidate/148617/william-flanigan",
-        "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Flanigan",
-        "https://www.linkedin.com/in/bill-flanigan-a48b36262",
-        "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Flanigan"
       ]
     },
     {
@@ -272,6 +268,26 @@
         "https://en.wikipedia.org/wiki/Carl_%22Bill%22_Roop",
         "https://justfacts.votesmart.org/candidate/214494/carl-roop",
         "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Roop"
+      ]
+    },
+    {
+      "id": "ocd-person/a49643ec-8dac-4464-8658-1cf68602be17",
+      "name": "Bill Vest",
+      "state": "WV",
+      "chamber": "lower",
+      "district": "50",
+      "party": "Republican",
+      "email": "william.vest@wvhouse.gov",
+      "phone": "304-894-6049",
+      "districtPhone": "304-894-6049",
+      "links": [
+        "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Vest"
+      ],
+      "sources": [
+        "https://ballotpedia.org/William_Vest",
+        "https://en.wikipedia.org/wiki/William_Vest_(West_Virginia_politician)",
+        "https://www.linkedin.com/in/bill-vest-a9a223141",
+        "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Vest"
       ]
     },
     {
@@ -481,6 +497,7 @@
         "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Rose"
       ],
       "sources": [
+        "https://ballotpedia.org/Chris_Rose_(West_Virginia)",
         "https://ballotpedia.org/Christopher_Rose",
         "https://en.wikipedia.org/wiki/Chris_Rose_(politician)",
         "https://justfacts.votesmart.org/candidate/214456/chris-rose",
@@ -618,28 +635,6 @@
       ]
     },
     {
-      "id": "ocd-person/32c4e5cf-81f5-4564-bb9b-568d13156dec",
-      "name": "Daniel Linville",
-      "state": "WV",
-      "chamber": "lower",
-      "district": "22",
-      "party": "Republican",
-      "email": "daniel.linville@wvhouse.gov",
-      "links": [
-        "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Linville",
-        "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Linville"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Daniel_Linville",
-        "https://en.wikipedia.org/wiki/Daniel_Linville",
-        "https://justfacts.votesmart.org/candidate/biography/177708/daniel-linville",
-        "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Linville",
-        "https://www.linkedin.com/in/daniel-linville-8b879a184",
-        "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Linville",
-        "https://www.wvlegislature.gov/House/roster.cfm"
-      ]
-    },
-    {
       "id": "ocd-person/60b7f294-2c42-40ab-ab7d-2a639e5be5e5",
       "name": "Darren Thorne",
       "state": "WV",
@@ -717,27 +712,6 @@
         "https://en.wikipedia.org/wiki/David_Cannon_(West_Virginia_politician)",
         "https://justfacts.votesmart.org/candidate/biography/220818/david-cannon",
         "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Cannon,%20D."
-      ]
-    },
-    {
-      "id": "ocd-person/d7f119af-3e41-40a1-9541-bfa1a1e7a9b4",
-      "name": "Elliott Pritt",
-      "state": "WV",
-      "chamber": "lower",
-      "district": "50",
-      "party": "Republican",
-      "email": "elliott.pritt@wvhouse.gov",
-      "links": [
-        "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Pritt",
-        "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Pritt,%20E."
-      ],
-      "sources": [
-        "https://ballotpedia.org/David_Pritt",
-        "https://en.wikipedia.org/wiki/Elliott_Pritt",
-        "https://justfacts.votesmart.org/candidate/biography/184299/elliot-pritt",
-        "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Pritt",
-        "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Pritt,%20E.",
-        "https://www.wvlegislature.gov/House/roster.cfm"
       ]
     },
     {
@@ -1076,6 +1050,8 @@
       "district": "48",
       "party": "Republican",
       "email": "gregory.watt@wvhouse.gov",
+      "phone": "757-849-8451",
+      "districtPhone": "757-849-8451",
       "links": [
         "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Watt"
       ],
@@ -1275,8 +1251,6 @@
       "district": "14",
       "party": "Republican",
       "email": "jay.taylor@wvsenate.gov",
-      "phone": "304-319-2327",
-      "districtPhone": "304-319-2327",
       "links": [
         "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Taylor"
       ],
@@ -2617,6 +2591,25 @@
       ]
     },
     {
+      "id": "ocd-person/290eeecf-40a3-4418-a80d-15a61b809607",
+      "name": "Shane Stack",
+      "state": "WV",
+      "chamber": "lower",
+      "district": "4",
+      "party": "Republican",
+      "email": "shane.stack@wvhouse.gov",
+      "phone": "740-391-5386",
+      "districtPhone": "740-391-5386",
+      "links": [
+        "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Stack"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shane_Stack",
+        "https://www.linkedin.com/in/shane-stack-b4a90564",
+        "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Stack"
+      ]
+    },
+    {
       "id": "ocd-person/bd0e9ba2-fe37-4251-96f2-44715a186750",
       "name": "Shawn Fluharty",
       "state": "WV",
@@ -2717,19 +2710,19 @@
       "party": "Republican",
       "email": "trenton.barnhart@wvsenate.gov",
       "links": [
-        "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Barnhart",
-        "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Barnhart",
         "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Barnhart"
       ],
       "sources": [
         "https://ballotpedia.org/Trenton_Barnhart",
+        "https://blog.wvlegislature.gov/headline/2026/01/28/barnhart-sworn-in-as-senator-from-the-3rd-district",
         "https://en.wikipedia.org/wiki/Trenton_Barnhart",
         "https://justfacts.votesmart.org/candidate/biography/187328/trenton-barnhart",
         "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Barnhart",
         "https://www.linkedin.com/in/trenton-barnhart-mba-77a691161",
         "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Barnhart",
         "https://www.wvlegislature.gov/House/roster.cfm",
-        "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Barnhart"
+        "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Barnhart",
+        "https://www.wvlegislature.gov/Senate1/roster.cfm"
       ]
     },
     {
@@ -2892,6 +2885,8 @@
       "district": "7",
       "party": "Republican",
       "email": "zack.maynard@wvsenate.gov",
+      "phone": "304-357-7939",
+      "districtPhone": "304-357-7939",
       "links": [
         "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Maynard",
         "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Maynard",

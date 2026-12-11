@@ -3,10 +3,10 @@
   "name": "Louisiana",
   "sourceUrl": "https://data.openstates.org/people/current/la.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
-  "count": 144,
-  "upperCount": 39,
-  "lowerCount": 105,
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
+  "count": 141,
+  "upperCount": 38,
+  "lowerCount": 103,
   "legislators": [
     {
       "id": "ocd-person/0d1a7b74-9ed8-4d8c-a1fc-f2caafc3d364",
@@ -794,8 +794,8 @@
       "district": "39",
       "party": "Republican",
       "email": "hse039@legis.la.gov",
-      "phone": "337-886-4687",
-      "districtPhone": "337-886-4687",
+      "phone": "337-230-7582",
+      "districtPhone": "337-230-7582",
       "links": [
         "https://house.louisiana.gov/h_reps/members?ID=39"
       ],
@@ -862,8 +862,8 @@
       "district": "97",
       "party": "Democratic",
       "email": "hse097@legis.la.gov",
-      "phone": "504-283-4261",
-      "districtPhone": "504-283-4261",
+      "phone": "504-354-9514",
+      "districtPhone": "504-354-9514",
       "links": [
         "https://house.louisiana.gov/H_Reps/members?ID=97"
       ],
@@ -982,7 +982,8 @@
         "https://house.louisiana.gov/H_Reps/H_Reps_FullInfo",
         "https://house.louisiana.gov/H_Reps/members.aspx?ID=15",
         "https://house.louisiana.gov/H_Reps/members?ID=15",
-        "https://www.linkedin.com/in/foy-gadberry-2a96b623"
+        "https://www.linkedin.com/in/foy-gadberry-2a96b623",
+        "https://www.linkedin.com/in/foy-gadberry-51520a59"
       ]
     },
     {
@@ -1351,6 +1352,7 @@
       "sources": [
         "https://ballotpedia.org/Jeremy_Stine",
         "https://en.wikipedia.org/wiki/Jeremy_Stine",
+        "https://justfacts.votesmart.org/candidate/biography/198321/jeremy-stine",
         "https://senate.la.gov/Senators_FullInfo",
         "https://senate.la.gov/smembers.aspx?ID=27",
         "https://senate.la.gov/smembers?ID=27",
@@ -1485,29 +1487,6 @@
         "https://en.wikipedia.org/wiki/John_Wyble",
         "https://house.louisiana.gov/H_Reps/members?ID=75",
         "https://www.linkedin.com/in/drjwyble"
-      ]
-    },
-    {
-      "id": "ocd-person/958015ce-4a91-4830-a11f-e73997823d4b",
-      "name": "Joe Stagni",
-      "state": "LA",
-      "chamber": "lower",
-      "district": "92",
-      "party": "Republican",
-      "email": "stagnij@legis.la.gov",
-      "phone": "504-465-3479",
-      "districtPhone": "504-465-3479",
-      "links": [
-        "https://house.louisiana.gov/H_Reps/members.aspx?ID=92",
-        "https://house.louisiana.gov/H_Reps/members?ID=92"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Joe_Stagni",
-        "https://en.wikipedia.org/wiki/Joseph_A._Stagni",
-        "https://house.louisiana.gov/H_Reps/H_Reps_FullInfo",
-        "https://house.louisiana.gov/H_Reps/members.aspx?ID=92",
-        "https://house.louisiana.gov/H_Reps/members?ID=92",
-        "https://www.linkedin.com/in/joseph-stagni-6a0331142"
       ]
     },
     {
@@ -1742,31 +1721,6 @@
       ]
     },
     {
-      "id": "ocd-person/52035a94-6995-4ea4-b463-1109d683048b",
-      "name": "Larry Selders",
-      "state": "LA",
-      "chamber": "upper",
-      "district": "14",
-      "party": "Democratic",
-      "email": "sen14@legis.la.gov",
-      "phone": "225-256-7756",
-      "districtPhone": "225-256-7756",
-      "links": [
-        "https://house.louisiana.gov/H_Reps/members.aspx?ID=67",
-        "https://house.louisiana.gov/H_Reps/members?ID=67",
-        "https://senate.la.gov/smembers?ID=14"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Larry_Selders",
-        "https://en.wikipedia.org/wiki/Larry_Selders",
-        "https://house.louisiana.gov/H_Reps/H_Reps_FullInfo",
-        "https://house.louisiana.gov/H_Reps/members.aspx?ID=67",
-        "https://house.louisiana.gov/H_Reps/members?ID=67",
-        "https://justfacts.votesmart.org/candidate/biography/186999/larry-selders",
-        "https://senate.la.gov/smembers?ID=14"
-      ]
-    },
-    {
       "id": "ocd-person/d2ecd14d-09ce-4e45-8969-149531759584",
       "name": "Lauren Ventrella",
       "state": "LA",
@@ -1924,30 +1878,6 @@
       ]
     },
     {
-      "id": "ocd-person/d3ecec03-0408-46f0-8c82-b775f787e6e1",
-      "name": "Mark Wright",
-      "state": "LA",
-      "chamber": "lower",
-      "district": "77",
-      "party": "Republican",
-      "email": "wrightm@legis.la.gov",
-      "phone": "985-893-6262",
-      "districtPhone": "985-893-6262",
-      "links": [
-        "https://house.louisiana.gov/H_Reps/members.aspx?ID=77",
-        "https://house.louisiana.gov/H_Reps/members?ID=77"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Mark_Wright_(Louisiana)",
-        "https://en.wikipedia.org/wiki/Mark_Wright_(Louisiana_politician)",
-        "https://house.louisiana.gov/H_Reps/H_Reps_FullInfo",
-        "https://house.louisiana.gov/H_Reps/members.aspx?ID=77",
-        "https://house.louisiana.gov/H_Reps/members?ID=77",
-        "https://justfacts.votesmart.org/candidate/biography/176600/mark-wright",
-        "https://www.linkedin.com/in/mark-wright-3754a710"
-      ]
-    },
-    {
       "id": "ocd-person/750a2868-c9b0-4124-95c7-3516f93ff087",
       "name": "Mike Fési",
       "state": "LA",
@@ -2089,6 +2019,7 @@
       "sources": [
         "https://ballotpedia.org/Mike_Reese_(Louisiana)",
         "https://en.wikipedia.org/wiki/Mike_Reese_(Louisiana_politician)",
+        "https://justfacts.votesmart.org/candidate/biography/186912/mike-reese",
         "https://senate.la.gov/Senators_FullInfo",
         "https://senate.la.gov/smembers.aspx?ID=30",
         "https://senate.la.gov/smembers?ID=30",
@@ -2105,8 +2036,7 @@
       "email": "risern@legis.la.gov",
       "links": [
         "https://house.louisiana.gov/H_Reps/members.aspx?ID=20",
-        "https://house.louisiana.gov/H_Reps/members?ID=20",
-        "https://senate.la.gov/senators/senpage.asp?SenID=32"
+        "https://house.louisiana.gov/H_Reps/members?ID=20"
       ],
       "sources": [
         "https://ballotpedia.org/Neil_Riser",
@@ -3064,7 +2994,8 @@
         "https://en.wikipedia.org/wiki/Vincent_St._Blanc_III",
         "https://house.louisiana.gov/H_Reps/H_Reps_FullInfo",
         "https://house.louisiana.gov/H_Reps/members.aspx?ID=50",
-        "https://house.louisiana.gov/H_Reps/members?ID=50"
+        "https://house.louisiana.gov/H_Reps/members?ID=50",
+        "https://justfacts.votesmart.org/candidate/biography/186984/vincent-st-blanc-iii"
       ]
     },
     {
@@ -3111,6 +3042,7 @@
         "https://house.louisiana.gov/H_Reps/H_Reps_FullInfo",
         "https://house.louisiana.gov/H_Reps/members.aspx?ID=10",
         "https://house.louisiana.gov/H_Reps/members?ID=10",
+        "https://justfacts.votesmart.org/candidate/biography/185795/wayne-mcmahen",
         "https://www.linkedin.com/in/wayne-mcmahen-138818a5"
       ]
     },

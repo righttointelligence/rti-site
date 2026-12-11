@@ -3,7 +3,7 @@
   "name": "Alaska",
   "sourceUrl": "https://data.openstates.org/people/current/ak.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
   "count": 60,
   "upperCount": 20,
   "lowerCount": 40,
@@ -80,6 +80,8 @@
         "https://akhouse.org/rep-gray",
         "https://ballotpedia.org/Andrew_Gray_(Alaska)",
         "https://en.wikipedia.org/wiki/Andrew_Gray_(politician)",
+        "https://justfacts.votesmart.org/candidate/biography/207942/andrew-gray",
+        "https://repgray.com",
         "https://www.akleg.gov/basis/mbr_info.asp?session=33",
         "https://www.akleg.gov/basis/Member/Detail/33?code=GRY",
         "https://www.akleg.gov/basis/Member/Detail/33?code=gry",
@@ -137,6 +139,8 @@
       "sources": [
         "https://akhouse.org/rep-carrick",
         "https://ballotpedia.org/Ashley_Carrick",
+        "https://en.wikipedia.org/wiki/Ashley_Carrick",
+        "https://justfacts.votesmart.org/candidate/biography/207966/ashley-carrick",
         "https://www.akleg.gov/basis/mbr_info.asp?session=33",
         "https://www.akleg.gov/basis/Member/Detail/33?code=CAI",
         "https://www.akleg.gov/basis/Member/Detail/33?code=cai",
@@ -157,6 +161,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Becky_Schwanke",
+        "https://en.wikipedia.org/wiki/Rebecca_Schwanke",
         "https://justfacts.votesmart.org/candidate/biography/218216/rebecca-schwanke",
         "https://www.akleg.gov/basis/Member/Detail/34?code=scw",
         "https://www.linkedin.com/in/rebeccaschwanke"
@@ -329,6 +334,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/Carolyn_Hall",
+        "https://en.wikipedia.org/wiki/Carolyn_Hall",
+        "https://justfacts.votesmart.org/candidate/biography/218157/carolyn-hall",
         "https://www.akleg.gov/basis/Member/Detail/34?code=hll",
         "https://www.jensenhall.com",
         "https://www.linkedin.com/in/carolyn-hall"
@@ -388,6 +395,7 @@
         "https://ballotpedia.org/Cathy_L._Tilton",
         "https://cathytilton.com",
         "https://en.wikipedia.org/wiki/Cathy_Tilton",
+        "https://justfacts.votesmart.org/candidate/biography/153736/cathy-tilton",
         "https://w3.akleg.gov",
         "https://w3.akleg.gov/",
         "https://www.akleg.gov/basis/mbr_info.asp?session=33",
@@ -532,6 +540,7 @@
       "sources": [
         "https://akhouse.org/rep-mears",
         "https://ballotpedia.org/Donna_Mears",
+        "https://en.wikipedia.org/wiki/Donna_Mears",
         "https://www.akleg.gov/basis/mbr_info.asp?session=33",
         "https://www.akleg.gov/basis/Member/Detail/33?code=MEA",
         "https://www.akleg.gov/basis/Member/Detail/33?code=mea",
@@ -585,6 +594,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Elexie_Moore",
+        "https://en.wikipedia.org/wiki/Elexie_Moore",
         "https://justfacts.votesmart.org/candidate/biography/218162/elexie-moore",
         "https://www.akleg.gov/basis/Member/Detail/34?code=moo"
       ]
@@ -640,6 +650,7 @@
         "https://alaskasenate.org/dunbar",
         "https://ballotpedia.org/Forrest_Dunbar",
         "https://en.wikipedia.org/wiki/Forrest_Dunbar",
+        "https://justfacts.votesmart.org/candidate/biography/145947/forrest-dunbar",
         "https://www.akleg.gov/basis/mbr_info.asp?session=33",
         "https://www.akleg.gov/basis/Member/Detail/33?code=DNB",
         "https://www.akleg.gov/basis/Member/Detail/33?code=dnb",
@@ -664,6 +675,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Frank_Tomaszewski",
+        "https://en.wikipedia.org/wiki/Frank_Tomaszewski",
         "https://www.akleg.gov/basis/mbr_info.asp?session=33",
         "https://www.akleg.gov/basis/Member/Detail/33?code=TMZ",
         "https://www.akleg.gov/basis/Member/Detail/33?code=tmz",
@@ -718,7 +730,8 @@
         "https://www.akleg.gov/basis/Member/Detail/30?code=stg",
         "https://www.akleg.gov/basis/Member/Detail/33?code=STG",
         "https://www.akleg.gov/basis/Member/Detail/33?code=stg",
-        "https://www.akleg.gov/basis/Member/Detail/34?code=stg"
+        "https://www.akleg.gov/basis/Member/Detail/34?code=stg",
+        "https://www.linkedin.com/in/senator-gary-stevens-b7678132"
       ]
     },
     {
@@ -806,6 +819,7 @@
         "https://alaskasenate.org/kaufman",
         "https://ballotpedia.org/James_Kaufman",
         "https://en.wikipedia.org/wiki/James_D._Kaufman",
+        "https://justfacts.votesmart.org/candidate/biography/194408/james-kaufman",
         "https://w3.akleg.gov",
         "https://w3.akleg.gov/",
         "https://www.akleg.gov/basis/mbr_info.asp?session=33",
@@ -834,6 +848,8 @@
       "sources": [
         "https://akhousemajority.com/rep-allard",
         "https://ballotpedia.org/Jamie_Allard",
+        "https://en.wikipedia.org/wiki/Jamie_Allard",
+        "https://justfacts.votesmart.org/candidate/biography/184142/jamie-allard",
         "https://www.akleg.gov/basis/mbr_info.asp?session=33",
         "https://www.akleg.gov/basis/Member/Detail/33?code=ALR",
         "https://www.akleg.gov/basis/Member/Detail/33?code=alr",
@@ -855,6 +871,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Jeremy_Bynum",
+        "https://en.wikipedia.org/wiki/Jeremy_Bynum",
         "https://justfacts.votesmart.org/candidate/biography/200111/jeremy-bynum",
         "https://www.akleg.gov/basis/Member/Detail/34?code=byn"
       ]
@@ -877,6 +894,8 @@
       "sources": [
         "https://alaskasenate.org/bjorkman",
         "https://ballotpedia.org/Jesse_Bjorkman",
+        "https://en.wikipedia.org/wiki/Jesse_Bjorkman",
+        "https://justfacts.votesmart.org/candidate/biography/196772/jesse-bjorkman",
         "https://www.akleg.gov/basis/mbr_info.asp?session=33",
         "https://www.akleg.gov/basis/Member/Detail/33?code=BJK",
         "https://www.akleg.gov/basis/Member/Detail/33?code=bjk",
@@ -952,6 +971,8 @@
       "sources": [
         "https://akhousemajority.com/rep-coulombe",
         "https://ballotpedia.org/Julie_Coulombe",
+        "https://en.wikipedia.org/wiki/Julie_Coulombe",
+        "https://justfacts.votesmart.org/candidate/biography/207931/julie-coulombe",
         "https://www.akleg.gov/basis/mbr_info.asp?session=33",
         "https://www.akleg.gov/basis/Member/Detail/33?code=COU",
         "https://www.akleg.gov/basis/Member/Detail/33?code=cou",
@@ -977,6 +998,7 @@
       "sources": [
         "https://akhousemajority.com/rep-ruffridge",
         "https://ballotpedia.org/Justin_Ruffridge",
+        "https://en.wikipedia.org/wiki/Justin_Ruffridge",
         "https://www.akleg.gov/basis/mbr_info.asp?session=33",
         "https://www.akleg.gov/basis/Member/Detail/33?code=RUF",
         "https://www.akleg.gov/basis/Member/Detail/33?code=ruf",
@@ -1007,6 +1029,7 @@
         "https://alaskasenate.org/merrick",
         "https://ballotpedia.org/Kelly_Merrick",
         "https://en.wikipedia.org/wiki/Kelly_Merrick",
+        "https://justfacts.votesmart.org/candidate/biography/184144/kelly-merrick",
         "https://w3.akleg.gov",
         "https://w3.akleg.gov/",
         "https://www.akleg.gov/basis/mbr_info.asp?session=33",
@@ -1086,6 +1109,7 @@
         "https://alaskasenate.org/tobin",
         "https://ballotpedia.org/Loki_Tobin",
         "https://en.wikipedia.org/wiki/Löki_Tobin",
+        "https://justfacts.votesmart.org/candidate/biography/207876/loki-tobin",
         "https://pridefoundation.org/team/gale-tobin",
         "https://www.akleg.gov/basis/mbr_info.asp?session=33",
         "https://www.akleg.gov/basis/Member/Detail/33?code=TOB",
@@ -1141,7 +1165,8 @@
         "https://www.akleg.gov/basis/Member/Detail/31?code=hof",
         "https://www.akleg.gov/basis/Member/Detail/32?code=hof",
         "https://www.akleg.gov/basis/Member/Detail/33?code=hof",
-        "https://www.akleg.gov/basis/Member/Detail/34?code=hof"
+        "https://www.akleg.gov/basis/Member/Detail/34?code=hof",
+        "https://www.senatorlymanhoffman.com/"
       ],
       "sources": [
         "https://alaskasenate.org/hoffman",
@@ -1155,7 +1180,8 @@
         "https://www.akleg.gov/basis/Member/Detail/33?code=HOF",
         "https://www.akleg.gov/basis/Member/Detail/33?code=hof",
         "https://www.akleg.gov/basis/Member/Detail/34?code=hof",
-        "https://www.linkedin.com/in/lyman-hoffman-8291a536"
+        "https://www.linkedin.com/in/lyman-hoffman-8291a536",
+        "https://www.senatorlymanhoffman.com"
       ]
     },
     {
@@ -1210,6 +1236,8 @@
       "sources": [
         "https://akhouse.org/rep-dibert",
         "https://ballotpedia.org/Maxine_Dibert",
+        "https://en.wikipedia.org/wiki/Maxine_Dibert",
+        "https://justfacts.votesmart.org/candidate/biography/207960/maxine-dibert",
         "https://www.akleg.gov/basis/mbr_info.asp?session=33",
         "https://www.akleg.gov/basis/Member/Detail/33?code=DIB",
         "https://www.akleg.gov/basis/Member/Detail/33?code=dib",
@@ -1373,6 +1401,7 @@
         "https://akhouse.org/rep-himschoot",
         "https://ballotpedia.org/Rebecca_Himschoot",
         "https://en.wikipedia.org/wiki/Rebecca_Himschoot",
+        "https://justfacts.votesmart.org/candidate/biography/175759/rebecca-himschoot",
         "https://www.akleg.gov/basis/mbr_info.asp?session=33",
         "https://www.akleg.gov/basis/Member/Detail/33?code=HMS",
         "https://www.akleg.gov/basis/Member/Detail/33?code=hms",
@@ -1403,7 +1432,7 @@
     },
     {
       "id": "ocd-person/697cb834-6aa1-44f1-9c6e-9cf57ad30774",
-      "name": "Robert Myers",
+      "name": "Robb Myers",
       "state": "AK",
       "chamber": "upper",
       "district": "Q",
@@ -1420,6 +1449,7 @@
       "sources": [
         "https://ballotpedia.org/Robert_Myers_Jr._(Alaska)",
         "https://en.wikipedia.org/wiki/Robert_Myers_Jr.",
+        "https://justfacts.votesmart.org/candidate/biography/194327/robert-myers-jr",
         "https://w3.akleg.gov",
         "https://w3.akleg.gov/",
         "https://www.akleg.gov/basis/mbr_info.asp?session=33",
@@ -1469,6 +1499,7 @@
         "https://akhouse.org/rep-hannan",
         "https://ballotpedia.org/Sara_Hannan",
         "https://en.wikipedia.org/wiki/Sara_Hannan",
+        "https://justfacts.votesmart.org/candidate/biography/184200/sara-hannan",
         "https://w3.akleg.gov",
         "https://w3.akleg.gov/",
         "https://www.akleg.gov/basis/mbr_info.asp?session=33",
@@ -1551,13 +1582,14 @@
       "district": "26",
       "party": "Republican",
       "email": "representative.steve.st.clair@akleg.gov",
-      "phone": "970-376-3725",
-      "districtPhone": "970-376-3725",
+      "phone": "907-376-3725",
+      "districtPhone": "907-376-3725",
       "links": [
         "https://www.akleg.gov/basis/Member/Detail/34?code=stc"
       ],
       "sources": [
         "https://ballotpedia.org/Steve_St._Clair",
+        "https://en.wikipedia.org/wiki/Steve_St._Clair",
         "https://justfacts.votesmart.org/candidate/biography/171463/steve-st-clair",
         "https://www.akleg.gov/basis/Member/Detail/34?code=stc"
       ]

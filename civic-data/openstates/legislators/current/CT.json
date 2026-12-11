@@ -3,7 +3,7 @@
   "name": "Connecticut",
   "sourceUrl": "https://data.openstates.org/people/current/ct.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
   "count": 187,
   "upperCount": 36,
   "lowerCount": 151,
@@ -25,7 +25,8 @@
         "https://ballotpedia.org/Aimee_Berger-Girvalo",
         "https://en.wikipedia.org/wiki/Aimee_Berger-Girvalo",
         "https://justfacts.votesmart.org/candidate/biography/185749/aimee-berger-girvalo",
-        "https://www.housedems.ct.gov/Berger-Girvalo"
+        "https://www.housedems.ct.gov/Berger-Girvalo",
+        "https://www.housedems.ct.gov/Berger-Girvalo/Biography"
       ]
     },
     {
@@ -82,6 +83,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Amy_Romano",
+        "https://en.wikipedia.org/wiki/Amy_Romano",
         "https://justfacts.votesmart.org/candidate/biography/222633/amy-romano",
         "https://www.cthousegop.com/Romano",
         "https://www.linkedin.com/in/amy-romano-4479883b"
@@ -124,6 +126,7 @@
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Anne_Dauphinais",
+        "https://ctmirror.org/representative/anne-dauphinais",
         "https://en.wikipedia.org/wiki/Anne_Dauphinais",
         "https://justfacts.votesmart.org/candidate/biography/172193/anne-dauphinais",
         "https://www.cthousegop.com/dauphinais",
@@ -172,6 +175,7 @@
         "https://en.wikipedia.org/wiki/Anthony_Nolan_(politician)",
         "https://justfacts.votesmart.org/candidate/biography/186048/anthony-nolan",
         "https://www.housedems.ct.gov/Nolan",
+        "https://www.housedems.ct.gov/Nolan/Biography",
         "https://www.linkedin.com/in/anthony-l-nolan-%E2%98%86-a95136b6"
       ]
     },
@@ -212,6 +216,7 @@
         "https://en.wikipedia.org/wiki/Arnold_Jensen",
         "https://justfacts.votesmart.org/candidate/biography/219115/arnold-jensen",
         "https://www.cthousegop.com/jensen",
+        "https://www.cthousegop.com/jensen/about",
         "https://www.linkedin.com/in/arnie-jensen-2b1bb110"
       ]
     },
@@ -230,6 +235,7 @@
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Aundre_Bumgardner",
         "https://en.wikipedia.org/wiki/Aundre_Bumgardner",
+        "https://justfacts.votesmart.org/candidate/biography/154841/aundre-bumgardner",
         "https://www.housedems.ct.gov/Bumgardner",
         "https://www.linkedin.com/in/aundrebumgardner"
       ]
@@ -244,6 +250,7 @@
       "email": "ben.mcgorty@cga.ct.gov",
       "links": [
         "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27122%27&dist_name=McGorty,%20Ben",
+        "https://www.cthousegop.com/mcgorty",
         "https://www.cthousegop.com/McGorty/",
         "https://www.cthousegop.com/McGorty/main/"
       ],
@@ -252,6 +259,8 @@
         "https://ballotpedia.org/Ben_McGorty",
         "https://en.wikipedia.org/wiki/Ben_McGorty",
         "https://justfacts.votesmart.org/candidate/biography/154897/ben-mcgorty",
+        "https://www.cthousegop.com/mcgorty",
+        "https://www.cthousegop.com/mcgorty/about",
         "https://www.cthousegop.com/McGorty/main",
         "https://www.cthousegop.com/McGorty/main/",
         "https://www.linkedin.com/in/ben-mcgorty-62305416"
@@ -309,13 +318,13 @@
       "links": [
         "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S25%27&dist_name=Duff,%20Bob",
         "https://www.senatedems.ct.gov/Duff",
-        "https://www.senatedems.ct.gov/Duff.php",
         "https://www.senatedems.ct.gov/senator/bob-duff"
       ],
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Bob_Duff_(Connecticut)",
         "https://en.wikipedia.org/wiki/Bob_Duff",
+        "https://justfacts.votesmart.org/candidate/biography/30430/bob-duff",
         "https://www.linkedin.com/in/bobduff",
         "https://www.senatedems.ct.gov/Duff.php",
         "https://www.senatedems.ct.gov/senator/bob-duff",
@@ -337,9 +346,11 @@
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Bob_Godfrey",
+        "https://ctmirror.org/representative/bob-godfrey",
         "https://en.wikipedia.org/wiki/Bob_Godfrey_(politician)",
         "https://justfacts.votesmart.org/candidate/biography/7193/bob-godfrey",
         "https://www.housedems.ct.gov/Godfrey",
+        "https://www.housedems.ct.gov/Godfrey/Biography",
         "https://www.linkedin.com/in/bob-godfrey-807bb312"
       ]
     },
@@ -359,9 +370,11 @@
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Bobby_Gibson",
+        "https://ctmirror.org/representative/bobby-gibson",
         "https://en.wikipedia.org/wiki/Bobby_Gibson",
         "https://justfacts.votesmart.org/candidate/biography/177595/bobby-gibson",
         "https://www.housedems.ct.gov/Gibson",
+        "https://www.housedems.ct.gov/Gibson/Biography",
         "https://www.linkedin.com/in/bobby-gibson-80334959"
       ]
     },
@@ -383,6 +396,7 @@
         "https://en.wikipedia.org/wiki/Brandon_Chafee",
         "https://justfacts.votesmart.org/candidate/biography/193907/brandon-chafee",
         "https://www.housedems.ct.gov/Chafee",
+        "https://www.housedems.ct.gov/Chafee/Biography",
         "https://www.linkedin.com/in/brandon-chafee-pe-79737154"
       ]
     },
@@ -405,6 +419,7 @@
         "https://justfacts.votesmart.org/candidate/biography/185694/brian-lanoue",
         "https://www.cthousegop.com/lanoue",
         "https://www.cthousegop.com/lanoue/",
+        "https://www.cthousegop.com/lanoue/about",
         "https://www.linkedin.com/in/brian-lanoue-698aa2b3"
       ]
     },
@@ -418,6 +433,7 @@
       "email": "cara.pavalock@housegop.ct.gov",
       "links": [
         "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27077%27&dist_name=Pavalock-D%27Amato,%20Cara%20Christine",
+        "https://www.cthousegop.com/pavalock",
         "https://www.cthousegop.com/Pavalock/",
         "https://www.cthousegop.com/Pavalock/main/"
       ],
@@ -426,6 +442,7 @@
         "https://ballotpedia.org/Cara_Christine_Pavalock",
         "https://en.wikipedia.org/wiki/Cara_Pavalock-D%27Amato",
         "https://justfacts.votesmart.org/candidate/biography/142184/cara-pavalock-damato",
+        "https://www.cthousegop.com/pavalock",
         "https://www.cthousegop.com/Pavalock/main",
         "https://www.cthousegop.com/Pavalock/main/",
         "https://www.linkedin.com/in/carapavalock"
@@ -441,6 +458,7 @@
       "email": "carol.hall@housegop.ct.gov",
       "links": [
         "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27059%27&dist_name=Hall,%20Carol",
+        "https://www.cthousegop.com/hall",
         "https://www.cthousegop.com/Hall/",
         "https://www.cthousegop.com/Hall/main/"
       ],
@@ -449,6 +467,8 @@
         "https://ballotpedia.org/Carol_Hall",
         "https://en.wikipedia.org/wiki/Carol_Hall_(politician)",
         "https://justfacts.votesmart.org/candidate/126241/carol-hall",
+        "https://www.cthousegop.com/hall",
+        "https://www.cthousegop.com/hall/about",
         "https://www.cthousegop.com/Hall/main",
         "https://www.cthousegop.com/Hall/main/",
         "https://www.linkedin.com/in/carol-hall-92b63a12"
@@ -465,7 +485,6 @@
       "links": [
         "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S19%27&dist_name=Osten,%20Catherine%20A.",
         "https://www.senatedems.ct.gov/Osten",
-        "https://www.senatedems.ct.gov/Osten.php",
         "https://www.senatedems.ct.gov/senator/cathy-osten"
       ],
       "sources": [
@@ -628,9 +647,11 @@
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Christopher_Rosario",
+        "https://ctmirror.org/representative/christopher-rosario",
         "https://en.wikipedia.org/wiki/Christopher_Rosario",
         "https://justfacts.votesmart.org/candidate/154901/christopher-rosario",
         "https://www.housedems.ct.gov/Rosario",
+        "https://www.housedems.ct.gov/Rosario/Biography",
         "https://www.linkedin.com/in/christopher-rosario-ba499224"
       ]
     },
@@ -653,6 +674,7 @@
         "https://en.wikipedia.org/wiki/Corey_Paris",
         "https://justfacts.votesmart.org/candidate/biography/185994/corey-paris",
         "https://www.housedems.ct.gov/Paris",
+        "https://www.housedems.ct.gov/Paris/Biography",
         "https://www.linkedin.com/in/coreypparis"
       ]
     },
@@ -666,15 +688,18 @@
       "email": "craig.fishbein@housegop.ct.gov",
       "links": [
         "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27090%27&dist_name=Fishbein,%20Craig%20C.",
+        "https://www.cthousegop.com/fishbein",
         "https://www.cthousegop.com/Fishbein/",
         "https://www.cthousegop.com/Fishbein/main/"
       ],
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Craig_Fishbein",
+        "https://ctmirror.org/representative/craig-fishbein",
         "https://en.wikipedia.org/wiki/Craig_C._Fishbein",
         "https://fishbeinlaw.com/attorneys/craig-c-fishbein",
         "https://justfacts.votesmart.org/candidate/biography/130445/craig-fishbein",
+        "https://www.cthousegop.com/fishbein",
         "https://www.cthousegop.com/Fishbein/main",
         "https://www.cthousegop.com/Fishbein/main/",
         "https://www.fishbeinlaw.com/attorneys/craig-c-fishbein",
@@ -696,9 +721,11 @@
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Cristin_McCarthy_Vahey",
+        "https://ctmirror.org/representative/cristin-mccarthy-vahey",
         "https://en.wikipedia.org/wiki/Cristin_McCarthy_Vahey",
         "https://justfacts.votesmart.org/candidate/142453/cristin-mccarthy-vahey",
         "https://www.housedems.ct.gov/McCarthyVahey",
+        "https://www.housedems.ct.gov/McCarthyVahey/Biography",
         "https://www.linkedin.com/in/cristin-mccarthy-vahey-10b217294"
       ]
     },
@@ -715,9 +742,11 @@
       ],
       "sources": [
         "https://ballotpedia.org/Dan_Gaiewski",
+        "https://ctmirror.org/representative/dan-gaiewski",
         "https://en.wikipedia.org/wiki/Dan_Gaiewski",
         "https://justfacts.votesmart.org/candidate/biography/220934/dan-gaiewski",
         "https://www.housedems.ct.gov/gaiewski",
+        "https://www.housedems.ct.gov/Gaiewski/Biography",
         "https://www.linkedin.com/in/daniel-gaiewski"
       ]
     },
@@ -734,6 +763,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/David_DeFronzo",
+        "https://en.wikipedia.org/wiki/David_DeFronzo",
         "https://justfacts.votesmart.org/candidate/130135/david-defronzo",
         "https://www.housedems.ct.gov/DeFronzo",
         "https://www.linkedin.com/in/david-defronzo-69b365241"
@@ -749,6 +779,7 @@
       "email": "dave.yaccarino@housegop.ct.gov",
       "links": [
         "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27087%27&dist_name=Yaccarino,%20Dave%20W.",
+        "https://www.cthousegop.com/yaccarino",
         "https://www.cthousegop.com/Yaccarino/",
         "https://www.cthousegop.com/Yaccarino/main/"
       ],
@@ -757,6 +788,7 @@
         "https://ballotpedia.org/Dave_Yaccarino_Sr.",
         "https://en.wikipedia.org/wiki/Dave_Yaccarino",
         "https://justfacts.votesmart.org/candidate/biography/126766/david-yaccarino",
+        "https://www.cthousegop.com/yaccarino",
         "https://www.cthousegop.com/Yaccarino/main",
         "https://www.cthousegop.com/Yaccarino/main/",
         "https://www.linkedin.com/in/dave-yaccarino-3a603082"
@@ -772,6 +804,7 @@
       "email": "dave.rutigliano@housegop.ct.gov",
       "links": [
         "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27123%27&dist_name=Rutigliano,%20David",
+        "https://www.cthousegop.com/rutigliano",
         "https://www.cthousegop.com/Rutigliano/",
         "https://www.cthousegop.com/Rutigliano/main/"
       ],
@@ -780,6 +813,7 @@
         "https://ballotpedia.org/David_Rutigliano",
         "https://en.wikipedia.org/wiki/David_Rutigliano",
         "https://justfacts.votesmart.org/candidate/biography/141203/dave-rutigliano",
+        "https://www.cthousegop.com/rutigliano",
         "https://www.cthousegop.com/Rutigliano/main",
         "https://www.cthousegop.com/Rutigliano/main/"
       ]
@@ -837,14 +871,17 @@
       "email": "devin.carney@housegop.ct.gov",
       "links": [
         "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27023%27&dist_name=Carney,%20Devin%20R.",
+        "https://www.cthousegop.com/carney",
         "https://www.cthousegop.com/Carney/",
         "https://www.cthousegop.com/Carney/main/"
       ],
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Devin_R._Carney",
+        "https://ctmirror.org/representative/devin-carney",
         "https://en.wikipedia.org/wiki/Devin_Carney",
         "https://justfacts.votesmart.org/candidate/biography/154824/devin-carney",
+        "https://www.cthousegop.com/carney",
         "https://www.cthousegop.com/Carney/main",
         "https://www.cthousegop.com/Carney/main/",
         "https://www.linkedin.com/in/devin-carney-b1953886"
@@ -903,6 +940,7 @@
       "email": "doug.dubitsky@housegop.ct.gov",
       "links": [
         "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27047%27&dist_name=Dubitsky,%20Doug",
+        "https://www.cthousegop.com/dubitsky",
         "https://www.cthousegop.com/Dubitsky/",
         "https://www.cthousegop.com/Dubitsky/main/"
       ],
@@ -911,6 +949,7 @@
         "https://ballotpedia.org/Doug_Dubitsky",
         "https://en.wikipedia.org/wiki/Doug_Dubitsky",
         "https://justfacts.votesmart.org/candidate/biography/126628/doug-dubitsky",
+        "https://www.cthousegop.com/dubitsky",
         "https://www.cthousegop.com/Dubitsky/main",
         "https://www.cthousegop.com/Dubitsky/main/",
         "https://www.linkedin.com/in/doug-dubitsky-esq-26188811"
@@ -957,6 +996,7 @@
         "https://en.wikipedia.org/wiki/Eilish_Collins_Main",
         "https://justfacts.votesmart.org/candidate/biography/219136/eilish-collins-main",
         "https://www.housedems.ct.gov/CollinsMain",
+        "https://www.housedems.ct.gov/CollinsMain/Biography",
         "https://www.linkedin.com/in/eilishmain"
       ]
     },
@@ -999,6 +1039,7 @@
         "https://en.wikipedia.org/wiki/Emmanuel_Sanchez_(politician)",
         "https://justfacts.votesmart.org/candidate/biography/193858/manny-sanchez",
         "https://www.housedems.ct.gov/SanchezM",
+        "https://www.housedems.ct.gov/SanchezM/Biography",
         "https://www.linkedin.com/in/esanchez729"
       ]
     },
@@ -1022,6 +1063,7 @@
         "https://ctsenaterepublicans.com/home-berthel/",
         "https://en.wikipedia.org/wiki/Eric_Berthel",
         "https://justfacts.votesmart.org/candidate/biography/154862/eric-berthel",
+        "https://www.ctsenaterepublicans.com/senators/eric-berthel/about",
         "https://www.linkedin.com/in/ericberthel"
       ]
     },
@@ -1043,6 +1085,7 @@
         "https://justfacts.votesmart.org/candidate/biography/199752/farley-santos",
         "https://www.housedems.ct.gov/Santos",
         "https://www.housedems.ct.gov/Santos/Biography",
+        "https://www.linkedin.com/in/farley-a-santos-1957a748",
         "https://www.linkedin.com/in/farley-santos-1957a748"
       ]
     },
@@ -1084,7 +1127,9 @@
         "https://ballotpedia.org/Fred_Gee_Jr.",
         "https://en.wikipedia.org/wiki/Fred_Gee_(politician)",
         "https://justfacts.votesmart.org/candidate/biography/208709/fred-gee",
-        "https://www.housedems.ct.gov/Gee"
+        "https://www.housedems.ct.gov/Gee",
+        "https://www.housedems.ct.gov/Gee/Biography",
+        "https://www.linkedin.com/in/fred-gee-jr-503b81289"
       ]
     },
     {
@@ -1120,8 +1165,7 @@
       "links": [
         "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S10%27&dist_name=Winfield,%20Gary%20A.",
         "https://www.senatedems.ct.gov/senator/gary-winfield",
-        "https://www.senatedems.ct.gov/Winfield",
-        "https://www.senatedems.ct.gov/Winfield.php"
+        "https://www.senatedems.ct.gov/Winfield"
       ],
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
@@ -1148,9 +1192,11 @@
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Gary_Turco",
+        "https://ctmirror.org/representative/gary-turco",
         "https://en.wikipedia.org/wiki/Gary_Turco",
         "https://justfacts.votesmart.org/candidate/biography/185683/gary-turco",
         "https://www.housedems.ct.gov/turco",
+        "https://www.housedems.ct.gov/Turco/Biography",
         "https://www.linkedin.com/in/garyturco"
       ]
     },
@@ -1172,6 +1218,7 @@
         "https://en.wikipedia.org/wiki/Geoff_Luxenberg",
         "https://justfacts.votesmart.org/candidate/biography/126641/geoff-luxenberg",
         "https://www.housedems.ct.gov/luxenberg",
+        "https://www.housedems.ct.gov/Luxenberg/Biography",
         "https://www.linkedin.com/in/geoff-luxenberg-bb409114",
         "https://www.linkedin.com/in/geoffrey-luxenberg-4b4b77151"
       ]
@@ -1238,6 +1285,7 @@
         "https://justfacts.votesmart.org/candidate/biography/126701/gregg-haddad",
         "https://www.gregghaddad.com/meet-gregg",
         "https://www.housedems.ct.gov/haddad",
+        "https://www.housedems.ct.gov/Haddad/Biography",
         "https://www.linkedin.com/in/gregory-haddad-094a259"
       ]
     },
@@ -1266,7 +1314,7 @@
     },
     {
       "id": "ocd-person/f0ce3c59-536e-4e79-9fe6-20eb59d66c06",
-      "name": "Hector Arzeno",
+      "name": "Héctor Arzeno",
       "state": "CT",
       "chamber": "lower",
       "district": "151",
@@ -1279,9 +1327,11 @@
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Hector_Arzeno",
+        "https://ctmirror.org/representative/hector-arzeno",
         "https://en.wikipedia.org/wiki/Hector_Arzeno",
         "https://justfacts.votesmart.org/candidate/biography/193755/hector-arzeno",
         "https://www.housedems.ct.gov/Arzeno",
+        "https://www.housedems.ct.gov/Arzeno/Biography",
         "https://www.linkedin.com/in/hector-arzeno-40b8b65a"
       ]
     },
@@ -1296,7 +1346,8 @@
       "links": [
         "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S31%27&dist_name=Martin,%20Henri",
         "https://ctsenaterepublicans.com/home-Martin/",
-        "https://www.ctsenaterepublicans.com/home-Martin"
+        "https://www.ctsenaterepublicans.com/home-Martin",
+        "https://www.ctsenaterepublicans.com/senators/henri-martin/"
       ],
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
@@ -1306,6 +1357,7 @@
         "https://en.wikipedia.org/wiki/Henri_Martin_(American_politician)",
         "https://henrimartinrealestate.com",
         "https://justfacts.votesmart.org/candidate/biography/142336/henri-martin",
+        "https://www.ctsenaterepublicans.com/senators/henri-martin",
         "https://www.linkedin.com/in/henri-martin-9274b461"
       ]
     },
@@ -1324,9 +1376,11 @@
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Henry_Genga",
+        "https://ctmirror.org/representative/henry-genga-dem",
         "https://en.wikipedia.org/wiki/Henry_Genga",
         "https://justfacts.votesmart.org/candidate/biography/58698/henry-genga",
         "https://www.housedems.ct.gov/Genga",
+        "https://www.housedems.ct.gov/Genga/Biography",
         "https://www.linkedin.com/in/henry-genga-1b819214"
       ]
     },
@@ -1347,6 +1401,7 @@
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Herron_Gaston",
         "https://en.wikipedia.org/wiki/Herron_Gaston",
+        "https://justfacts.votesmart.org/candidate/biography/208759/herron-gaston",
         "https://www.linkedin.com/in/dr-herron-keyon-gaston-13ba83a3",
         "https://www.linkedin.com/in/dr-herron-keyon-gaston-j-d-4580ab14",
         "https://www.senatedems.ct.gov/gaston",
@@ -1390,8 +1445,11 @@
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Hubert_Delany",
+        "https://ctmirror.org/representative/hubert-delany",
         "https://en.wikipedia.org/wiki/Hubert_Douglas_Delany",
+        "https://justfacts.votesmart.org/candidate/biography/201394/hubert-delany",
         "https://www.housedems.ct.gov/Delany",
+        "https://www.housedems.ct.gov/Delany/Biography",
         "https://www.linkedin.com/in/hubert-delany-9467b1206"
       ]
     },
@@ -1414,6 +1472,8 @@
         "https://justfacts.votesmart.org/candidate/biography/185688/irene-haines",
         "https://www.cthousegop.com/haines",
         "https://www.cthousegop.com/haines/",
+        "https://www.cthousegop.com/haines/about",
+        "https://www.linkedin.com/in/irene-haines",
         "https://www.linkedin.com/in/irene-haines-aa85511"
       ]
     },
@@ -1454,6 +1514,7 @@
         "https://en.wikipedia.org/wiki/Jaime_Foster",
         "https://justfacts.votesmart.org/candidate/biography/195250/jaime-foster",
         "https://www.housedems.ct.gov/Foster",
+        "https://www.housedems.ct.gov/Foster/Biography",
         "https://www.linkedin.com/in/jaime-s-foster-phd-rd-1971a437"
       ]
     },
@@ -1604,6 +1665,7 @@
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Jason_Perillo",
         "https://en.wikipedia.org/wiki/Jason_Perillo",
+        "https://justfacts.votesmart.org/candidate/biography/106368/jason-perillo",
         "https://www.cthousegop.com/Perillo/main",
         "https://www.cthousegop.com/Perillo/main/",
         "https://www.ctsenaterepublicans.com/senators/jason-perillo",
@@ -1642,6 +1704,7 @@
       "email": "jay.case@housegop.ct.gov",
       "links": [
         "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27063%27&dist_name=Jay,%20Case",
+        "https://www.cthousegop.com/case",
         "https://www.cthousegop.com/Case/",
         "https://www.cthousegop.com/Case/main/"
       ],
@@ -1650,6 +1713,7 @@
         "https://ballotpedia.org/Jay_Case",
         "https://en.wikipedia.org/wiki/Jay_Case",
         "https://justfacts.votesmart.org/candidate/biography/141157/jay-case",
+        "https://www.cthousegop.com/case",
         "https://www.cthousegop.com/Case/main",
         "https://www.cthousegop.com/Case/main/",
         "https://www.linkedin.com/in/jay-case-20347732"
@@ -1673,6 +1737,8 @@
         "https://ctsenaterepublicans.com/about-gordon",
         "https://ctsenaterepublicans.com/home-gordon",
         "https://ctsenaterepublicans.com/home-gordon/",
+        "https://en.wikipedia.org/wiki/Jeff_Gordon_(politician)",
+        "https://justfacts.votesmart.org/candidate/biography/208769/jeff-gordon",
         "https://www.linkedin.com/in/jeffrey-gordon-84283030"
       ]
     },
@@ -1694,6 +1760,7 @@
         "https://en.wikipedia.org/wiki/Jennifer_Leeper",
         "https://justfacts.votesmart.org/candidate/biography/188739/jennifer-leeper",
         "https://www.housedems.ct.gov/Leeper",
+        "https://www.housedems.ct.gov/Leeper/Biography",
         "https://www.linkedin.com/in/jennleeper"
       ]
     },
@@ -1715,6 +1782,7 @@
         "https://en.wikipedia.org/wiki/Jill_Barry",
         "https://justfacts.votesmart.org/candidate/biography/142456/jill-barry",
         "https://www.housedems.ct.gov/barry",
+        "https://www.housedems.ct.gov/Barry/Biography",
         "https://www.linkedin.com/in/jill-barry-1b020b16"
       ]
     },
@@ -1737,6 +1805,8 @@
         "https://en.wikipedia.org/wiki/Jillian_Gilchrest",
         "https://justfacts.votesmart.org/candidate/biography/183874/jillian-gilchrest",
         "https://www.housedems.ct.gov/Gilchrest",
+        "https://www.housedems.ct.gov/Gilchrest/Biography",
+        "https://www.linkedin.com/in/jillian-gilchrest-5513b1374",
         "https://www.linkedin.com/in/jillian-gilchrest-7a006b4"
       ]
     },
@@ -1750,7 +1820,6 @@
       "email": "hartley@senatedems.ct.gov",
       "links": [
         "https://www.senatedems.ct.gov/Hartley",
-        "https://www.senatedems.ct.gov/Hartley.php",
         "https://www.senatedems.ct.gov/senator/joan-hartley"
       ],
       "sources": [
@@ -1796,6 +1865,7 @@
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Joe_Hoxha",
+        "https://ctmirror.org/representative/joe-hoxha",
         "https://en.wikipedia.org/wiki/Joe_Hoxha",
         "https://justfacts.votesmart.org/candidate/biography/208611/joe-hoxha",
         "https://www.cthousegop.com/Hoxha",
@@ -1812,6 +1882,7 @@
       "email": "joe.polletta@housegop.ct.gov",
       "links": [
         "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27068%27&dist_name=Polletta,%20Joe",
+        "https://www.cthousegop.com/polletta",
         "https://www.cthousegop.com/Polletta/",
         "https://www.cthousegop.com/Polletta/main/"
       ],
@@ -1820,6 +1891,7 @@
         "https://ballotpedia.org/Joe_Polletta",
         "https://en.wikipedia.org/wiki/Joseph_Polletta",
         "https://justfacts.votesmart.org/candidate/biography/154863/joe-polletta",
+        "https://www.cthousegop.com/polletta",
         "https://www.cthousegop.com/Polletta/main",
         "https://www.cthousegop.com/Polletta/main/",
         "https://www.linkedin.com/in/joe-polletta-645b14105"
@@ -1843,7 +1915,9 @@
         "https://ballotpedia.org/John_Kissel",
         "https://ctsenaterepublicans.com/home-kissel",
         "https://ctsenaterepublicans.com/home-kissel/",
-        "https://en.wikipedia.org/wiki/John_Kissel_(Connecticut_politician)"
+        "https://en.wikipedia.org/wiki/John_Kissel_(Connecticut_politician)",
+        "https://justfacts.votesmart.org/candidate/biography/7116/john-kissel",
+        "https://www.ctsenaterepublicans.com/senators/john-a-kissel/about"
       ]
     },
     {
@@ -1889,6 +1963,7 @@
         "https://en.wikipedia.org/wiki/John-Michael_Parker",
         "https://justfacts.votesmart.org/candidate/biography/185737/john-michael-parker",
         "https://www.housedems.ct.gov/Parker",
+        "https://www.housedems.ct.gov/Parker/Biography",
         "https://www.linkedin.com/in/john-michael-parker-bb33901a"
       ]
     },
@@ -1971,7 +2046,9 @@
       "sources": [
         "https://ballotpedia.org/Jonathan_Jacobson_(Connecticut)",
         "https://en.wikipedia.org/wiki/Jonathan_Jacobson_(Connecticut_politician)",
+        "https://housedems.ct.gov/Jacobson/Biography",
         "https://justfacts.votesmart.org/candidate/biography/199754/jonathan-jacobson",
+        "https://rubinjacobson.com/litigation-attorneys-stamford",
         "https://www.housedems.ct.gov/Jacobson",
         "https://www.linkedin.com/in/jonathan-jacobson-8614b274"
       ]
@@ -2013,6 +2090,7 @@
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Jorge_Cabrera",
         "https://en.wikipedia.org/wiki/Jorge_Cabrera_(politician)",
+        "https://justfacts.votesmart.org/candidate/biography/183866/jorge-cabrera",
         "https://www.senatedems.ct.gov/cabrera",
         "https://www.senatedems.ct.gov/senator/jorge-cabrera",
         "https://www.senatedems.ct.gov/senator/jorge-cabrera/bio"
@@ -2202,6 +2280,7 @@
         "https://ballotpedia.org/Kai_Juanna_Belton",
         "https://en.wikipedia.org/wiki/Kai_Belton",
         "https://housedems.ct.gov/belton",
+        "https://housedems.ct.gov/Belton/Biography",
         "https://justfacts.votesmart.org/candidate/biography/211498/kai-belton",
         "https://www.linkedin.com/in/kai-belton-97218962"
       ]
@@ -2240,9 +2319,11 @@
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Kara_Rochelle",
+        "https://ctmirror.org/representative/kara-rochelle",
         "https://en.wikipedia.org/wiki/Kara_Rochelle",
         "https://justfacts.votesmart.org/candidate/biography/185741/kara-rochelle",
-        "https://www.housedems.ct.gov/rochelle"
+        "https://www.housedems.ct.gov/rochelle",
+        "https://www.housedems.ct.gov/Rochelle/Biography"
       ]
     },
     {
@@ -2258,6 +2339,7 @@
       ],
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
+        "https://abrashgalleries.com",
         "https://ballotpedia.org/Karen_Reddington-Hughes",
         "https://en.wikipedia.org/wiki/Karen_Reddington-Hughes",
         "https://justfacts.votesmart.org/candidate/biography/208603/karen-reddington-hughes",
@@ -2320,6 +2402,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Kenneth_Gucker",
+        "https://ctmirror.org/representative/kenneth-gucker",
         "https://en.wikipedia.org/wiki/Ken_Gucker",
         "https://justfacts.votesmart.org/candidate/biography/172359/kenneth-gucker",
         "https://www.housedems.ct.gov/gucker"
@@ -2375,6 +2458,7 @@
       "email": "kurt.vail@housegop.ct.gov",
       "links": [
         "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27052%27&dist_name=Kurt,%20Vail",
+        "https://www.cthousegop.com/vail",
         "https://www.cthousegop.com/Vail/",
         "https://www.cthousegop.com/Vail/main/"
       ],
@@ -2383,6 +2467,7 @@
         "https://ballotpedia.org/Kurt_Vail",
         "https://en.wikipedia.org/wiki/Kurt_Vail",
         "https://justfacts.votesmart.org/candidate/biography/154847/kurt-vail",
+        "https://www.cthousegop.com/vail",
         "https://www.cthousegop.com/Vail/main",
         "https://www.cthousegop.com/Vail/main/",
         "https://www.linkedin.com/in/kurt-vail-69413a27"
@@ -2403,8 +2488,11 @@
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Larry_Butler_(Connecticut)",
+        "https://ctmirror.org/representative/larry-butler",
+        "https://en.wikipedia.org/wiki/Larry_Butler_(Connecticut_politician)",
         "https://justfacts.votesmart.org/candidate/biography/68422/larry-butler",
         "https://www.housedems.ct.gov/Butler",
+        "https://www.housedems.ct.gov/Butler/Biography",
         "https://www.linkedin.com/in/larry-b-butler-75548a31"
       ]
     },
@@ -2454,14 +2542,17 @@
       "email": "lezlye.zupkus@housegop.ct.gov",
       "links": [
         "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27089%27&dist_name=089-Lezlye%20Zupkus",
+        "https://www.cthousegop.com/zupkus",
         "https://www.cthousegop.com/Zupkus/",
         "https://www.cthousegop.com/Zupkus/main/"
       ],
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Lezlye_Zupkus",
+        "https://ctmirror.org/representative/lezlye-zupkus",
         "https://en.wikipedia.org/wiki/Lezlye_Zupkus",
         "https://justfacts.votesmart.org/candidate/biography/141175/lezlye-zupkus",
+        "https://www.cthousegop.com/zupkus",
         "https://www.cthousegop.com/Zupkus/main",
         "https://www.cthousegop.com/Zupkus/main/",
         "https://www.linkedin.com/in/lezlye-zupkus-57238225"
@@ -2505,6 +2596,7 @@
         "https://en.wikipedia.org/wiki/Lucy_Dathan",
         "https://justfacts.votesmart.org/candidate/biography/185782/lucia-dathan",
         "https://www.housedems.ct.gov/dathan",
+        "https://www.housedems.ct.gov/Dathan/Biography",
         "https://www.linkedin.com/in/lucydathan"
       ]
     },
@@ -2524,7 +2616,10 @@
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/MD_Rahman",
+        "https://en.wikipedia.org/wiki/MD_Rahman",
+        "https://justfacts.votesmart.org/candidate/biography/208745/md-rahman",
         "https://www.linkedin.com/in/md-rahman-a10923196",
+        "https://www.linkedin.com/in/senator-md-rahman-a10923196",
         "https://www.senatedems.ct.gov/rahman",
         "https://www.senatedems.ct.gov/senator/md-rahman"
       ]
@@ -2542,6 +2637,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/MJ_Shannon",
+        "https://ctmirror.org/representative/mj-shannon",
         "https://en.wikipedia.org/wiki/MJ_Shannon",
         "https://justfacts.votesmart.org/candidate/biography/219101/michael-shannon",
         "https://www.housedems.ct.gov/Shannon",
@@ -2560,13 +2656,14 @@
       "links": [
         "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S29%27&dist_name=Flexer,%20Mae",
         "https://www.senatedems.ct.gov/Flexer",
-        "https://www.senatedems.ct.gov/Flexer.php",
         "https://www.senatedems.ct.gov/senator/mae-flexer"
       ],
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Mae_Flexer",
         "https://en.wikipedia.org/wiki/Mae_Flexer",
+        "https://j.futurefacts.votesmart.io/candidate/biography/107174/mae-flexer",
+        "https://justfacts.votesmart.org/candidate/biography/107174/mae-flexer",
         "https://www.linkedin.com/in/mae-flexer-157b5010",
         "https://www.senatedems.ct.gov/Flexer.php",
         "https://www.senatedems.ct.gov/senator/mae-flexer",
@@ -2587,7 +2684,10 @@
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Marcus_Brown",
+        "https://en.wikipedia.org/wiki/Marcus_Brown_(politician)",
+        "https://justfacts.votesmart.org/candidate/biography/199637/marcus-brown",
         "https://www.housedems.ct.gov/BrownM",
+        "https://www.housedems.ct.gov/BrownM/Biography",
         "https://www.linkedin.com/in/marcus-a-brown-047604204"
       ]
     },
@@ -2627,6 +2727,7 @@
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Mark_DeCaprio",
+        "https://en.wikipedia.org/wiki/Mark_DeCaprio",
         "https://justfacts.votesmart.org/candidate/biography/185695/mark-decaprio",
         "https://www.cthousegop.com/DeCaprio",
         "https://www.cthousegop.com/DeCaprio/"
@@ -2688,13 +2789,13 @@
       "links": [
         "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S11%27&dist_name=Looney,%20Martin%20M.",
         "https://www.senatedems.ct.gov/Looney",
-        "https://www.senatedems.ct.gov/Looney.php",
         "https://www.senatedems.ct.gov/senator/martin-m-looney"
       ],
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Martin_Looney",
         "https://en.wikipedia.org/wiki/Martin_Looney",
+        "https://justfacts.votesmart.org/candidate/biography/7117/martin-looney",
         "https://www.linkedin.com/in/martin-looney-0059447b",
         "https://www.senatedems.ct.gov/Looney.php",
         "https://www.senatedems.ct.gov/senator/martin-m-looney",
@@ -2717,6 +2818,7 @@
         "https://ballotpedia.org/Marty_Foncello",
         "https://en.wikipedia.org/wiki/Martin_Foncello",
         "https://justfacts.votesmart.org/candidate/biography/208693/martin-foncello",
+        "https://sengov.com/states/connecticut/martin-foncello",
         "https://www.cthousegop.com/Foncello",
         "https://www.cthousegop.com/Foncello/"
       ]
@@ -2735,6 +2837,7 @@
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Mary_Fortier",
+        "https://ctmirror.org/representative/mary-fortier",
         "https://en.wikipedia.org/wiki/Mary_Fortier",
         "https://justfacts.votesmart.org/candidate/biography/148381/mary-fortier",
         "https://www.housedems.ct.gov/Fortier",
@@ -2779,7 +2882,9 @@
         "https://ballotpedia.org/Mary_Welander",
         "https://en.wikipedia.org/wiki/Mary_Welander",
         "https://justfacts.votesmart.org/candidate/biography/185750/mary-welander",
-        "https://www.housedems.ct.gov/Welander"
+        "https://www.housedems.ct.gov/Welander",
+        "https://www.housedems.ct.gov/Welander/Biography",
+        "https://www.linkedin.com/in/mary-welander-b778676"
       ]
     },
     {
@@ -2799,6 +2904,7 @@
         "https://ballotpedia.org/Maryam_Khan",
         "https://en.wikipedia.org/wiki/Maryam_Khan",
         "https://justfacts.votesmart.org/candidate/biography/201911/maryam-khan",
+        "https://www.housedems.ct.gov/Kahn/Biography",
         "https://www.housedems.ct.gov/khan",
         "https://www.linkedin.com/in/maryam-khan-45a543a1"
       ]
@@ -2841,6 +2947,7 @@
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Matthew_Lesser",
         "https://en.wikipedia.org/wiki/Matt_Lesser",
+        "https://justfacts.votesmart.org/candidate/biography/107330/matt-lesser",
         "https://www.linkedin.com/in/matthew-lesser-bb941414",
         "https://www.senatedems.ct.gov/lesser",
         "https://www.senatedems.ct.gov/senator/matt-lesser",
@@ -2895,7 +3002,7 @@
       "state": "CT",
       "chamber": "lower",
       "district": "82",
-      "party": "Democratic/Working Families",
+      "party": "Democratic",
       "email": "michaeld.quinn@cga.ct.gov",
       "links": [
         "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27082%27&dist_name=082%20-%Quinn,%Michael%20D.",
@@ -2966,9 +3073,11 @@
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Minnie_Gonzalez",
+        "https://ctmirror.org/representative/minnie-gonzalez",
         "https://en.wikipedia.org/wiki/Minnie_Gonzalez",
         "https://justfacts.votesmart.org/candidate/biography/14045/minnie-gonzalez",
-        "https://www.housedems.ct.gov/Gonzalez"
+        "https://www.housedems.ct.gov/Gonzalez",
+        "https://www.housedems.ct.gov/Gonzalez/Biography"
       ]
     },
     {
@@ -2981,6 +3090,7 @@
       "email": "mitch.bolinsky@housegop.ct.gov",
       "links": [
         "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27106%27&dist_name=Bolinsky,%20Mitch",
+        "https://www.cthousegop.com/bolinsky",
         "https://www.cthousegop.com/Bolinsky/",
         "https://www.cthousegop.com/Bolinsky/main/"
       ],
@@ -2989,6 +3099,8 @@
         "https://ballotpedia.org/Mitch_Bolinsky",
         "https://en.wikipedia.org/wiki/Mitch_Bolinsky",
         "https://justfacts.votesmart.org/candidate/biography/141185/mitch-bolinsky",
+        "https://www.cthousegop.com/bolinsky",
+        "https://www.cthousegop.com/bolinsky/about",
         "https://www.cthousegop.com/Bolinsky/main",
         "https://www.cthousegop.com/Bolinsky/main/",
         "https://www.linkedin.com/in/mbolinsky"
@@ -3028,6 +3140,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/Nick_Gauthier",
+        "https://en.wikipedia.org/wiki/Nick_Gauthier",
+        "https://justfacts.votesmart.org/candidate/biography/183878/nick-gauthier",
         "https://www.housedems.ct.gov/Gauthier",
         "https://www.housedems.ct.gov/Gauthier/Biography",
         "https://www.linkedin.com/in/nicholasgauthier"
@@ -3063,14 +3177,17 @@
       "email": "nicole.klarides-ditria@housegop.ct.gov",
       "links": [
         "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27105%27&dist_name=Klarides-Ditria,%20Nicole",
+        "https://www.cthousegop.com/klarides-ditria",
         "https://www.cthousegop.com/Klarides-Ditria/",
         "https://www.cthousegop.com/Klarides-Ditria/main/"
       ],
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Nicole_Klarides-Ditria",
+        "https://ctmirror.org/representative/nicole-klarides-ditria",
         "https://en.wikipedia.org/wiki/Nicole_Klarides-Ditria",
         "https://justfacts.votesmart.org/candidate/biography/172269/nicole-klarides-ditria",
+        "https://www.cthousegop.com/klarides-ditria",
         "https://www.cthousegop.com/Klarides-Ditria/main",
         "https://www.cthousegop.com/Klarides-Ditria/main/",
         "https://www.linkedin.com/in/nicole-klarides-ditria-476083a0"
@@ -3114,6 +3231,7 @@
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Patricia_Dillon",
+        "https://ctmirror.org/representative/patricia-dillon",
         "https://en.wikipedia.org/wiki/Patricia_Dillon",
         "https://justfacts.votesmart.org/candidate/biography/7169/patricia-dillon",
         "https://www.housedems.ct.gov/Dillon",
@@ -3138,6 +3256,7 @@
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Patricia_Miller_(Connecticut)",
         "https://en.wikipedia.org/wiki/Patricia_Billie_Miller",
+        "https://justfacts.votesmart.org/candidate/biography/105769/patricia-miller",
         "https://www.senatedems.ct.gov/Miller",
         "https://www.senatedems.ct.gov/senator/patricia-billie-miller",
         "https://www.senatedems.ct.gov/senator/patricia-billie-miller/bio"
@@ -3183,6 +3302,7 @@
         "https://justfacts.votesmart.org/candidate/biography/193983/pat-callahan",
         "https://www.cthousegop.com/Callahan",
         "https://www.cthousegop.com/Callahan/",
+        "https://www.cthousegop.com/callahan/about",
         "https://www.linkedin.com/in/patrick-callahan-68276a129"
       ]
     },
@@ -3243,6 +3363,7 @@
       "sources": [
         "https://ballotpedia.org/Paul_Honig",
         "https://en.wikipedia.org/wiki/Paul_Honig",
+        "https://justfacts.votesmart.org/candidate/185715/paul-honig",
         "https://www.linkedin.com/in/paul-honig-70b20116",
         "https://www.senatedems.ct.gov/senator/paul-honig"
       ]
@@ -3282,6 +3403,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Rebecca_Martinez",
+        "https://ctmirror.org/representative/rebecca-martinez",
         "https://en.wikipedia.org/wiki/Rebecca_Martinez",
         "https://justfacts.votesmart.org/candidate/biography/208565/rebecca-martinez",
         "https://www.housedems.ct.gov/martinez",
@@ -3318,7 +3440,6 @@
       "email": "rick.lopes@cga.ct.gov",
       "links": [
         "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S06%27&dist_name=Lopes,%20Rick",
-        "https://www.housedems.ct.gov/Lopes",
         "https://www.senatedems.ct.gov/lopes",
         "https://www.senatedems.ct.gov/senator/rick-lopes"
       ],
@@ -3395,6 +3516,7 @@
         "https://en.wikipedia.org/wiki/Roland_Lemar",
         "https://justfacts.votesmart.org/candidate/biography/72566/roland-lemar",
         "https://www.housedems.ct.gov/lemar",
+        "https://www.housedems.ct.gov/Lemar/Biography",
         "https://www.linkedin.com/in/rolandlemar"
       ]
     },
@@ -3415,7 +3537,9 @@
         "https://ballotpedia.org/Ronald_Napoli_Jr.",
         "https://en.wikipedia.org/wiki/Ronald_Napoli_Jr.",
         "https://justfacts.votesmart.org/candidate/biography/130366/ronald-napoli-jr",
-        "https://www.housedems.ct.gov/napoli"
+        "https://www.housedems.ct.gov/napoli",
+        "https://www.housedems.ct.gov/Napoli/Biography",
+        "https://www.linkedin.com/in/ron-napoli-jr-b98355259"
       ]
     },
     {
@@ -3458,6 +3582,7 @@
         "https://en.wikipedia.org/wiki/Sarah_Keitt",
         "https://justfacts.votesmart.org/candidate/biography/208723/sarah-keitt",
         "https://www.housedems.ct.gov/Keitt",
+        "https://www.housedems.ct.gov/Keitt/Biography",
         "https://www.linkedin.com/in/sarah-keitt-6360178"
       ]
     },
@@ -3609,6 +3734,7 @@
         "https://en.wikipedia.org/wiki/Steven_Stafstrom",
         "https://justfacts.votesmart.org/candidate/156183/steven-stafstrom-jr",
         "https://www.housedems.ct.gov/Stafstrom",
+        "https://www.housedems.ct.gov/Stafstrom/Biography",
         "https://www.linkedin.com/in/stevestafstrom",
         "https://www.pullcom.com/people-stevenstafstrom"
       ]
@@ -3646,6 +3772,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/Sujata_Gadkar-Wilcox",
+        "https://en.wikipedia.org/wiki/Sujata_Gadkar-Wilcox",
+        "https://justfacts.votesmart.org/candidate/185762/sujata-gadkar-wilcox",
         "https://www.qu.edu/faculty-and-staff/sujata-gadkar-wilcox",
         "https://www.senatedems.ct.gov/senator/sujata-gadkar-wilcox"
       ]
@@ -3667,7 +3795,8 @@
         "https://ballotpedia.org/Susan_Johnson,_Connecticut_Representative",
         "https://en.wikipedia.org/wiki/Susan_Johnson_(politician)",
         "https://justfacts.votesmart.org/candidate/biography/22189/susan-johnson",
-        "https://www.housedems.ct.gov/Johnson"
+        "https://www.housedems.ct.gov/Johnson",
+        "https://www.housedems.ct.gov/Johnson/Biography"
       ]
     },
     {
@@ -3680,14 +3809,17 @@
       "email": "tami.zawistowski@housegop.ct.gov",
       "links": [
         "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27061%27&dist_name=Zawistowski,%20Tami",
+        "https://www.cthousegop.com/zawistowski",
         "https://www.cthousegop.com/Zawistowski/",
         "https://www.cthousegop.com/Zawistowski/main/"
       ],
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Tami_Zawistowski",
+        "https://ctmirror.org/representative/tami-zawistowski",
         "https://en.wikipedia.org/wiki/Tami_Zawistowski",
         "https://justfacts.votesmart.org/candidate/biography/141155/tami-zawistowski",
+        "https://www.cthousegop.com/zawistowski",
         "https://www.cthousegop.com/Zawistowski/main",
         "https://www.cthousegop.com/Zawistowski/main/",
         "https://www.linkedin.com/in/resourcebooks"
@@ -3732,7 +3864,8 @@
         "https://ballotpedia.org/Tammy_Exum",
         "https://en.wikipedia.org/wiki/Tammy_Exum",
         "https://justfacts.votesmart.org/candidate/biography/186272/tammy-exum",
-        "https://www.housedems.ct.gov/exum"
+        "https://www.housedems.ct.gov/exum",
+        "https://www.housedems.ct.gov/Exum/Biography"
       ]
     },
     {
@@ -3770,6 +3903,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Tina_Courpas",
+        "https://ctmirror.org/representative/tina-courpas",
         "https://en.wikipedia.org/wiki/Tina_Courpas",
         "https://justfacts.votesmart.org/candidate/biography/219139/katherine-courpas",
         "https://www.cthousegop.com/courpas",
@@ -3786,6 +3920,7 @@
       "email": "tom.delnicki@housegop.ct.gov",
       "links": [
         "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27014%27&dist_name=Delnicki,%20Tom",
+        "https://www.cthousegop.com/Delnicki",
         "https://www.cthousegop.com/Delnicki/",
         "https://www.cthousegop.com/Delnicki/main/"
       ],
@@ -3794,6 +3929,7 @@
         "https://ballotpedia.org/Tom_Delnicki",
         "https://en.wikipedia.org/wiki/Tom_Delnicki",
         "https://justfacts.votesmart.org/candidate/biography/172152/tom-delnicki",
+        "https://www.cthousegop.com/Delnicki",
         "https://www.cthousegop.com/Delnicki/main",
         "https://www.cthousegop.com/Delnicki/main/",
         "https://www.linkedin.com/in/tom-delnicki-4944a471"
@@ -3820,6 +3956,7 @@
         "https://justfacts.votesmart.org/candidate/141206/tom-odea",
         "https://www.cthousegop.com/odea",
         "https://www.cthousegop.com/odea/",
+        "https://www.cthousegop.com/odea/about",
         "https://www.linkedin.com/in/thomas-p-o-dea-jr-935707"
       ]
     },
@@ -3886,6 +4023,7 @@
         "https://justfacts.votesmart.org/candidate/biography/195887/tony-scott",
         "https://www.cthousegop.com/Scott",
         "https://www.cthousegop.com/Scott/",
+        "https://www.cthousegop.com/scott/about",
         "https://www.linkedin.com/in/tonyjscott"
       ]
     },
@@ -3903,6 +4041,7 @@
       "sources": [
         "ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv",
         "https://ballotpedia.org/Tracy_Marra",
+        "https://en.wikipedia.org/wiki/Tracy_Marra",
         "https://justfacts.votesmart.org/candidate/biography/208730/tracy-marra",
         "https://www.cthousegop.com/Marra",
         "https://www.cthousegop.com/Marra/",
@@ -3949,6 +4088,7 @@
         "https://en.wikipedia.org/wiki/Trene%C3%A9_McGee",
         "https://justfacts.votesmart.org/candidate/biography/199728/trenee-mcgee",
         "https://www.housedems.ct.gov/McGeeT",
+        "https://www.housedems.ct.gov/McGeeT/Biography",
         "https://www.linkedin.com/in/trene%C3%A9-mcgee-4a6ba5b4"
       ]
     },
@@ -3962,6 +4102,7 @@
       "email": "vincent.candelora@housegop.ct.gov",
       "links": [
         "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27086%27&dist_name=Candelora,%20Vincent%20J.",
+        "https://www.cthousegop.com/candelora",
         "https://www.cthousegop.com/Candelora/",
         "https://www.cthousegop.com/Candelora/main/"
       ],
@@ -3970,6 +4111,7 @@
         "https://ballotpedia.org/Vincent_Candelora",
         "https://en.wikipedia.org/wiki/Vincent_Candelora",
         "https://justfacts.votesmart.org/candidate/65266/vin-candelora",
+        "https://www.cthousegop.com/candelora",
         "https://www.cthousegop.com/Candelora/main",
         "https://www.cthousegop.com/Candelora/main/",
         "https://www.linkedin.com/in/vincent-candelora-8981a67"

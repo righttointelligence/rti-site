@@ -7,6 +7,7 @@ import { STATE_PATHS, US_VIEWBOX } from "../data/usStatePaths";
 import { COUNTRY_OPTIONS } from "../data/countries";
 import { STATE_OPTIONS } from "../data/states";
 import { slugForAbbr } from "../lib/stateSlug";
+import { TRACE_PATH } from "../data/pageMeta";
 import MapTip, { type Tip } from "../components/MapTip";
 
 // The live stats page. Full-screen split hero (workbench v3): totals stacked
@@ -24,7 +25,10 @@ type Stats = {
 
 type View = "us" | "world";
 
-const NAME_OF: Record<string, string> = Object.fromEntries(STATE_OPTIONS);
+// DC is on the map but has no state action pack; its call is federal.
+const NAME_OF: Record<string, string> = { ...Object.fromEntries(STATE_OPTIONS), DC: "Washington, DC" };
+const actionPathFor = (abbr: string) =>
+  abbr === "DC" ? `${TRACE_PATH}#call-congress` : `/action/${slugForAbbr(abbr)}`;
 const COUNTRY_NAME_OF: Record<string, string> = Object.fromEntries(COUNTRY_OPTIONS);
 
 // The world map path data is the single heaviest asset in the app (~120KB of
@@ -109,15 +113,10 @@ export default function StatsPage() {
     };
   }, []);
 
-  const usTotal = useMemo(() => {
-    let n = 0;
-    for (const s of Object.values(stats?.states ?? {})) n += s.signups + s.calls;
-    return n;
-  }, [stats]);
-
   // US-only signatures (sum of the states). The US view shows the domestic
-  // fight; the World view shows every signature on earth. Calls are US-only
-  // by nature, so that number is the same in both views.
+  // fight; the World view shows every signature on earth, with the US as one
+  // signatures-only row so the world table sums to totals.signups. Calls are
+  // US-only by nature, so that number is the same in both views.
   const usSignups = useMemo(() => {
     let n = 0;
     for (const s of Object.values(stats?.states ?? {})) n += s.signups;
@@ -133,12 +132,12 @@ export default function StatsPage() {
   }, [stats]);
 
   const maxCountry = useMemo(() => {
-    let max = usTotal;
+    let max = usSignups;
     for (const c of Object.values(stats?.countries ?? {})) {
       max = Math.max(max, c.signups);
     }
     return max;
-  }, [stats, usTotal]);
+  }, [stats, usSignups]);
 
   const rows = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -152,7 +151,7 @@ export default function StatsPage() {
     }
     // world view: the US as one row + every country on the board
     const world = [
-      { abbr: "US", name: "United States", signups: usTotal, calls: 0, total: usTotal },
+      { abbr: "US", name: "United States", signups: usSignups, calls: 0, total: usSignups },
       ...Object.entries(stats?.countries ?? {}).map(([abbr, c]) => ({
         abbr,
         name: COUNTRY_NAME_OF[abbr] ?? abbr,
@@ -164,12 +163,12 @@ export default function StatsPage() {
     return world
       .filter((r) => !q || r.name.toLowerCase().includes(q) || r.abbr.toLowerCase() === q)
       .sort((a, b) => b.total - a.total || a.name.localeCompare(b.name));
-  }, [stats, query, view, usTotal]);
+  }, [stats, query, view, usSignups]);
 
   const activePlaces =
     view === "us"
       ? Object.values(stats?.states ?? {}).filter((s) => s.signups + s.calls > 0).length
-      : Object.keys(stats?.countries ?? {}).length + (usTotal > 0 ? 1 : 0);
+      : Object.keys(stats?.countries ?? {}).length + (usSignups > 0 ? 1 : 0);
 
   const sel = selected
     ? view === "us"
@@ -181,7 +180,7 @@ export default function StatsPage() {
       : {
           abbr: selected,
           name: selected === "US" ? "United States" : (COUNTRY_NAME_OF[selected] ?? selected),
-          signups: selected === "US" ? usTotal : (stats?.countries[selected]?.signups ?? 0),
+          signups: selected === "US" ? usSignups : (stats?.countries[selected]?.signups ?? 0),
           calls: 0,
         }
     : null;
@@ -200,7 +199,7 @@ export default function StatsPage() {
   };
 
   const fillWorld = (code: string): string | undefined => {
-    const n = code === "US" ? usTotal : (stats?.countries[code]?.signups ?? 0);
+    const n = code === "US" ? usSignups : (stats?.countries[code]?.signups ?? 0);
     if (n === 0) return undefined;
     const t = maxCountry > 0 ? n / maxCountry : 1;
     return `rgba(22,163,74,${(0.3 + 0.7 * t).toFixed(3)})`;
@@ -245,8 +244,8 @@ export default function StatsPage() {
                 </p>
                 <div className="statsactions">
                   {view === "us" ? (
-                    <Link className="cta statscta" to={`/action/${slugForAbbr(sel.abbr)}`}>
-                      Take action in {sel.name} →
+                    <Link className="cta statscta" to={actionPathFor(sel.abbr)}>
+                      {sel.abbr === "DC" ? "Call Congress from DC →" : `Take action in ${sel.name} →`}
                     </Link>
                   ) : (
                     <Link className="cta statscta" to="/">
@@ -347,7 +346,7 @@ export default function StatsPage() {
                       setTip({
                         x: e.clientX,
                         y: e.clientY,
-                        text: `${world.WORLD_NAMES[code] ?? COUNTRY_NAME_OF[code] ?? code}: ${code === "US" ? usTotal : (stats?.countries[code]?.signups ?? 0)} signed`,
+                        text: `${world.WORLD_NAMES[code] ?? COUNTRY_NAME_OF[code] ?? code}: ${code === "US" ? usSignups : (stats?.countries[code]?.signups ?? 0)} signed`,
                       })
                     }
                   />

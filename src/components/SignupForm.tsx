@@ -16,7 +16,10 @@ import { saveZip, submitSignup } from "../lib/signup";
 // a "rti:total" window event so live counters update instantly.
 type Step = "email" | "place" | "zip" | "done";
 
-type SignupCtx = { launch: () => void; step: Step; stateKey: string };
+export type LaunchOpts = { email?: string; stateKey?: string };
+type SignupCtx = { launch: (opts?: LaunchOpts) => void; step: Step; stateKey: string };
+
+export const isEmail = (value: string) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(value.trim());
 const Ctx = createContext<SignupCtx | null>(null);
 
 export function useSignup(): SignupCtx {
@@ -103,16 +106,27 @@ export function SignupProvider({ children }: { children: ReactNode }) {
     };
   }, [open]);
 
-  const launch = () => {
+  // launch() opens at the email step. launch({ email }) with a valid email
+  // skips straight to state + zip, so an inline email box anywhere on the site
+  // hands off into this one flow. A finished signup stays on its done screen.
+  const launch = (opts?: LaunchOpts) => {
     setError(null);
-    if (step !== "done") setStep("email");
+    if (step !== "done") {
+      if (opts?.stateKey) {
+        setIntl(false);
+        setStateKey(opts.stateKey);
+      }
+      const prefilled = opts?.email && isEmail(opts.email) ? opts.email.trim() : null;
+      if (prefilled) setEmail(prefilled);
+      setStep(prefilled ? "place" : "email");
+    }
     setOpen(true);
   };
 
   const nextFromEmail = (e: React.FormEvent) => {
     e.preventDefault();
     setError(null);
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.trim())) {
+    if (!isEmail(email)) {
       setError("That email doesn't look right — double check it?");
       return;
     }
@@ -396,8 +410,8 @@ export function SignupProvider({ children }: { children: ReactNode }) {
               <p className="signupdonehead">You're in. ✓</p>
               <p className="signupdonebody">
                 Your signature just joined the count. Now the move that actually flips votes:{" "}
-                <b>a two-minute call to your state office.</b> We already wrote the script — you
-                just read it.
+                <b>a two-minute call to your lawmakers.</b> We find your exact offices and hand you
+                the script.
               </p>
               <Link
                 className="cta signupdonecta"
@@ -455,7 +469,7 @@ export default function SignupForm() {
   const [callPick, setCallPick] = useState(false);
   return (
     <div className="signup">
-      <button className="cta signupcta" type="button" onClick={launch}>
+      <button className="cta signupcta" type="button" onClick={() => launch()}>
         {step !== "done"
           ? "Sign to protect local AI →"
           : stateKey
@@ -492,5 +506,79 @@ export default function SignupForm() {
         )}
       </p>
     </div>
+  );
+}
+
+// Inline email box for the end of a page or a bill card. It only collects the
+// email, then hands off to the one signup modal at the state + zip step.
+export function InlineEmailCta({
+  title,
+  lede,
+  button = "Find my reps →",
+  stateKey,
+  idx,
+}: {
+  title: string;
+  lede?: string;
+  button?: string;
+  stateKey?: string;
+  idx?: string;
+}) {
+  const { launch, step } = useSignup();
+  const [email, setEmail] = useState("");
+  const [error, setError] = useState<string | null>(null);
+
+  if (step === "done") {
+    return (
+      <div className="inlinecta" role="status">
+        {idx && <p className="idx">{idx}</p>}
+        <p className="inlinectahead">You're signed. Now make the call.</p>
+        <button className="cta inlinectabtn" type="button" onClick={() => launch()}>
+          Find my reps →
+        </button>
+      </div>
+    );
+  }
+
+  return (
+    <form
+      className="inlinecta"
+      onSubmit={(e) => {
+        e.preventDefault();
+        if (!isEmail(email)) {
+          setError("That email doesn't look right. Double check it?");
+          return;
+        }
+        setError(null);
+        launch({ email, stateKey });
+      }}
+    >
+      {idx && <p className="idx">{idx}</p>}
+      <p className="inlinectahead">{title}</p>
+      {lede && <p className="inlinectalede">{lede}</p>}
+      <div className="signuprow">
+        <input
+          className="signupinput"
+          type="email"
+          inputMode="email"
+          autoComplete="email"
+          placeholder="you@email.com"
+          aria-label="Email address"
+          value={email}
+          onChange={(e) => setEmail(e.target.value)}
+          required
+        />
+        <button className="cta signupnext" type="submit">
+          {button}
+        </button>
+      </div>
+      {error && <p className="signuperror">{error}</p>}
+      <p className="signupnote">
+        Next: your state and ZIP, then your exact reps and a script. No spam, never sold.{" "}
+        <Link className="actlink" to="/privacy">
+          Privacy →
+        </Link>
+      </p>
+    </form>
   );
 }

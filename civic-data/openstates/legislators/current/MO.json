@@ -3,35 +3,11 @@
   "name": "Missouri",
   "sourceUrl": "https://data.openstates.org/people/current/mo.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
-  "count": 192,
-  "upperCount": 34,
-  "lowerCount": 158,
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
+  "count": 188,
+  "upperCount": 33,
+  "lowerCount": 155,
   "legislators": [
-    {
-      "id": "ocd-person/ba6eb394-0402-49ba-9917-c5618d8a1589",
-      "name": "Aaron Crossley",
-      "state": "MO",
-      "chamber": "lower",
-      "district": "29",
-      "party": "Democratic",
-      "email": "aaron.crossley@house.mo.gov",
-      "links": [
-        "https://house.mo.gov/MemberDetails.aspx?district=29",
-        "https://house.mo.gov/MemberDetails.aspx?year=2023&code=R&district=029",
-        "https://house.mo.gov/MemberDetails.aspx?year=2023&code=R&district=29"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Aaron_Crossley",
-        "https://en.wikipedia.org/wiki/Aaron_Crossley",
-        "https://house.mo.gov/memberdetails.aspx?district=029",
-        "https://house.mo.gov/MemberDetails.aspx?district=29",
-        "https://house.mo.gov/MemberDetails.aspx?year=2023&code=R&district=029",
-        "https://house.mo.gov/MemberDetails.aspx?year=2023&code=R&district=29",
-        "https://justfacts.votesmart.org/candidate/biography/205695/aaron-crossley",
-        "https://www.linkedin.com/in/aaron-crossley"
-      ]
-    },
     {
       "id": "ocd-person/f436aa10-c006-4128-9748-050bf50c4e21",
       "name": "Adam Schnelting",
@@ -45,7 +21,6 @@
         "https://house.mo.gov/MemberDetails.aspx?year=2021&code=R&district=104",
         "https://house.mo.gov/MemberDetails.aspx?year=2023&code=R&district=069",
         "https://www.house.mo.gov/MemberDetails.aspx?district=104",
-        "https://www.senate.mo.gov/Senators/Member/23",
         "https://www.senate.mo.gov/Senators/Member?id=6375"
       ],
       "sources": [
@@ -117,8 +92,6 @@
       "party": "Democratic",
       "email": "angela.mosley@senate.mo.gov",
       "links": [
-        "https://www.senate.mo.gov/mem13",
-        "https://www.senate.mo.gov/Senators/Member/13",
         "https://www.senate.mo.gov/Senators/Member?id=20"
       ],
       "sources": [
@@ -171,6 +144,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Anthony_Ealy",
+        "https://en.wikipedia.org/wiki/Anthony_Ealy",
         "https://house.mo.gov/MemberDetails.aspx?district=36",
         "https://house.mo.gov/MemberDetails.aspx?year=2023&code=R&district=036",
         "https://house.mo.gov/MemberDetails.aspx?year=2023&code=R&district=36",
@@ -211,8 +185,6 @@
       "email": "barbara.washington@senate.mo.gov",
       "links": [
         "https://www.house.mo.gov/MemberDetails.aspx?district=23",
-        "https://www.senate.mo.gov/mem09",
-        "https://www.senate.mo.gov/Senators/Member/09",
         "https://www.senate.mo.gov/Senators/Member?id=31"
       ],
       "sources": [
@@ -244,6 +216,7 @@
         "https://www.house.mo.gov/MemberDetails.aspx?district=146"
       ],
       "sources": [
+        "https://ballotpedia.org/Barry_Hovis",
         "https://en.wikipedia.org/wiki/Barry_Hovis",
         "https://house.mo.gov/MemberDetails.aspx?district=146",
         "https://house.mo.gov/MemberDetails.aspx?year=2021&code=R&district=146",
@@ -283,7 +256,6 @@
       "party": "Republican",
       "email": "ben.brown@senate.mo.gov",
       "links": [
-        "https://www.senate.mo.gov/Senators/Member/26",
         "https://www.senate.mo.gov/Senators/Member?id=271"
       ],
       "sources": [
@@ -477,6 +449,7 @@
       "sources": [
         "https://ballotpedia.org/Bill_Owen",
         "https://ballotpedia.org/Bill_Owen_(Missouri)",
+        "https://en.wikipedia.org/wiki/Bill_Owen_(Missouri_politician)",
         "https://en.wikipedia.org/wiki/Bill_Owen_(politician)",
         "https://house.mo.gov/MemberDetails.aspx?district=131",
         "https://house.mo.gov/memberdetails.aspx?district=131&",
@@ -605,7 +578,6 @@
         "https://house.mo.gov/MemberDetails.aspx?year=2021&code=R&district=138",
         "https://house.mo.gov/MemberDetails.aspx?year=2023&code=R&district=138",
         "https://www.house.mo.gov/MemberDetails.aspx?district=138",
-        "https://www.senate.mo.gov/Senators/Member/33",
         "https://www.senate.mo.gov/Senators/Member?id=6377"
       ],
       "sources": [
@@ -727,8 +699,6 @@
       "party": "Democratic",
       "email": "brian.williams@senate.mo.gov",
       "links": [
-        "https://www.senate.mo.gov/mem14",
-        "https://www.senate.mo.gov/Senators/Member/14",
         "https://www.senate.mo.gov/Senators/Member?id=34"
       ],
       "sources": [
@@ -990,8 +960,6 @@
       "party": "Republican",
       "email": "cindy.olaughlin@senate.mo.gov",
       "links": [
-        "https://www.senate.mo.gov/mem18",
-        "https://www.senate.mo.gov/Senators/Member/18",
         "https://www.senate.mo.gov/Senators/Member?id=21"
       ],
       "sources": [
@@ -1262,7 +1230,6 @@
       "email": "david.gregory@senate.mo.gov",
       "links": [
         "https://house.mo.gov/MemberDetails.aspx?year=2021&code=R&district=096",
-        "https://senate.mo.gov/Senators/Member/15",
         "https://www.house.mo.gov/MemberDetails.aspx?district=96",
         "https://www.senate.mo.gov/Senators/Member?id=6371"
       ],
@@ -1363,31 +1330,6 @@
       ]
     },
     {
-      "id": "ocd-person/914b9a95-6dd2-4d1d-8dc4-eed597b02e53",
-      "name": "Dirk Deaton",
-      "state": "MO",
-      "chamber": "lower",
-      "district": "159",
-      "party": "Republican",
-      "email": "dirk.deaton@house.mo.gov",
-      "links": [
-        "https://house.mo.gov/MemberDetails.aspx?district=159",
-        "https://house.mo.gov/MemberDetails.aspx?year=2021&code=R&district=159",
-        "https://house.mo.gov/MemberDetails.aspx?year=2023&code=R&district=159",
-        "https://www.house.mo.gov/MemberDetails.aspx?district=159"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Dirk_Deaton",
-        "https://en.wikipedia.org/wiki/Dirk_Deaton",
-        "https://house.mo.gov/MemberDetails.aspx?district=159",
-        "https://house.mo.gov/MemberDetails.aspx?year=2021&code=R&district=159",
-        "https://house.mo.gov/MemberDetails.aspx?year=2023&code=R&district=159",
-        "https://house.mo.gov/MemberGridCluster.aspx",
-        "https://justfacts.votesmart.org/candidate/biography/183481/dirk-deaton",
-        "https://www.house.mo.gov/MemberDetails.aspx?district=159"
-      ]
-    },
-    {
       "id": "ocd-person/af64f0a2-f3ff-4c6d-b24f-62c3941d1da4",
       "name": "Don Mayhew",
       "state": "MO",
@@ -1444,8 +1386,6 @@
       "email": "doug.beck@senate.mo.gov",
       "links": [
         "https://www.house.mo.gov/MemberDetails.aspx?district=92",
-        "https://www.senate.mo.gov/mem01/",
-        "https://www.senate.mo.gov/Senators/Member/01",
         "https://www.senate.mo.gov/Senators/Member?id=3"
       ],
       "sources": [
@@ -1687,32 +1627,6 @@
       ]
     },
     {
-      "id": "ocd-person/b93bdb73-001b-43ed-a436-99ad2efe4937",
-      "name": "Ian Mackey",
-      "state": "MO",
-      "chamber": "lower",
-      "district": "99",
-      "party": "Democratic",
-      "email": "ian.mackey@house.mo.gov",
-      "links": [
-        "https://house.mo.gov/MemberDetails.aspx?district=099",
-        "https://house.mo.gov/MemberDetails.aspx?year=2021&code=R&district=087",
-        "https://house.mo.gov/MemberDetails.aspx?year=2023&code=R&district=099",
-        "https://www.house.mo.gov/MemberDetails.aspx?district=87"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Ian_Mackey",
-        "https://en.wikipedia.org/wiki/Ian_Mackey",
-        "https://house.mo.gov/MemberDetails.aspx?district=099",
-        "https://house.mo.gov/MemberDetails.aspx?year=2021&code=R&district=087",
-        "https://house.mo.gov/MemberDetails.aspx?year=2023&code=R&district=099",
-        "https://house.mo.gov/MemberGridCluster.aspx",
-        "https://justfacts.votesmart.org/candidate/biography/183274/ian-mackey",
-        "https://www.house.mo.gov/MemberDetails.aspx?district=87",
-        "https://www.imackey.com/meet-ian"
-      ]
-    },
-    {
       "id": "ocd-person/b7335950-e605-45b7-9c64-1e725315deca",
       "name": "Jaclyn Zimmermann",
       "state": "MO",
@@ -1748,7 +1662,6 @@
         "https://house.mo.gov/MemberDetails.aspx?district=148",
         "https://house.mo.gov/MemberDetails.aspx?year=2021&code=R&district=148",
         "https://house.mo.gov/MemberDetails.aspx?year=2023&code=R&district=148",
-        "https://www.senate.mo.gov/Senators/Member/27",
         "https://www.senate.mo.gov/Senators/Member?id=6376"
       ],
       "sources": [
@@ -1792,8 +1705,6 @@
       "party": "Republican",
       "email": "jason.bean@senate.mo.gov",
       "links": [
-        "https://www.senate.mo.gov/mem25",
-        "https://www.senate.mo.gov/Senators/Member/25",
         "https://www.senate.mo.gov/Senators/Member?id=2"
       ],
       "sources": [
@@ -1968,7 +1879,6 @@
       "party": "Republican",
       "email": "jill.carter@senate.mo.gov",
       "links": [
-        "https://www.senate.mo.gov/Senators/Member/32/",
         "https://www.senate.mo.gov/Senators/Member?id=273"
       ],
       "sources": [
@@ -2081,7 +1991,6 @@
       "email": "joe.nicola@senate.mo.gov",
       "links": [
         "https://senatorjoenicola.com/",
-        "https://www.senate.mo.gov/Senators/Member/11",
         "https://www.senate.mo.gov/Senators/Member?id=6370"
       ],
       "sources": [
@@ -2258,8 +2167,6 @@
       "party": "Republican",
       "email": "justin.brown@senate.mo.gov",
       "links": [
-        "https://www.senate.mo.gov/mem16",
-        "https://www.senate.mo.gov/Senators/Member/16",
         "https://www.senate.mo.gov/Senators/Member?id=6"
       ],
       "sources": [
@@ -2282,8 +2189,6 @@
       "party": "Democratic",
       "email": "karla.may@senate.mo.gov",
       "links": [
-        "https://www.senate.mo.gov/mem04",
-        "https://www.senate.mo.gov/Senators/Member/04",
         "https://www.senate.mo.gov/Senators/Member?id=18"
       ],
       "sources": [
@@ -2488,7 +2393,6 @@
         "https://house.mo.gov/MemberDetails.aspx?year=2021&code=R&district=051",
         "https://house.mo.gov/MemberDetails.aspx?year=2023&code=R&district=051",
         "https://house.mo.gov/MemberDetails.aspx?year=2023&code=R&district=51",
-        "https://www.senate.mo.gov/Senators/Member/21",
         "https://www.senate.mo.gov/Senators/Member?id=6374"
       ],
       "sources": [
@@ -2607,8 +2511,6 @@
       "party": "Republican",
       "email": "lincoln.hough@senate.mo.gov",
       "links": [
-        "https://www.senate.mo.gov/mem30",
-        "https://www.senate.mo.gov/Senators/Member/30",
         "https://www.senate.mo.gov/Senators/Member?id=15"
       ],
       "sources": [
@@ -2680,7 +2582,6 @@
         "https://house.mo.gov/MemberDetails.aspx?district=015",
         "https://house.mo.gov/MemberDetails.aspx?year=2021&code=R&district=015",
         "https://house.mo.gov/MemberDetails.aspx?year=2023&code=R&district=015",
-        "https://www.senate.mo.gov/Senators/Member/17",
         "https://www.senate.mo.gov/Senators/Member?id=6372"
       ],
       "sources": [
@@ -2904,7 +2805,6 @@
       "party": "Republican",
       "email": "maryelizabeth.coleman@senate.mo.gov",
       "links": [
-        "https://www.senate.mo.gov/Senators/Member/22",
         "https://www.senate.mo.gov/Senators/Member?id=272"
       ],
       "sources": [
@@ -3088,8 +2988,6 @@
       "party": "Republican",
       "email": "mike.bernskoetter@senate.mo.gov",
       "links": [
-        "https://www.senate.mo.gov/mem06",
-        "https://www.senate.mo.gov/Senators/Member/06",
         "https://www.senate.mo.gov/Senators/Member?id=4"
       ],
       "sources": [
@@ -3112,8 +3010,6 @@
       "party": "Republican",
       "email": "mike.cierpiot@senate.mo.gov",
       "links": [
-        "https://www.senate.mo.gov/mem08",
-        "https://www.senate.mo.gov/Senators/Member/08",
         "https://www.senate.mo.gov/Senators/Member?id=8"
       ],
       "sources": [
@@ -3159,7 +3055,6 @@
         "https://house.mo.gov/MemberDetails.aspx?year=2021&code=R&district=117",
         "https://house.mo.gov/MemberDetails.aspx?year=2023&code=R&district=117",
         "https://www.house.mo.gov/MemberDetails.aspx?district=117",
-        "https://www.senate.mo.gov/Senators/Member/03",
         "https://www.senate.mo.gov/Senators/Member?id=6368"
       ],
       "sources": [
@@ -3230,8 +3125,6 @@
       "email": "mike.moon@senate.mo.gov",
       "links": [
         "https://www.house.mo.gov/MemberDetails.aspx?district=157",
-        "https://www.senate.mo.gov/mem29",
-        "https://www.senate.mo.gov/Senators/Member/29",
         "https://www.senate.mo.gov/Senators/Member?id=19"
       ],
       "sources": [
@@ -3319,7 +3212,6 @@
       "party": "Republican",
       "email": "nick.schroer@senate.mo.gov",
       "links": [
-        "https://www.senate.mo.gov/Senators/Member/02",
         "https://www.senate.mo.gov/Senators/Member?id=276"
       ],
       "sources": [
@@ -3362,7 +3254,6 @@
         "https://house.mo.gov/MemberDetails.aspx?district=025",
         "https://house.mo.gov/MemberDetails.aspx?year=2021&code=R&district=025",
         "https://house.mo.gov/MemberDetails.aspx?year=2023&code=R&district=025",
-        "https://www.senate.mo.gov/Senators/Member/07",
         "https://www.senate.mo.gov/Senators/Member?id=6369"
       ],
       "sources": [
@@ -3547,8 +3438,6 @@
       "email": "rick.brattin@senate.mo.gov",
       "links": [
         "https://www.house.mo.gov/MemberDetails.aspx?district=55",
-        "https://www.senate.mo.gov/mem31",
-        "https://www.senate.mo.gov/Senators/Member/31",
         "https://www.senate.mo.gov/Senators/Member?id=5"
       ],
       "sources": [
@@ -3557,6 +3446,7 @@
         "https://house.mo.gov/MemberGridCluster.aspx",
         "https://justfacts.votesmart.org/candidate/biography/124815/rick-brattin-jr",
         "https://www.house.mo.gov/MemberDetails.aspx?district=55",
+        "https://www.linkedin.com/in/rick-brattin-474b5623",
         "https://www.senate.mo.gov/mem31",
         "https://www.senate.mo.gov/senators-listing",
         "https://www.senate.mo.gov/senators-listing/",
@@ -3641,7 +3531,6 @@
       "party": "Republican",
       "email": "rusty.black@senate.mo.gov",
       "links": [
-        "https://www.senate.mo.gov/Senators/Member/12",
         "https://www.senate.mo.gov/Senators/Member?id=270"
       ],
       "sources": [
@@ -3662,8 +3551,6 @@
       "party": "Republican",
       "email": "sandy.crawford@senate.mo.gov",
       "links": [
-        "https://www.senate.mo.gov/mem28",
-        "https://www.senate.mo.gov/Senators/Member/28",
         "https://www.senate.mo.gov/Senators/Member?id=9"
       ],
       "sources": [
@@ -3813,7 +3700,6 @@
       "party": "Democratic",
       "email": "stephen.webber@senate.mo.gov",
       "links": [
-        "https://senate.mo.gov/Senators/Member/19",
         "https://www.senate.mo.gov/Senators/Member?id=6373"
       ],
       "sources": [
@@ -3876,8 +3762,6 @@
       "party": "Democratic",
       "email": "steven.roberts@senate.mo.gov",
       "links": [
-        "https://www.senate.mo.gov/mem05",
-        "https://www.senate.mo.gov/Senators/Member/05",
         "https://www.senate.mo.gov/Senators/Member?id=26"
       ],
       "sources": [
@@ -4020,8 +3904,6 @@
       "party": "Republican",
       "email": "tony.luetkemeyer@senate.mo.gov",
       "links": [
-        "https://www.senate.mo.gov/mem34",
-        "https://www.senate.mo.gov/Senators/Member/34",
         "https://www.senate.mo.gov/Senators/Member?id=17"
       ],
       "sources": [
@@ -4065,7 +3947,6 @@
       "party": "Democratic",
       "email": "tracy.mccreery@senate.mo.gov",
       "links": [
-        "https://www.senate.mo.gov/Senators/Member/24",
         "https://www.senate.mo.gov/Senators/Member?id=277"
       ],
       "sources": [
@@ -4075,26 +3956,6 @@
         "https://www.linkedin.com/in/tracy-mccreery-23251912",
         "https://www.senate.mo.gov/Senators/Member/24",
         "https://www.senate.mo.gov/Senators/Member?id=277"
-      ]
-    },
-    {
-      "id": "ocd-person/0889a1d5-7416-4391-b235-6c7772dc5ce2",
-      "name": "Travis Fitzwater",
-      "state": "MO",
-      "chamber": "upper",
-      "district": "10",
-      "party": "Republican",
-      "email": "travis.fitzwater@senate.mo.gov",
-      "links": [
-        "https://www.senate.mo.gov/Senators/Member/10",
-        "https://www.senate.mo.gov/Senators/Member?id=269"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Travis_Fitzwater",
-        "https://en.wikipedia.org/wiki/Travis_Fitzwater",
-        "https://www.linkedin.com/in/travisfitzwater",
-        "https://www.senate.mo.gov/Senators/Member/10",
-        "https://www.senate.mo.gov/Senators/Member?id=269"
       ]
     },
     {

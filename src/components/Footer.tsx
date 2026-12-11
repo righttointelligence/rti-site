@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
+import { GUIDE_PATH, TRACE_PATH } from "../data/pageMeta";
 import {
   fetchCivicDataFreshness,
   formatCivicDataFreshness,
@@ -27,12 +28,14 @@ export default function Footer() {
   return (
     <footer className="pad">
       <div className="footlinks">
+        <Link to={TRACE_PATH}>TRACE Act</Link>
+        <Link to={GUIDE_PATH}>Save the Weights</Link>
+        <Link to="/stats">Stats</Link>
         <Link to="/privacy">Privacy</Link>
       </div>
       <p className="fine">
-        Right to Intelligence · not legal advice. Every state pack is marked{" "}
-        <span className="nr">source-verified draft</span> with provenance and a retrieval date where
-        available.
+        Right to Intelligence · not legal advice. Every bill and state pack links its official
+        sources with the date we checked them.
       </p>
       {freshness && <p className="fine">{formatCivicDataFreshness(freshness)}</p>}
       <img className="glyph footglyph" src="/rti-logo-small.webp" alt="" />

@@ -3,7 +3,7 @@
   "name": "Michigan",
   "sourceUrl": "https://data.openstates.org/people/current/mi.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
   "count": 148,
   "upperCount": 38,
   "lowerCount": 110,
@@ -500,7 +500,6 @@
       "party": "Democratic",
       "email": "sendcamilleri@senate.michigan.gov",
       "links": [
-        "https://housedems.com/camilleri",
         "https://senatedems.com/camilleri",
         "https://senatedems.com/camilleri/",
         "https://senatedems.com/camilleri/contact"
@@ -661,8 +660,7 @@
       "email": "douglaswozniak@house.mi.gov",
       "links": [
         "https://gophouse.org/member/repdougwozniak/posts",
-        "https://www.senatordougwozniak.com/",
-        "https://www.senatordougwozniak.com/contact"
+        "https://www.senatordougwozniak.com/"
       ],
       "sources": [
         "https://ballotpedia.org/Douglas_Wozniak",
@@ -809,7 +807,8 @@
         "https://RepJohnsen.com",
         "https://www.house.mi.gov/AllRepresentatives",
         "https://www.house.mi.gov/repdetail/repGinaJohnsen",
-        "https://www.linkedin.com/in/gina-johnsen-a6b08030"
+        "https://www.linkedin.com/in/gina-johnsen-a6b08030",
+        "https://www.linkedin.com/in/ginajohnsen"
       ]
     },
     {
@@ -1160,7 +1159,8 @@
         "https://senate.michigan.gov/senators/SenatorData.json",
         "https://senate.michigan.gov/senators/senatorinfo_list.html",
         "https://senatedems.com/moss",
-        "https://senatedems.com/moss/"
+        "https://senatedems.com/moss/",
+        "https://senatedems.com/moss/bio"
       ]
     },
     {
@@ -1304,7 +1304,6 @@
       "party": "Democratic",
       "email": "senjcherry@senate.michigan.gov",
       "links": [
-        "https://housedems.com/cherry",
         "https://senatedems.com/cherry",
         "https://senatedems.com/cherry/",
         "https://senatedems.com/cherry/contact"
@@ -1755,7 +1754,6 @@
       "party": "Democratic",
       "email": "senkhertel@senate.michigan.gov",
       "links": [
-        "https://housedems.com/hertel",
         "https://senatedems.com/hertel",
         "https://senatedems.com/hertel/",
         "https://senatedems.com/hertel/contact"
@@ -1990,7 +1988,6 @@
       "party": "Democratic",
       "email": "senmcavanagh@senate.michigan.gov",
       "links": [
-        "https://housedems.com/mary-cavanagh/",
         "https://senatedems.com/cavanagh",
         "https://senatedems.com/cavanagh/",
         "https://senatedems.com/cavanagh/contact"
@@ -2851,7 +2848,6 @@
       "party": "Democratic",
       "email": "sensanthony@senate.michigan.gov",
       "links": [
-        "https://housedems.com/anthony",
         "https://senatedems.com/anthony",
         "https://senatedems.com/anthony/",
         "https://senatedems.com/anthony/contact"
@@ -3154,8 +3150,7 @@
       "party": "Republican",
       "email": "timkelly@house.mi.gov",
       "links": [
-        "https://gophouse.org/member/RepTimKelly/",
-        "https://gophouse.org/representatives/central/kelly/"
+        "https://gophouse.org/member/RepTimKelly/"
       ],
       "sources": [
         "https://ballotpedia.org/Tim_Kelly_(Michigan_state_representative)",

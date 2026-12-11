@@ -3,9 +3,9 @@
   "name": "Illinois",
   "sourceUrl": "https://data.openstates.org/people/current/il.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
-  "count": 176,
-  "upperCount": 58,
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
+  "count": 177,
+  "upperCount": 59,
   "lowerCount": 118,
   "legislators": [
     {
@@ -732,7 +732,8 @@
         "https://state-representative-camille-y-lilly.webflow.io/",
         "https://www.ilga.gov/House/Members/Details/3279",
         "https://www.ilga.gov/house/Rep.asp?GA=103&MemberID=3046",
-        "https://www.ilga.gov/house/Rep.asp?MemberID=3279"
+        "https://www.ilga.gov/house/Rep.asp?MemberID=3279",
+        "https://www.staterepcamilleylilly.com/"
       ],
       "sources": [
         "https://ballotpedia.org/Camille_Y._Lilly",
@@ -748,7 +749,10 @@
         "https://www.ilga.gov/House/Members/Details/3279",
         "https://www.ilga.gov/house/Rep.asp?GA=103&MemberID=3046",
         "https://www.ilga.gov/house/Rep.asp?MemberID=3279",
-        "https://www.linkedin.com/in/camille-y-lilly-01b6b717"
+        "https://www.linkedin.com/in/camille-y-lilly-01b6b717",
+        "https://www.linkedin.com/in/rep-camille-y-lilly-assistant-majority-leader-01b6b717",
+        "https://www.staterepcamilleylilly.com",
+        "https://www.staterepcamilleylilly.com/about"
       ]
     },
     {
@@ -903,7 +907,7 @@
       "chamber": "upper",
       "district": "53",
       "party": "Republican",
-      "email": "chris@chrisbalkema.com",
+      "email": "balkema@ilsenategop.org",
       "phone": "815-844-9179",
       "districtPhone": "815-844-9179",
       "links": [
@@ -1165,6 +1169,7 @@
         "https://www.ilga.gov/House/Members/Details/3359",
         "https://www.ilga.gov/house/Rep.asp?GA=103&MemberID=3149",
         "https://www.ilga.gov/house/Rep.asp?MemberID=3359",
+        "https://www.linkedin.com/in/dan-ugaste-839ba046",
         "https://www.linkedin.com/in/daniel-ugaste-839ba046"
       ]
     },
@@ -1745,6 +1750,7 @@
       "sources": [
         "https://ballotpedia.org/Elizabeth_Hernandez_(Illinois)",
         "https://en.wikipedia.org/wiki/Elizabeth_Hernandez",
+        "https://en.wikipedia.org/wiki/Elizabeth_Hernandez_(politician)",
         "https://ilga.gov/house/default.asp?GA=101",
         "https://ilga.gov/house/default.asp?GA=102",
         "https://ilga.gov/house/default.asp?GA=103",
@@ -1836,7 +1842,7 @@
       "chamber": "upper",
       "district": "56",
       "party": "Republican",
-      "email": "harris@ilsenategop.org",
+      "email": "harriss@ilsenategop.org",
       "phone": "618-307-5789",
       "districtPhone": "618-307-5789",
       "links": [
@@ -1993,37 +1999,6 @@
       ]
     },
     {
-      "id": "ocd-person/1574a50f-6d50-4d7d-87ee-db0254e5093e",
-      "name": "Harry Benton",
-      "state": "IL",
-      "chamber": "lower",
-      "district": "97",
-      "party": "Democratic",
-      "email": "info@repharrybenton.com",
-      "phone": "815-254-0000",
-      "districtPhone": "815-254-0000",
-      "links": [
-        "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3241",
-        "https://www.ilga.gov/House/Members/Details/3432",
-        "https://www.ilga.gov/house/Rep.asp?GA=103&MemberID=3241",
-        "https://www.ilga.gov/house/Rep.asp?GA=104&MemberID=3432",
-        "https://www.ilga.gov/house/Rep.asp?MemberID=3432",
-        "https://www.repharrybenton.com/"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Harry_Benton",
-        "https://ilga.gov/house/default.asp?GA=103",
-        "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3241",
-        "https://justfacts.votesmart.org/candidate/biography/188026/harry-benton",
-        "https://www.ilga.gov/House/Members/Details/3432",
-        "https://www.ilga.gov/house/Rep.asp?GA=103&MemberID=3241",
-        "https://www.ilga.gov/house/Rep.asp?GA=104&MemberID=3432",
-        "https://www.ilga.gov/house/Rep.asp?MemberID=3432",
-        "https://www.linkedin.com/in/harry-benton-64151b19a",
-        "https://www.repharrybenton.com"
-      ]
-    },
-    {
       "id": "ocd-person/c7156dc3-31a6-4582-bf3a-b325c9dc868f",
       "name": "Hoan Huynh",
       "state": "IL",
@@ -2031,8 +2006,8 @@
       "district": "13",
       "party": "Democratic",
       "email": "hello@rephoanhuynh.com",
-      "phone": "773-348-3434",
-      "districtPhone": "773-348-3434",
+      "phone": "773-657-4655",
+      "districtPhone": "773-657-4655",
       "links": [
         "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3227",
         "https://www.ilga.gov/House/Members/Details/3418",
@@ -2107,8 +2082,7 @@
         "https://www.ilga.gov/House/Members/Details/3307",
         "https://www.ilga.gov/house/Rep.asp?GA=103&MemberID=3084",
         "https://www.ilga.gov/house/Rep.asp?GA=104&MemberID=3307",
-        "https://www.ilga.gov/house/Rep.asp?MemberID=3307",
-        "https://www.staterep40.com/"
+        "https://www.ilga.gov/house/Rep.asp?MemberID=3307"
       ],
       "sources": [
         "https://ballotpedia.org/Jaime_Andrade",
@@ -2503,6 +2477,26 @@
       ]
     },
     {
+      "id": "ocd-person/5ea8a157-c31c-407b-8378-6d80aa7280f9",
+      "name": "Jessica Dixon Heitman",
+      "state": "IL",
+      "chamber": "lower",
+      "district": "97",
+      "party": "Democratic",
+      "email": "repdixonheitman@repjdh.com",
+      "phone": "815-254-0000",
+      "districtPhone": "815-254-0000",
+      "links": [
+        "https://www.ilga.gov/House/Members/Details/3465"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Jessica_Dixon_Heitman",
+        "https://en.wikipedia.org/wiki/Jessica_Dixon_Heitman",
+        "https://www.ilga.gov/House/Members/Details/3465",
+        "https://www.linkedin.com/in/jessica-dixon-heitman-417023188"
+      ]
+    },
+    {
       "id": "ocd-person/be85f354-7f46-48aa-afc7-850502fda3cb",
       "name": "Jil Tracy",
       "state": "IL",
@@ -2571,6 +2565,7 @@
         "https://www.ilga.gov/House/Members/Details/3285",
         "https://www.ilga.gov/house/Rep.asp?GA=103&MemberID=3053",
         "https://www.ilga.gov/house/Rep.asp?MemberID=3285",
+        "https://www.linkedin.com/in/joe-sosnowski-732566296",
         "https://www.linkedin.com/in/joesosnowski"
       ]
     },
@@ -2582,8 +2577,8 @@
       "district": "41",
       "party": "Republican",
       "email": "senatorcurran@gmail.com",
-      "phone": "630-914-5733",
-      "districtPhone": "630-914-5733",
+      "phone": "630-297-8058",
+      "districtPhone": "630-297-8058",
       "links": [
         "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2699",
         "https://ilga.gov/senate/Senator.asp?GA=102&MemberID=2915",
@@ -2949,6 +2944,7 @@
         "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3228",
         "https://justfacts.votesmart.org/candidate/biography/188101/kevin-olickal",
         "https://staterepkevinolickal.com",
+        "https://staterepkevinolickal.com/bio",
         "https://www.ilga.gov/House/Members/Details/3419",
         "https://www.ilga.gov/house/Rep.asp?GA=103&MemberID=3228",
         "https://www.ilga.gov/house/Rep.asp?MemberID=3419",
@@ -3032,6 +3028,7 @@
       "districtPhone": "773-924-4614",
       "links": [
         "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3252",
+        "https://ilga.gov/house/Rep.asp?GA=97&MemberID=1804",
         "https://www.ilga.gov/House/Members/Details/3441",
         "https://www.ilga.gov/house/Rep.asp?GA=103&MemberID=3252",
         "https://www.ilga.gov/house/Rep.asp?GA=104&MemberID=3441",
@@ -3041,7 +3038,10 @@
         "https://ballotpedia.org/Kimberly_du_Buclet",
         "https://en.wikipedia.org/wiki/Kimberly_du_Buclet",
         "https://ilga.gov/house/default.asp?GA=103",
+        "https://ilga.gov/house/default.asp?GA=97",
         "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3252",
+        "https://ilga.gov/house/Rep.asp?GA=97&MemberID=1804",
+        "https://justfacts.votesmart.org/candidate/biography/132190/kimberly-buclet",
         "https://www.ilga.gov/House/Members/Details/3441",
         "https://www.ilga.gov/house/Rep.asp?GA=103&MemberID=3252",
         "https://www.ilga.gov/house/Rep.asp?GA=104&MemberID=3441",
@@ -3451,7 +3451,8 @@
         "https://www.ilga.gov/house/Rep.asp?GA=103&MemberID=3163",
         "https://www.ilga.gov/house/Rep.asp?MemberID=3371",
         "https://www.linkedin.com/in/lindsey-lapointe-18236110",
-        "https://www.replapointe.com"
+        "https://www.replapointe.com",
+        "https://www.replapointe.com/about-lindsey"
       ]
     },
     {
@@ -3500,6 +3501,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Marcus_Evans",
+        "https://ballotpedia.org/Marcus_Evans_(Illinois)",
         "https://en.wikipedia.org/wiki/Marcus_C._Evans_Jr.",
         "https://ilga.gov/house/default.asp?GA=101",
         "https://ilga.gov/house/default.asp?GA=102",
@@ -3507,6 +3509,7 @@
         "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2604",
         "https://ilga.gov/house/Rep.asp?GA=102&MemberID=2843",
         "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3058",
+        "https://justfacts.votesmart.org/candidate/biography/140354/marcus-evans-jr",
         "https://www.ilga.gov/House/Members/Details/3289",
         "https://www.ilga.gov/house/Rep.asp?GA=101&MemberID=2604",
         "https://www.ilga.gov/house/Rep.asp?GA=103&MemberID=3058",
@@ -3691,6 +3694,7 @@
         "https://ilga.gov/house/default.asp?GA=103",
         "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3233",
         "https://justfacts.votesmart.org/candidate/biography/197271/mary-beth-canty",
+        "https://litchfieldcavo.com/attorneys/mary-beth-canty",
         "https://www.ilga.gov/House/Members/Details/3424",
         "https://www.ilga.gov/house/Rep.asp?GA=103&MemberID=3233",
         "https://www.ilga.gov/house/Rep.asp?GA=104&MemberID=3424",
@@ -3782,6 +3786,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Matt_Hanson",
+        "https://ballotpedia.org/Matt_Hanson_(Illinois)",
         "https://en.wikipedia.org/wiki/Matt_Hanson_(politician)",
         "https://ilga.gov/house/default.asp?GA=103",
         "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3225",
@@ -4173,8 +4178,7 @@
         "https://www.ilga.gov/Senate/Members/Details/3398",
         "https://www.ilga.gov/senate/Senator.asp?GA=103&MemberID=3196",
         "https://www.ilga.gov/senate/Senator.asp?GA=104&MemberID=3398",
-        "https://www.senatormikesimmons.com/",
-        "https://www.senatormikesimmons.com/en/"
+        "https://www.senatormikesimmons.com/"
       ],
       "sources": [
         "https://ballotpedia.org/Mike_Simmons_(Illinois)",
@@ -4412,6 +4416,7 @@
         "https://ilga.gov/house/default.asp?GA=103",
         "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3256",
         "https://itssimplebekind.com",
+        "https://justfacts.votesmart.org/candidate/biography/214545/nicole-la-ha",
         "https://nicoleforillinois.org/about-nicole",
         "https://nicoleforillinois.org/learn-about-nicole",
         "https://replaha.com",
@@ -4446,7 +4451,8 @@
         "https://www.ilga.gov/house/Rep.asp?GA=104&MemberID=3450",
         "https://www.ilga.gov/house/Rep.asp?MemberID=3450",
         "https://www.linkedin.com/in/rev-nicolle-see-grasse-61013423",
-        "https://www.staterepgrasse.com"
+        "https://www.staterepgrasse.com",
+        "https://www.staterepgrasse.com/meet-nicolle"
       ]
     },
     {
@@ -4498,7 +4504,6 @@
       "districtPhone": "708-365-8498",
       "links": [
         "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3224",
-        "https://ilrep24.com/",
         "https://repnormahernandez.com/",
         "https://www.ilga.gov/House/Members/Details/3415",
         "https://www.ilga.gov/house/Rep.asp?GA=103&MemberID=3224",
@@ -4608,7 +4613,9 @@
       "sources": [
         "https://ballotpedia.org/Patrick_Sheehan_(Illinois)",
         "https://en.wikipedia.org/wiki/Patrick_Sheehan_(Illinois_politician)",
+        "https://justfacts.votesmart.org/candidate/biography/204379/patrick-sheehan",
         "https://repsheehan.com",
+        "https://repsheehan.com/about",
         "https://www.ilga.gov/House/Members/Details/3448",
         "https://www.ilga.gov/house/Rep.asp?MemberID=3260",
         "https://www.ilga.gov/house/Rep.asp?MemberID=3448"
@@ -4683,10 +4690,10 @@
       "id": "ocd-person/2febe0de-8b57-43c9-b8cd-a5363af4eae3",
       "name": "Paul Jacobs",
       "state": "IL",
-      "chamber": "lower",
-      "district": "118",
+      "chamber": "upper",
+      "district": "59",
       "party": "Republican",
-      "email": "jacobs@ilhousegop.org",
+      "email": "jacobs@ilsenategop.org",
       "phone": "618-559-7018",
       "districtPhone": "618-559-7018",
       "links": [
@@ -4696,7 +4703,9 @@
         "https://www.ilga.gov/House/Members/Details/3394",
         "https://www.ilga.gov/house/Rep.asp?GA=103&MemberID=3191",
         "https://www.ilga.gov/house/Rep.asp?GA=104&MemberID=3394",
-        "https://www.ilga.gov/house/Rep.asp?MemberID=3394"
+        "https://www.ilga.gov/house/Rep.asp?MemberID=3394",
+        "https://www.ilga.gov/Senate/Members/Details/3463",
+        "https://www.senatorjacobs.com/"
       ],
       "sources": [
         "https://ballotpedia.org/Paul_Jacobs",
@@ -4710,7 +4719,9 @@
         "https://www.ilga.gov/House/Members/Details/3394",
         "https://www.ilga.gov/house/Rep.asp?GA=103&MemberID=3191",
         "https://www.ilga.gov/house/Rep.asp?GA=104&MemberID=3394",
-        "https://www.ilga.gov/house/Rep.asp?MemberID=3394"
+        "https://www.ilga.gov/house/Rep.asp?MemberID=3394",
+        "https://www.ilga.gov/Senate/Members/Details/3463",
+        "https://www.senatorjacobs.com"
       ]
     },
     {
@@ -4796,6 +4807,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Regan_Deering",
+        "https://en.wikipedia.org/wiki/Regan_Deering",
         "https://justfacts.votesmart.org/candidate/biography/204324/regan-deering",
         "https://repdeering.com",
         "https://www.ilga.gov/House/Members/Details/3454",
@@ -4819,6 +4831,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Rick_Ryan",
+        "https://en.wikipedia.org/wiki/Rick_Ryan",
         "https://justfacts.votesmart.org/candidate/biography/33833/rick-ryan",
         "https://www.ilga.gov/House/Members/Details/3457",
         "https://www.ilga.gov/house/Rep.asp?GA=104&MemberID=3457"
@@ -5037,6 +5050,7 @@
         "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3111",
         "https://justfacts.votesmart.org/candidate/biography/74434/ryan-spain",
         "https://repryanspain.com",
+        "https://repryanspain.com/about",
         "https://www.ilga.gov/House/Members/Details/3325",
         "https://www.ilga.gov/house/Rep.asp?GA=103&MemberID=3111",
         "https://www.ilga.gov/house/Rep.asp?MemberID=3325",
@@ -5113,6 +5127,23 @@
         "https://www.ilga.gov/senate/Senator.asp?GA=104&MemberID=3376",
         "https://www.linkedin.com/in/sara-feigenholtz-7483b224",
         "https://www.senatorsara.com"
+      ]
+    },
+    {
+      "id": "ocd-person/4f34a22a-48e9-4439-8cab-cf5360cd8433",
+      "name": "Scott Doody",
+      "state": "IL",
+      "chamber": "lower",
+      "district": "118",
+      "party": "Republican",
+      "email": "doody@ilhousegop.org",
+      "links": [
+        "https://www.ilga.gov/House/Members/Details/3464"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Scott_Doody",
+        "https://en.wikipedia.org/wiki/Scott_Doody",
+        "https://www.ilga.gov/House/Members/Details/3464"
       ]
     },
     {
@@ -5399,7 +5430,8 @@
         "https://www.ilga.gov/Senate/Members/Details/3281",
         "https://www.ilga.gov/senate/Senator.asp?GA=103&MemberID=3048",
         "https://www.ilga.gov/senate/Senator.asp?GA=104&MemberID=3281",
-        "https://www.linkedin.com/in/senator-sue-rezin-75ba7b2b"
+        "https://www.linkedin.com/in/senator-sue-rezin-75ba7b2b",
+        "https://www.linkedin.com/in/state-senator-sue-rezin-75ba7b2b"
       ]
     },
     {
@@ -5869,6 +5901,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/William_Davis_(Illinois)",
+        "https://ballotpedia.org/William_Davis_(Illinois_state_representative)",
         "https://en.wikipedia.org/wiki/Will_Davis_(Illinois_politician)",
         "https://en.wikipedia.org/wiki/Will_Davis_(politician)",
         "https://ilga.gov/house/default.asp?GA=101",
@@ -5877,6 +5910,7 @@
         "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2544",
         "https://ilga.gov/house/Rep.asp?GA=102&MemberID=2801",
         "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3026",
+        "https://justfacts.votesmart.org/candidate/biography/33782/will-davis",
         "https://www.ilga.gov/House/Members/Details/3266",
         "https://www.ilga.gov/house/Rep.asp?GA=103&MemberID=3026",
         "https://www.ilga.gov/house/Rep.asp?GA=104&MemberID=3266",

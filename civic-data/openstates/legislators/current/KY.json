@@ -3,7 +3,7 @@
   "name": "Kentucky",
   "sourceUrl": "https://data.openstates.org/people/current/ky.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
   "count": 138,
   "upperCount": 38,
   "lowerCount": 100,
@@ -326,10 +326,14 @@
       "sources": [
         "https://ballotpedia.org/Cassie_Chambers_Armstrong",
         "https://en.wikipedia.org/wiki/Cassie_Chambers_Armstrong",
+        "https://justfacts.votesmart.org/candidate/biography/196613/cassie-armstrong",
         "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=119",
         "https://legislature.ky.gov/Legislators/senate",
         "https://louisville.edu/law/faculty-staff/faculty-directory/armstrong-cassie-chambers",
-        "https://www.cassieforky.com/about"
+        "https://profiles.louisville.edu/cassie.armstrong",
+        "https://www.cassiechambers.com",
+        "https://www.cassieforky.com/about",
+        "https://www.linkedin.com/in/cassie-chambers-armstrong-a3121620"
       ]
     },
     {
@@ -537,6 +541,7 @@
       "sources": [
         "https://ballotpedia.org/Danny_Carroll",
         "https://en.wikipedia.org/wiki/Danny_Carroll_(Kentucky_politician)",
+        "https://justfacts.votesmart.org/candidate/biography/148875/danny-carroll",
         "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=102",
         "https://legislature.ky.gov/Legislators/senate"
       ]
@@ -667,6 +672,7 @@
       "sources": [
         "https://ballotpedia.org/Donald_Douglas",
         "https://en.wikipedia.org/wiki/Donald_Douglas_(politician)",
+        "https://justfacts.votesmart.org/candidate/biography/200012/don-douglas",
         "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=122",
         "https://legislature.ky.gov/Legislators/senate"
       ]
@@ -744,6 +750,7 @@
       "sources": [
         "https://ballotpedia.org/Gary_Boswell",
         "https://en.wikipedia.org/wiki/Gary_Boswell",
+        "https://justfacts.votesmart.org/candidate/biography/201471/gary-boswell",
         "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=108",
         "https://legislature.ky.gov/Legislators/senate"
       ]
@@ -762,6 +769,7 @@
       "sources": [
         "https://ballotpedia.org/Gary_Clemons",
         "https://en.wikipedia.org/wiki/Gary_Clemons",
+        "https://justfacts.votesmart.org/candidate/biography/229709/gary-clemons",
         "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=137"
       ]
     },
@@ -841,6 +849,7 @@
       "sources": [
         "https://ballotpedia.org/Greg_Elkins",
         "https://en.wikipedia.org/wiki/Greg_Elkins",
+        "https://justfacts.votesmart.org/candidate/biography/212022/greg-elkins",
         "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=128",
         "https://legislature.ky.gov/Legislators/senate",
         "https://www.linkedin.com/in/greg-elkins-8177252b"
@@ -938,6 +947,7 @@
       "sources": [
         "https://ballotpedia.org/Jason_Howell_(Kentucky)",
         "https://en.wikipedia.org/wiki/Jason_Howell",
+        "https://justfacts.votesmart.org/candidate/biography/189351/jason-howell",
         "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=101",
         "https://legislature.ky.gov/Legislators/senate",
         "https://www.linkedin.com/in/jason-howell-509682"
@@ -1199,6 +1209,7 @@
       "sources": [
         "https://ballotpedia.org/Karen_Berg",
         "https://en.wikipedia.org/wiki/Karen_Berg_(politician)",
+        "https://justfacts.votesmart.org/candidate/biography/178058/karen-berg",
         "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=126",
         "https://legislature.ky.gov/Legislators/senate"
       ]
@@ -1261,6 +1272,7 @@
       "sources": [
         "https://ballotpedia.org/Keturah_Herron",
         "https://en.wikipedia.org/wiki/Keturah_Herron",
+        "https://justfacts.votesmart.org/candidate/biography/201422/keturah-herron",
         "https://legislature.ky.gov/Legislators/house-of-representatives",
         "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=135",
         "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=42",
@@ -1401,6 +1413,7 @@
       "sources": [
         "https://ballotpedia.org/Lindsey_Tichenor",
         "https://en.wikipedia.org/wiki/Lindsey_Tichenor",
+        "https://justfacts.votesmart.org/candidate/biography/201501/lindsey-tichenor",
         "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=106",
         "https://legislature.ky.gov/Legislators/senate",
         "https://www.linkedin.com/in/lindsey-tichenor-0751a398"
@@ -1578,6 +1591,7 @@
       "sources": [
         "https://ballotpedia.org/Matthew_Deneen",
         "https://en.wikipedia.org/wiki/Matthew_Deneen",
+        "https://justfacts.votesmart.org/candidate/biography/201472/matthew-deneen",
         "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=110",
         "https://legislature.ky.gov/Legislators/senate",
         "https://www.linkedin.com/in/matthew-deneen-3734a4b7"
@@ -2146,7 +2160,7 @@
       "chamber": "lower",
       "district": "18",
       "party": "Republican",
-      "email": "ryan.dotson@kylegislature.gov",
+      "email": "samara.heavrin@kylegislature.gov",
       "links": [
         "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=18"
       ],
@@ -2305,6 +2319,7 @@
       "sources": [
         "https://ballotpedia.org/Shelley_Funke_Frommeyer",
         "https://en.wikipedia.org/wiki/Shelley_Funke_Frommeyer",
+        "https://justfacts.votesmart.org/candidate/biography/201478/shelley-frommeyer",
         "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=124",
         "https://legislature.ky.gov/Legislators/senate",
         "https://www.ffrwealthteam.com/team-members/shelley-funke-frommeyer",
@@ -2326,8 +2341,10 @@
         "https://ballotpedia.org/Stephanie_A._Dietz",
         "https://dofamilylaw.com/stephanie-a-dietz",
         "https://en.wikipedia.org/wiki/Stephanie_Dietz",
+        "https://justfacts.votesmart.org/candidate/biography/201567/stephanie-dietz",
         "https://legislature.ky.gov/Legislators/house-of-representatives",
         "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=65",
+        "https://www.linkedin.com/in/stephanie-a-dietz-4a16156b",
         "https://www.linkedin.com/in/stephanie-dietz-4a16156b"
       ]
     },
@@ -2406,6 +2423,7 @@
       "sources": [
         "https://ballotpedia.org/Steve_Rawlings",
         "https://en.wikipedia.org/wiki/Steve_Rawlings",
+        "https://justfacts.votesmart.org/candidate/biography/201565/steve-rawlings",
         "https://legislature.ky.gov/Legislators/house-of-representatives",
         "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=111",
         "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=66",

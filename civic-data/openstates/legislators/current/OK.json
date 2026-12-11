@@ -3,9 +3,9 @@
   "name": "Oklahoma",
   "sourceUrl": "https://data.openstates.org/people/current/ok.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
-  "count": 147,
-  "upperCount": 48,
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
+  "count": 146,
+  "upperCount": 47,
   "lowerCount": 99,
   "legislators": [
     {
@@ -117,8 +117,6 @@
       "party": "Democratic",
       "email": "andy.fugate@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=94",
-        "https://www.okhouse.gov/Members/District.aspx?District=94",
         "https://www.okhouse.gov/representatives/andy-fugate"
       ],
       "sources": [
@@ -140,7 +138,6 @@
       "party": "Democratic",
       "email": "annie.menz@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=45",
         "https://www.okhouse.gov/representatives/annie-menz"
       ],
       "sources": [
@@ -159,7 +156,6 @@
       "party": "Republican",
       "email": "anthony.moore@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=57",
         "https://www.okhouse.gov/representatives/anthony-moore"
       ],
       "sources": [
@@ -179,7 +175,6 @@
       "party": "Democratic",
       "email": "arturo.alonso@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=89",
         "https://www.okhouse.gov/representatives/arturo-alonsosandoval"
       ],
       "sources": [
@@ -198,9 +193,7 @@
       "party": "Republican",
       "email": "avery.frix@oksenate.gov",
       "links": [
-        "https://oksenate.gov/senators/avery-frix",
-        "https://www.okhouse.gov/Members/Contact.aspx?District=13",
-        "https://www.okhouse.gov/Members/District.aspx?District=13"
+        "https://oksenate.gov/senators/avery-frix"
       ],
       "sources": [
         "https://ballotpedia.org/Avery_Carl_Frix",
@@ -243,7 +236,6 @@
       "party": "Republican",
       "email": "bob.culver@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=4",
         "https://www.okhouse.gov/representatives/bob-culver"
       ],
       "sources": [
@@ -263,8 +255,6 @@
       "party": "Republican",
       "email": "brad.boles@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=51",
-        "https://www.okhouse.gov/Members/District.aspx?District=51",
         "https://www.okhouse.gov/representatives/brad-boles"
       ],
       "sources": [
@@ -350,8 +340,6 @@
       "party": "Republican",
       "email": "brian.hill@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=47",
-        "https://www.okhouse.gov/Members/District.aspx?District=47",
         "https://www.okhouse.gov/representatives/brian-hill"
       ],
       "sources": [
@@ -392,8 +380,6 @@
       "party": "Republican",
       "email": "carl.newton@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=58",
-        "https://www.okhouse.gov/Members/District.aspx?District=58",
         "https://www.okhouse.gov/representatives/carl-newton"
       ],
       "sources": [
@@ -461,8 +447,6 @@
       "party": "Republican",
       "email": "chad.caldwell@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=40",
-        "https://www.okhouse.gov/Members/District.aspx?District=40",
         "https://www.okhouse.gov/representatives/chad-caldwell"
       ],
       "sources": [
@@ -484,7 +468,6 @@
       "party": "Republican",
       "email": "chris.banning@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=24",
         "https://www.okhouse.gov/representatives/59th-chris-banning",
         "https://www.okhouse.gov/representatives/chris-banning"
       ],
@@ -506,8 +489,6 @@
       "party": "Republican",
       "email": "chris.kannady@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=91",
-        "https://www.okhouse.gov/Members/District.aspx?District=91",
         "https://www.okhouse.gov/representatives/chris-kannady"
       ],
       "sources": [
@@ -530,8 +511,6 @@
       "party": "Republican",
       "email": "chris.sneed@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=14",
-        "https://www.okhouse.gov/Members/District.aspx?District=14",
         "https://www.okhouse.gov/representatives/chris-sneed"
       ],
       "sources": [
@@ -594,7 +573,6 @@
       "party": "Republican",
       "email": "clay.staires@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=66",
         "https://www.okhouse.gov/representatives/clay-staires"
       ],
       "sources": [
@@ -615,7 +593,6 @@
       "party": "Republican",
       "email": "cody.maynard@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=21",
         "https://www.okhouse.gov/representatives/cody-maynard"
       ],
       "sources": [
@@ -636,7 +613,6 @@
       "party": "Republican",
       "email": "collin.duel@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=31",
         "https://www.okhouse.gov/representatives/collin-duel"
       ],
       "sources": [
@@ -657,8 +633,6 @@
       "party": "Democratic",
       "email": "cyndi.munson@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=85",
-        "https://www.okhouse.gov/Members/District.aspx?District=85",
         "https://www.okhouse.gov/representatives/cyndi-munson"
       ],
       "sources": [
@@ -680,8 +654,6 @@
       "party": "Republican",
       "email": "cynthia.roe@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=42",
-        "https://www.okhouse.gov/Members/District.aspx?District=42",
         "https://www.okhouse.gov/representatives/cynthia-roe"
       ],
       "sources": [
@@ -723,8 +695,6 @@
       "party": "Republican",
       "email": "daniel.pae@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=62",
-        "https://www.okhouse.gov/Members/District.aspx?District=62",
         "https://www.okhouse.gov/representatives/daniel-pae"
       ],
       "sources": [
@@ -746,8 +716,6 @@
       "party": "Republican",
       "email": "danny.sterling@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=27",
-        "https://www.okhouse.gov/Members/District.aspx?District=27",
         "https://www.okhouse.gov/representatives/danny-sterling"
       ],
       "sources": [
@@ -769,7 +737,6 @@
       "party": "Republican",
       "email": "danny.williams@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=28",
         "https://www.okhouse.gov/representatives/danny-williams"
       ],
       "sources": [
@@ -799,28 +766,6 @@
         "https://oksenate.gov/Senators/biographies/jech_bio.aspx",
         "https://oksenate.gov/Senators/biographies/jech_bio.html",
         "https://oksenate.gov/senators/darcy-jech"
-      ]
-    },
-    {
-      "id": "ocd-person/bea1fd3e-9a8e-4cd6-bdb8-abedd9f8a888",
-      "name": "Darrell Weaver",
-      "state": "OK",
-      "chamber": "upper",
-      "district": "24",
-      "party": "Republican",
-      "email": "darrell.weaver@oksenate.gov",
-      "links": [
-        "https://oksenate.gov/contact-senator?sid=1894",
-        "https://oksenate.gov/Senators/biographies/weaver_bio.aspx",
-        "https://oksenate.gov/senators/darrell-weaver"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Darrell_Weaver",
-        "https://en.wikipedia.org/wiki/Darrell_Weaver",
-        "https://justfacts.votesmart.org/candidate/181822/darrell-weaver",
-        "https://oksenate.gov/Senators/biographies/weaver_bio.aspx",
-        "https://oksenate.gov/Senators/biographies/weaver_bio.html",
-        "https://oksenate.gov/senators/darrell-weaver"
       ]
     },
     {
@@ -877,8 +822,6 @@
       "party": "Republican",
       "email": "david.hardin@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=86",
-        "https://www.okhouse.gov/Members/District.aspx?District=86",
         "https://www.okhouse.gov/representatives/david-hardin"
       ],
       "sources": [
@@ -899,8 +842,6 @@
       "party": "Republican",
       "email": "david.smith@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=18",
-        "https://www.okhouse.gov/Members/District.aspx?District=18",
         "https://www.okhouse.gov/representatives/david-smith"
       ],
       "sources": [
@@ -921,8 +862,6 @@
       "party": "Republican",
       "email": "dell.kerbs@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=26",
-        "https://www.okhouse.gov/Members/District.aspx?District=26",
         "https://www.okhouse.gov/representatives/dell-kerbs"
       ],
       "sources": [
@@ -942,8 +881,6 @@
       "party": "Republican",
       "email": "denise.crosswhitehader@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=41",
-        "https://www.okhouse.gov/Members/District.aspx?District=41",
         "https://www.okhouse.gov/representatives/denise-crosswhitehader"
       ],
       "sources": [
@@ -984,7 +921,6 @@
       "party": "Republican",
       "email": "dick.lowe@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=56",
         "https://www.okhouse.gov/representatives/dick-lowe"
       ],
       "sources": [
@@ -1042,7 +978,6 @@
       "party": "Republican",
       "email": "eddy.dempsey@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=1",
         "https://www.okhouse.gov/representatives/eddy-dempsey"
       ],
       "sources": [
@@ -1082,7 +1017,6 @@
       "party": "Democratic",
       "email": "ellyn.hefner@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=87",
         "https://www.okhouse.gov/representatives/ellyn-hefner"
       ],
       "sources": [
@@ -1121,7 +1055,6 @@
       "party": "Republican",
       "email": "eric.roberts@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=83",
         "https://www.okhouse.gov/representatives/eric-roberts"
       ],
       "sources": [
@@ -1197,7 +1130,6 @@
       "party": "Republican",
       "email": "gerrid.kendrix@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=52",
         "https://www.okhouse.gov/representatives/gerrid-kendrix"
       ],
       "sources": [
@@ -1257,8 +1189,6 @@
       "party": "Democratic",
       "email": "jacob.rosecrants@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=46",
-        "https://www.okhouse.gov/Members/District.aspx?District=46",
         "https://www.okhouse.gov/representatives/jacob-rosecrants"
       ],
       "sources": [
@@ -1280,7 +1210,6 @@
       "party": "Democratic",
       "email": "jared.deck@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=44",
         "https://www.okhouse.gov/representatives/jared-deck"
       ],
       "sources": [
@@ -1318,8 +1247,6 @@
       "party": "Republican",
       "email": "jay.steagall@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=43",
-        "https://www.okhouse.gov/Members/District.aspx?District=43",
         "https://www.okhouse.gov/representatives/jay-steagall"
       ],
       "sources": [
@@ -1361,8 +1288,6 @@
       "party": "Republican",
       "email": "jim.grego@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=17",
-        "https://www.okhouse.gov/Members/District.aspx?District=17",
         "https://www.okhouse.gov/representatives/jim-grego"
       ],
       "sources": [
@@ -1383,8 +1308,6 @@
       "party": "Republican",
       "email": "jim.olsen@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=2",
-        "https://www.okhouse.gov/Members/District.aspx?District=2",
         "https://www.okhouse.gov/representatives/jim-olsen"
       ],
       "sources": [
@@ -1444,7 +1367,6 @@
       "party": "Republican",
       "email": "john.george@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=36",
         "https://www.okhouse.gov/representatives/john-george"
       ],
       "sources": [
@@ -1487,7 +1409,6 @@
       "party": "Republican",
       "email": "john.kane@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=11",
         "https://www.okhouse.gov/representatives/john-kane"
       ],
       "sources": [
@@ -1508,8 +1429,6 @@
       "party": "Republican",
       "email": "john.pfeiffer@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=38",
-        "https://www.okhouse.gov/Members/District.aspx?District=38",
         "https://www.okhouse.gov/representatives/john-pfeiffer"
       ],
       "sources": [
@@ -1519,29 +1438,6 @@
         "https://www.okhouse.gov/Members/Default.aspx",
         "https://www.okhouse.gov/Members/District.aspx?District=38",
         "https://www.okhouse.gov/representatives/john-pfeiffer"
-      ]
-    },
-    {
-      "id": "ocd-person/6a662cc1-492b-4c65-a77c-9b8b202b1ae5",
-      "name": "John Waldron",
-      "state": "OK",
-      "chamber": "lower",
-      "district": "77",
-      "party": "Democratic",
-      "email": "john.waldron@okhouse.gov",
-      "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=77",
-        "https://www.okhouse.gov/Members/District.aspx?District=77",
-        "https://www.okhouse.gov/representatives/john-waldron"
-      ],
-      "sources": [
-        "https://ballotpedia.org/John_Waldron",
-        "https://en.wikipedia.org/wiki/John_Waldron_(politician)",
-        "https://justfacts.votesmart.org/candidate/biography/170655/john-waldron",
-        "https://www.linkedin.com/in/john-waldron-a3235a5",
-        "https://www.okhouse.gov/Members/Default.aspx",
-        "https://www.okhouse.gov/Members/District.aspx?District=77",
-        "https://www.okhouse.gov/representatives/john-waldron"
       ]
     },
     {
@@ -1591,7 +1487,6 @@
       "party": "Republican",
       "email": "josh.cantrell@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=49",
         "https://www.okhouse.gov/representatives/josh-cantrell"
       ],
       "sources": [
@@ -1612,8 +1507,6 @@
       "party": "Republican",
       "email": "josh.west@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=5",
-        "https://www.okhouse.gov/Members/District.aspx?District=5",
         "https://www.okhouse.gov/representatives/josh-west"
       ],
       "sources": [
@@ -1634,8 +1527,6 @@
       "party": "Republican",
       "email": "judd.strom@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=10",
-        "https://www.okhouse.gov/Members/District.aspx?District=10",
         "https://www.okhouse.gov/representatives/judd-strom"
       ],
       "sources": [
@@ -1720,8 +1611,6 @@
       "party": "Republican",
       "email": "justin.humphrey@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=19",
-        "https://www.okhouse.gov/Members/District.aspx?District=19",
         "https://www.okhouse.gov/representatives/justin-humphrey"
       ],
       "sources": [
@@ -1759,8 +1648,6 @@
       "party": "Republican",
       "email": "ken.luttrell@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=37",
-        "https://www.okhouse.gov/Members/District.aspx?District=37",
         "https://www.okhouse.gov/representatives/ken-luttrell"
       ],
       "sources": [
@@ -1799,8 +1686,6 @@
       "party": "Republican",
       "email": "kenton.patzkowsky@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=61",
-        "https://www.okhouse.gov/Members/District.aspx?District=61",
         "https://www.okhouse.gov/representatives/kenton-patzkowsky"
       ],
       "sources": [
@@ -1839,8 +1724,6 @@
       "party": "Republican",
       "email": "kevin.west@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=54",
-        "https://www.okhouse.gov/Members/District.aspx?District=54",
         "https://www.okhouse.gov/representatives/kevin-west"
       ],
       "sources": [
@@ -1881,8 +1764,6 @@
       "party": "Republican",
       "email": "kyle.hilbert@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=29",
-        "https://www.okhouse.gov/Members/District.aspx?District=29",
         "https://www.okhouse.gov/representatives/kyle-hilbert"
       ],
       "sources": [
@@ -1944,8 +1825,6 @@
       "party": "Republican",
       "email": "marilyn.stark@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=100",
-        "https://www.okhouse.gov/Members/District.aspx?District=100",
         "https://www.okhouse.gov/representatives/marilyn-stark"
       ],
       "sources": [
@@ -1986,8 +1865,6 @@
       "party": "Republican",
       "email": "mark.lawson@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=30",
-        "https://www.okhouse.gov/Members/District.aspx?District=30",
         "https://www.okhouse.gov/representatives/mark-lawson"
       ],
       "sources": [
@@ -2009,8 +1886,6 @@
       "party": "Republican",
       "email": "mark.lepak@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=9",
-        "https://www.okhouse.gov/Members/District.aspx?District=9",
         "https://www.okhouse.gov/representatives/mark-lepak"
       ],
       "sources": [
@@ -2050,7 +1925,6 @@
       "party": "Republican",
       "email": "mark.tedford@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=69",
         "https://www.okhouse.gov/representatives/mark-tedford"
       ],
       "sources": [
@@ -2092,7 +1966,6 @@
       "party": "Republican",
       "email": "max.wolfley@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=95",
         "https://www.okhouse.gov/representatives/max-wolfley"
       ],
       "sources": [
@@ -2111,8 +1984,6 @@
       "party": "Democratic",
       "email": "melissa.provenzano@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=79",
-        "https://www.okhouse.gov/Members/District.aspx?District=79",
         "https://www.okhouse.gov/representatives/melissa-provenzano"
       ],
       "sources": [
@@ -2134,8 +2005,6 @@
       "party": "Democratic",
       "email": "meloyde.blancett@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=78",
-        "https://www.okhouse.gov/Members/District.aspx?District=78",
         "https://www.okhouse.gov/representatives/meloyde-blancett"
       ],
       "sources": [
@@ -2223,8 +2092,6 @@
       "party": "Democratic",
       "email": "mickey.dollens@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=93",
-        "https://www.okhouse.gov/Members/District.aspx?District=93",
         "https://www.okhouse.gov/representatives/mickey-dollens"
       ],
       "sources": [
@@ -2246,7 +2113,6 @@
       "party": "Republican",
       "email": "mike.dobrinski@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=59",
         "https://www.okhouse.gov/representatives/mike-dobrinski"
       ],
       "sources": [
@@ -2304,8 +2170,6 @@
       "party": "Republican",
       "email": "mike.osburn@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=81",
-        "https://www.okhouse.gov/Members/District.aspx?District=81",
         "https://www.okhouse.gov/representatives/mike-osburn"
       ],
       "sources": [
@@ -2346,7 +2210,6 @@
       "party": "Republican",
       "email": "neil.hays@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=13",
         "https://www.okhouse.gov/representatives/neil-hays"
       ],
       "sources": [
@@ -2366,7 +2229,6 @@
       "party": "Republican",
       "email": "nick.archer@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=55",
         "https://www.okhouse.gov/representatives/nick-archer"
       ],
       "sources": [
@@ -2386,8 +2248,6 @@
       "party": "Republican",
       "email": "nicole.miller@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=82",
-        "https://www.okhouse.gov/Members/District.aspx?District=82",
         "https://www.okhouse.gov/representatives/nicole-miller"
       ],
       "sources": [
@@ -2450,7 +2310,6 @@
       "party": "Republican",
       "email": "preston.stinson@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=96",
         "https://www.okhouse.gov/representatives/preston-stinson"
       ],
       "sources": [
@@ -2469,8 +2328,6 @@
       "party": "Republican",
       "email": "rande.worthen@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=64",
-        "https://www.okhouse.gov/Members/District.aspx?District=64",
         "https://www.okhouse.gov/representatives/rande-worthen"
       ],
       "sources": [
@@ -2510,8 +2367,6 @@
       "email": "regina.goodwin@oksenate.gov",
       "links": [
         "https://oksenate.gov/senators/regina-goodwin",
-        "https://www.okhouse.gov/Members/Contact.aspx?District=73",
-        "https://www.okhouse.gov/Members/District.aspx?District=73",
         "https://www.okhouse.gov/representatives/regina-goodwin"
       ],
       "sources": [
@@ -2533,8 +2388,6 @@
       "party": "Republican",
       "email": "rick.west@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=3",
-        "https://www.okhouse.gov/Members/District.aspx?District=3",
         "https://www.okhouse.gov/representatives/rick-west"
       ],
       "sources": [
@@ -2574,8 +2427,6 @@
       "party": "Republican",
       "email": "robert.manger@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=101",
-        "https://www.okhouse.gov/Members/District.aspx?District=101",
         "https://www.okhouse.gov/representatives/robert-manger"
       ],
       "sources": [
@@ -2636,8 +2487,6 @@
       "party": "Republican",
       "email": "ronny.johns@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=25",
-        "https://www.okhouse.gov/Members/District.aspx?District=25",
         "https://www.okhouse.gov/representatives/ronny-johns"
       ],
       "sources": [
@@ -2658,8 +2507,6 @@
       "party": "Republican",
       "email": "ross.ford@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=76",
-        "https://www.okhouse.gov/Members/District.aspx?District=76",
         "https://www.okhouse.gov/representatives/ross-ford"
       ],
       "sources": [
@@ -2681,8 +2528,6 @@
       "party": "Republican",
       "email": "rusty.cornwell@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=6",
-        "https://www.okhouse.gov/Members/District.aspx?District=6",
         "https://www.okhouse.gov/representatives/rusty-cornwell"
       ],
       "sources": [
@@ -2714,6 +2559,24 @@
       ]
     },
     {
+      "id": "ocd-person/2e541dab-e87d-431a-91f5-e524aa301d5f",
+      "name": "Sam Wargin Grimaldo",
+      "state": "OK",
+      "chamber": "lower",
+      "district": "92",
+      "party": "Democratic",
+      "email": "sam.wargingrimaldo@okhouse.gov",
+      "links": [
+        "https://www.okhouse.gov/representatives/sam-wargingrimaldo"
+      ],
+      "sources": [
+        "https://ballotpedia.org/Sam_Wargin_Grimaldo",
+        "https://en.wikipedia.org/wiki/Sam_Wargin_Grimaldo",
+        "https://www.linkedin.com/in/sam-wargin-grimaldo",
+        "https://www.okhouse.gov/representatives/sam-wargingrimaldo"
+      ]
+    },
+    {
       "id": "ocd-person/a2be8726-7870-43b3-bbac-381824466f9c",
       "name": "Scott Fetgatter",
       "state": "OK",
@@ -2722,8 +2585,6 @@
       "party": "Republican",
       "email": "scott.fetgatter@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=16",
-        "https://www.okhouse.gov/Members/District.aspx?District=16",
         "https://www.okhouse.gov/representatives/scott-fetgatter"
       ],
       "sources": [
@@ -2803,8 +2664,6 @@
       "party": "Republican",
       "email": "stan.may@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=80",
-        "https://www.okhouse.gov/Members/District.aspx?District=80",
         "https://www.okhouse.gov/representatives/stan-may"
       ],
       "sources": [
@@ -2826,7 +2685,6 @@
       "party": "Republican",
       "email": "steve.bashore@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=7",
         "https://www.okhouse.gov/representatives/steve-bashore"
       ],
       "sources": [
@@ -2846,7 +2704,6 @@
       "party": "Democratic",
       "email": "suzanne.schreiber@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=70",
         "https://www.okhouse.gov/representatives/suzanne-schreiber"
       ],
       "sources": [
@@ -2865,8 +2722,6 @@
       "party": "Republican",
       "email": "tj.marti@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=75",
-        "https://www.okhouse.gov/Members/District.aspx?District=75",
         "https://www.okhouse.gov/representatives/tj-marti"
       ],
       "sources": [
@@ -2888,8 +2743,6 @@
       "party": "Republican",
       "email": "tammy.townley@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=48",
-        "https://www.okhouse.gov/Members/District.aspx?District=48",
         "https://www.okhouse.gov/representatives/tammy-townley"
       ],
       "sources": [
@@ -2897,6 +2750,7 @@
         "https://en.wikipedia.org/wiki/Tammy_Townley",
         "https://justfacts.votesmart.org/candidate/biography/181972/tammy-townley",
         "https://www.linkedin.com/in/tammy-pevehouse-townley-b2795386",
+        "https://www.linkedin.com/in/tammy-pevehouse-townley-iom-638a8331a",
         "https://www.okhouse.gov/Members/Default.aspx",
         "https://www.okhouse.gov/Members/District.aspx?District=48",
         "https://www.okhouse.gov/representatives/tammy-townley"
@@ -2911,8 +2765,6 @@
       "party": "Republican",
       "email": "tammy.west@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=84",
-        "https://www.okhouse.gov/Members/District.aspx?District=84",
         "https://www.okhouse.gov/representatives/tammy-west"
       ],
       "sources": [
@@ -2970,8 +2822,6 @@
       "party": "Republican",
       "email": "tom.gann@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=8",
-        "https://www.okhouse.gov/Members/District.aspx?District=8",
         "https://www.okhouse.gov/representatives/tom-gann"
       ],
       "sources": [
@@ -3012,8 +2862,6 @@
       "party": "Republican",
       "email": "toni.hasenbeck@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=65",
-        "https://www.okhouse.gov/Members/District.aspx?District=65",
         "https://www.okhouse.gov/representatives/toni-hasenbeck"
       ],
       "sources": [
@@ -3035,8 +2883,6 @@
       "party": "Republican",
       "email": "trey.caldwell@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=63",
-        "https://www.okhouse.gov/Members/District.aspx?District=63",
         "https://www.okhouse.gov/representatives/trey-caldwell"
       ],
       "sources": [
@@ -3057,8 +2903,6 @@
       "party": "Democratic",
       "email": "trish.ranson@okhouse.gov",
       "links": [
-        "https://www.okhouse.gov/Members/Contact.aspx?District=34",
-        "https://www.okhouse.gov/Members/District.aspx?District=34",
         "https://www.okhouse.gov/representatives/trish-ranson"
       ],
       "sources": [

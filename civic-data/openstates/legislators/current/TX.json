@@ -3,10 +3,10 @@
   "name": "Texas",
   "sourceUrl": "https://data.openstates.org/people/current/tx.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
-  "count": 181,
-  "upperCount": 31,
-  "lowerCount": 150,
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
+  "count": 178,
+  "upperCount": 30,
+  "lowerCount": 148,
   "legislators": [
     {
       "id": "ocd-person/dd3e49ca-2b2b-4a83-ae63-0ade6ccef73f",
@@ -184,7 +184,8 @@
         "https://justfacts.votesmart.org/candidate/biography/195311/andy-hopper",
         "https://www.house.texas.gov/members/4555/biography",
         "https://www.house.texas.gov/members/64",
-        "https://www.linkedin.com/in/ad4ct"
+        "https://www.linkedin.com/in/ad4ct",
+        "https://www.linkedin.com/in/k5bu"
       ]
     },
     {
@@ -216,8 +217,6 @@
       "district": "13",
       "party": "Republican",
       "email": "angelia.orr@house.texas.gov",
-      "phone": "254-580-9008",
-      "districtPhone": "254-580-9008",
       "links": [
         "https://house.texas.gov/members/4340",
         "https://house.texas.gov/members/member-page/?district=13"
@@ -468,6 +467,8 @@
       "district": "30",
       "party": "Republican",
       "email": "brent.hagenbuch@senate.texas.gov",
+      "phone": "940-323-9338",
+      "districtPhone": "940-323-9338",
       "links": [
         "https://www.senate.texas.gov/member.php?d=30"
       ],
@@ -511,30 +512,14 @@
       "chamber": "upper",
       "district": "4",
       "party": "Republican",
-      "links": [],
-      "sources": [
-        "https://ballotpedia.org/Brett_Ligon",
-        "https://en.wikipedia.org/wiki/Brett_Ligon"
-      ]
-    },
-    {
-      "id": "ocd-person/44a23037-5ccd-4781-9e93-c4b950f74355",
-      "name": "Brian Birdwell",
-      "state": "TX",
-      "chamber": "upper",
-      "district": "22",
-      "party": "Republican",
-      "email": "brian.birdwell@senate.texas.gov",
-      "phone": "254-772-6225",
-      "districtPhone": "254-772-6225",
+      "email": "brett.ligon@senate.texas.gov",
       "links": [
-        "https://senate.texas.gov/member.php?d=22"
+        "https://senate.texas.gov/member.php?d=4"
       ],
       "sources": [
-        "https://ballotpedia.org/Brian_Birdwell",
-        "https://en.wikipedia.org/wiki/Brian_Birdwell",
-        "https://justfacts.votesmart.org/candidate/biography/127373/brian-birdwell",
-        "https://senate.texas.gov/member.php?d=22"
+        "https://ballotpedia.org/Brett_Ligon",
+        "https://en.wikipedia.org/wiki/Brett_Ligon",
+        "https://senate.texas.gov/member.php?d=4"
       ]
     },
     {
@@ -693,7 +678,7 @@
     },
     {
       "id": "ocd-person/5c40c2b0-07c1-4c73-b15b-14d0ef6df40e",
-      "name": "Caroline Fairly",
+      "name": "Caroline Dunmoyer",
       "state": "TX",
       "chamber": "lower",
       "district": "87",
@@ -732,7 +717,8 @@
         "https://house.texas.gov/members/4205/biography",
         "https://house.texas.gov/members/member-page/?district=52",
         "https://justfacts.votesmart.org/candidate/201290/caroline-harris-davila",
-        "https://www.linkedin.com/in/caroline-harris-60a3b7153"
+        "https://www.linkedin.com/in/caroline-harris-60a3b7153",
+        "https://www.linkedin.com/in/caroline-harris-davila-60a3b7153"
       ]
     },
     {
@@ -848,8 +834,8 @@
       "district": "28",
       "party": "Republican",
       "email": "charles.perry@senate.texas.gov",
-      "phone": "325-481-0028",
-      "districtPhone": "325-481-0028",
+      "phone": "940-937-0909",
+      "districtPhone": "940-937-0909",
       "links": [
         "https://senate.texas.gov/member.php?d=28"
       ],
@@ -1171,7 +1157,8 @@
         "https://house.texas.gov/members/3960/biography",
         "https://house.texas.gov/members/member-page/?district=96",
         "https://justfacts.votesmart.org/candidate/biography/115142/david-cook",
-        "https://www.linkedin.com/in/davidcook16"
+        "https://www.linkedin.com/in/davidcook16",
+        "https://www.linkedin.com/in/davidcookfortexas"
       ]
     },
     {
@@ -1192,7 +1179,8 @@
         "https://en.wikipedia.org/wiki/David_Lowe_(Texas_politician)",
         "https://justfacts.votesmart.org/candidate/biography/201376/david-lowe",
         "https://www.house.texas.gov/members/4643/biography",
-        "https://www.house.texas.gov/members/91"
+        "https://www.house.texas.gov/members/91",
+        "https://www.linkedin.com/in/david-lowe-6197183b6"
       ]
     },
     {
@@ -1383,7 +1371,8 @@
       "districtPhone": "806-795-0635",
       "links": [
         "https://house.texas.gov/members/3055",
-        "https://house.texas.gov/members/member-page/?district=83"
+        "https://house.texas.gov/members/member-page/?district=83",
+        "https://house.texas.gov/speaker"
       ],
       "sources": [
         "https://ballotpedia.org/Dustin_Burrows",
@@ -1391,6 +1380,7 @@
         "https://house.texas.gov/members/3055",
         "https://house.texas.gov/members/3055/biography",
         "https://house.texas.gov/members/member-page/?district=83",
+        "https://house.texas.gov/speaker",
         "https://justfacts.votesmart.org/candidate/biography/155511/dustin-burrows",
         "https://www.burrowslawfirm.com/copy-of-attorneys",
         "https://www.linkedin.com/in/dustin-burrows-16a29a4"
@@ -1529,28 +1519,6 @@
         "https://house.texas.gov/members/3920/biography",
         "https://house.texas.gov/members/member-page/?district=28",
         "https://justfacts.votesmart.org/candidate/49211/gary-gates"
-      ]
-    },
-    {
-      "id": "ocd-person/26617394-4276-4aa7-878c-d20552b260a4",
-      "name": "Gary VanDeaver",
-      "state": "TX",
-      "chamber": "lower",
-      "district": "1",
-      "party": "Republican",
-      "email": "gary.vandeaver@house.texas.gov",
-      "links": [
-        "https://house.texas.gov/members/2540",
-        "https://house.texas.gov/members/member-page/?district=1"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Gary_VanDeaver",
-        "https://en.wikipedia.org/wiki/Gary_VanDeaver",
-        "https://house.texas.gov/members/2540",
-        "https://house.texas.gov/members/2540/biography",
-        "https://house.texas.gov/members/member-page/?district=1",
-        "https://justfacts.votesmart.org/candidate/biography/147586/gary-vandeaver",
-        "https://www.linkedin.com/in/gary-vandeaver-b01a9872"
       ]
     },
     {
@@ -1811,6 +1779,8 @@
       "district": "37",
       "party": "Republican",
       "email": "janie.lopez@house.texas.gov",
+      "phone": "956-247-3610",
+      "districtPhone": "956-247-3610",
       "links": [
         "https://house.texas.gov/members/37",
         "https://house.texas.gov/members/4295",
@@ -2811,27 +2781,6 @@
       ]
     },
     {
-      "id": "ocd-person/c6308fcd-b1e1-4ce3-9a29-c05e420e8012",
-      "name": "Nate Schatzline",
-      "state": "TX",
-      "chamber": "lower",
-      "district": "93",
-      "party": "Republican",
-      "email": "nate.schatzline@house.texas.gov",
-      "links": [
-        "https://house.texas.gov/members/4355",
-        "https://house.texas.gov/members/member-page/?district=93"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Nate_Schatzline",
-        "https://en.wikipedia.org/wiki/Nate_Schatzline",
-        "https://house.texas.gov/members/4355",
-        "https://house.texas.gov/members/4355/biography",
-        "https://house.texas.gov/members/member-page/?district=93",
-        "https://justfacts.votesmart.org/candidate/201380/nate-schatzline"
-      ]
-    },
-    {
       "id": "ocd-person/dee454b1-6da0-4b1b-a232-033e7de8551f",
       "name": "Nathan Johnson",
       "state": "TX",
@@ -2875,7 +2824,8 @@
         "https://house.texas.gov/members/member-page/?district=95",
         "https://justfacts.votesmart.org/candidate/biography/137771/nicole-collier",
         "https://legdir.capitol.texas.gov/MemberInfo.aspx?Chamber=H&Code=A2360",
-        "https://www.linkedin.com/in/nicole-collier-0289a52"
+        "https://www.linkedin.com/in/nicole-collier-0289a52",
+        "https://www.linkedin.com/in/nicole-collier-9030a8332"
       ]
     },
     {
@@ -3186,6 +3136,8 @@
       "district": "42",
       "party": "Democratic",
       "email": "richard.raymond@house.texas.gov",
+      "phone": "956-753-7722",
+      "districtPhone": "956-753-7722",
       "links": [
         "https://house.texas.gov/members/4215",
         "https://house.texas.gov/members/member-page/?district=42"
@@ -3295,8 +3247,6 @@
       "district": "31",
       "party": "Republican",
       "email": "ryan.guillen@house.texas.gov",
-      "phone": "956-716-4838",
-      "districtPhone": "956-716-4838",
       "links": [
         "https://house.texas.gov/members/3045",
         "https://house.texas.gov/members/member-page/?district=31"
@@ -3344,8 +3294,6 @@
       "district": "126",
       "party": "Republican",
       "email": "sam.harless@house.texas.gov",
-      "phone": "281-251-0194",
-      "districtPhone": "281-251-0194",
       "links": [
         "https://house.texas.gov/members/3775",
         "https://house.texas.gov/members/member-page/?district=126"

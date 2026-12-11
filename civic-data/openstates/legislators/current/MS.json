@@ -3,10 +3,10 @@
   "name": "Mississippi",
   "sourceUrl": "https://data.openstates.org/people/current/ms.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
-  "count": 174,
-  "upperCount": 52,
-  "lowerCount": 122,
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
+  "count": 171,
+  "upperCount": 51,
+  "lowerCount": 120,
   "legislators": [
     {
       "id": "ocd-person/c012fed5-c753-4a01-9c3c-9924d178c24d",
@@ -164,7 +164,8 @@
         "https://billstatus.ls.state.ms.us/members/senate/williams.xml",
         "https://billstatus.ls.state.ms.us/members/ss_membs.xml",
         "https://en.wikipedia.org/wiki/Bart_Williams_(politician)",
-        "https://www.linkedin.com/in/bart-williams-17740a69"
+        "https://www.linkedin.com/in/bart-williams-17740a69",
+        "https://www.linkedin.com/in/bart-williams-268a2041"
       ]
     },
     {
@@ -282,28 +283,6 @@
         "https://en.wikipedia.org/wiki/Billy_Adam_Calvert",
         "https://justfacts.votesmart.org/candidate/biography/186609/billy-calvert",
         "https://www.linkedin.com/in/billy-adam-calvert-41905b80"
-      ]
-    },
-    {
-      "id": "ocd-person/b8541474-47fd-4dd2-8576-53b7fe911039",
-      "name": "Bo Brown",
-      "state": "MS",
-      "chamber": "lower",
-      "district": "70",
-      "party": "Democratic",
-      "email": "bbrown@house.ms.gov",
-      "links": [
-        "https://billstatus.ls.state.ms.us/members/house/brown.xml",
-        "https://billstatus.ls.state.ms.us/members/house/brown_(70th).xml"
-      ],
-      "sources": [
-        "https://ballotpedia.org/William_Brown_(Mississippi)",
-        "https://billstatus.ls.state.ms.us/members/house/brown.xml",
-        "https://billstatus.ls.state.ms.us/members/house/brown_(70th).xml",
-        "https://billstatus.ls.state.ms.us/members/hr_membs.xml",
-        "https://en.wikipedia.org/wiki/Bo_Brown_(politician)",
-        "https://justfacts.votesmart.org/candidate/biography/40052/william-brown",
-        "https://www.linkedin.com/in/william-r-bo-brown-mppa-lutcf-clcs-248ab915b"
       ]
     },
     {
@@ -771,6 +750,7 @@
         "https://billstatus.ls.state.ms.us/members/senate/sparks.xml",
         "https://billstatus.ls.state.ms.us/members/ss_membs.xml",
         "https://en.wikipedia.org/wiki/Daniel_Sparks_(politician)",
+        "https://justfacts.votesmart.org/candidate/biography/156414/daniel-sparks",
         "https://www.sparkslawpllc.com"
       ]
     },
@@ -908,6 +888,7 @@
       "sources": [
         "https://ballotpedia.org/Don_Hartness",
         "https://billstatus.ls.state.ms.us/members/senate/hartness.xml",
+        "https://en.wikipedia.org/wiki/Don_Hartness",
         "https://justfacts.votesmart.org/candidate/biography/211382/don-hartness",
         "https://www.linkedin.com/in/don-h-781596173"
       ]
@@ -1490,6 +1471,7 @@
         "https://ballotpedia.org/Jill_Ford",
         "https://billstatus.ls.state.ms.us/members/house/ford_(73rd).xml",
         "https://billstatus.ls.state.ms.us/members/hr_membs.xml",
+        "https://en.wikipedia.org/wiki/Jill_Ford",
         "https://justfacts.votesmart.org/candidate/biography/186608/jill-ford"
       ]
     },
@@ -1820,26 +1802,6 @@
         "https://en.wikipedia.org/wiki/Josh_Hawkins_(politician)",
         "https://justfacts.votesmart.org/candidate/biography/186668/josh-hawkins",
         "https://www.linkedin.com/in/josh-hawkins-15a394210"
-      ]
-    },
-    {
-      "id": "ocd-person/fcb35ef2-7463-4f8a-9a8a-3bc45b235ecb",
-      "name": "Juan Barnett",
-      "state": "MS",
-      "chamber": "upper",
-      "district": "34",
-      "party": "Democratic",
-      "email": "jbarnett@senate.ms.gov",
-      "links": [
-        "https://billstatus.ls.state.ms.us/members/senate/barnett.xml"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Juan_Barnett",
-        "https://billstatus.ls.state.ms.us/members/senate/barnett.xml",
-        "https://billstatus.ls.state.ms.us/members/ss_membs.xml",
-        "https://en.wikipedia.org/wiki/Juan_Barnett",
-        "https://justfacts.votesmart.org/candidate/biography/156222/juan-barnett",
-        "https://www.linkedin.com/in/juan-barnett-24843461"
       ]
     },
     {
@@ -2259,6 +2221,7 @@
         "https://billstatus.ls.state.ms.us/members/hr_membs.xml",
         "https://en.wikipedia.org/wiki/Lataisha_Jackson",
         "https://justfacts.votesmart.org/candidate/biography/144473/lataisha-jackson",
+        "https://www.linkedin.com/in/lataisha-jackson-254813257",
         "https://www.linkedin.com/in/lataisha-jackson-51932615"
       ]
     },
@@ -2606,26 +2569,6 @@
       "sources": [
         "https://ballotpedia.org/Philman_Ladner",
         "https://billstatus.ls.state.ms.us/members/senate/ladner.xml"
-      ]
-    },
-    {
-      "id": "ocd-person/35bf01bd-be16-4ce6-b07c-bfff3d25e7e3",
-      "name": "Price Wallace",
-      "state": "MS",
-      "chamber": "lower",
-      "district": "77",
-      "party": "Republican",
-      "email": "pwallace@house.ms.gov",
-      "links": [
-        "https://billstatus.ls.state.ms.us/members/house/wallace.xml"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Price_Wallace",
-        "https://billstatus.ls.state.ms.us/members/house/wallace.xml",
-        "https://billstatus.ls.state.ms.us/members/hr_membs.xml",
-        "https://en.wikipedia.org/wiki/Price_Wallace",
-        "https://justfacts.votesmart.org/candidate/biography/182811/price-wallace",
-        "https://www.linkedin.com/in/price-wallace-75a549110"
       ]
     },
     {

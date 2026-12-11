@@ -15,18 +15,18 @@ export const STATE_POLICY_LINKS: Record<string, StatePolicyLinks> = {
   AL: {
     legislature: {
       label: "Alabama Legislature",
-      url: "https://www.legislature.state.al.us/",
+      url: "https://alaleg.gov/",
       note: "Official Alabama legislative portal.",
     },
     billSearch: {
       label: "Search Alabama bills",
-      url: "https://alison.legislature.state.al.us/bill-search",
+      url: "https://alaleg.gov/legislation",
       note: "Official Alabama bill search.",
     },
     legislatorLookup: {
       label: "Find Alabama legislators",
-      url: "https://www.legislature.state.al.us/legislators",
-      note: "Official Alabama legislator directory.",
+      url: "https://alabama.maps.arcgis.com/apps/instant/lookup/index.html?appid=9e2df8d325c74200a1e0f2245c4f7f70",
+      note: "Official Alabama district lookup by address.",
     },
   },
   AK: {
@@ -68,9 +68,9 @@ export const STATE_POLICY_LINKS: Record<string, StatePolicyLinks> = {
       note: "Official Arizona legislator lookup.",
     },
     calendar: {
-      label: "Arizona Legislature",
-      url: "https://www.azleg.gov/",
-      note: "Official Arizona legislative portal; use committee navigation for hearings.",
+      label: "Arizona legislative calendar",
+      url: "https://www.azleg.gov/Alis-Today/",
+      note: "Official Arizona schedule of legislative events.",
     },
   },
   AR: {
@@ -147,8 +147,8 @@ export const STATE_POLICY_LINKS: Record<string, StatePolicyLinks> = {
     },
     billSearch: {
       label: "Search Connecticut bills",
-      url: "https://www.cga.ct.gov/asp/menu/cgabillstatus.asp",
-      note: "Official Connecticut bill status search.",
+      url: "https://search.cga.state.ct.us/r/basic/",
+      note: "Official Connecticut bill and document search.",
     },
     legislatorLookup: {
       label: "Find Connecticut legislators",
@@ -157,7 +157,7 @@ export const STATE_POLICY_LINKS: Record<string, StatePolicyLinks> = {
     },
     calendar: {
       label: "Connecticut legislative calendar",
-      url: "https://www.cga.ct.gov/asp/menu/CGACalendar.asp",
+      url: "https://www.cga.ct.gov/webapps/cgaevents.asp",
       note: "Official Connecticut calendar page.",
     },
   },
@@ -200,9 +200,9 @@ export const STATE_POLICY_LINKS: Record<string, StatePolicyLinks> = {
       note: "Official Florida Senate legislator lookup.",
     },
     calendar: {
-      label: "Florida committee schedules",
-      url: "https://www.myfloridahouse.gov/Sections/Committees/committeeschedules.aspx",
-      note: "Official Florida House committee schedule page.",
+      label: "Florida House schedule",
+      url: "https://www.flhouse.gov/Sections/HouseSchedule/houseschedule.aspx",
+      note: "Official Florida House schedule, including committee meetings.",
     },
   },
   GA: {
@@ -218,7 +218,7 @@ export const STATE_POLICY_LINKS: Record<string, StatePolicyLinks> = {
     },
     legislatorLookup: {
       label: "Find Georgia legislators",
-      url: "https://www.legis.ga.gov/members/find-your-legislator",
+      url: "https://www.legis.ga.gov/find-my-legislator",
       note: "Official Georgia legislator lookup.",
     },
     calendar: {
@@ -257,12 +257,12 @@ export const STATE_POLICY_LINKS: Record<string, StatePolicyLinks> = {
     },
     billSearch: {
       label: "Search Idaho legislation",
-      url: "https://legislature.idaho.gov/sessioninfo/2026/legislation/",
-      note: "Official Idaho session legislation page.",
+      url: "https://legislature.idaho.gov/sessioninfo/",
+      note: "Choose a legislative session to see its bills.",
     },
     legislatorLookup: {
       label: "Find Idaho legislators",
-      url: "https://legislature.idaho.gov/legislators/whosmylegislator/",
+      url: "https://legislature.idaho.gov/whosmylegislator/",
       note: "Official Idaho legislator lookup.",
     },
     calendar: {
@@ -296,8 +296,8 @@ export const STATE_POLICY_LINKS: Record<string, StatePolicyLinks> = {
     },
     billSearch: {
       label: "Search Indiana bills",
-      url: "https://iga.in.gov/legislative/2026/bills/",
-      note: "Official Indiana bill page.",
+      url: "https://iga.in.gov/search",
+      note: "Official Indiana General Assembly search for bills and resolutions.",
     },
     legislatorLookup: {
       label: "Find Indiana legislators",
@@ -306,7 +306,7 @@ export const STATE_POLICY_LINKS: Record<string, StatePolicyLinks> = {
     },
     calendar: {
       label: "Indiana committees",
-      url: "https://iga.in.gov/legislative/2026/committees/",
+      url: "https://iga.in.gov/committees",
       note: "Official Indiana committee pages.",
     },
   },
@@ -340,13 +340,13 @@ export const STATE_POLICY_LINKS: Record<string, StatePolicyLinks> = {
     },
     billSearch: {
       label: "Search Kansas legislation",
-      url: "https://www.kslegislature.gov/",
-      note: "Official Kansas legislative portal; use its bills and measures navigation for current bill status.",
+      url: "https://www.kslegislature.gov/measures/",
+      note: "Official Kansas bills and resolutions.",
     },
     legislatorLookup: {
       label: "Find Kansas legislators",
-      url: "https://www.kslegislature.gov/",
-      note: "Official Kansas legislative portal; use member navigation for legislator contacts.",
+      url: "https://www.kslegislature.gov/find-my-legislators/",
+      note: "Official Kansas legislator lookup.",
     },
   },
   KY: {
@@ -357,8 +357,8 @@ export const STATE_POLICY_LINKS: Record<string, StatePolicyLinks> = {
     },
     billSearch: {
       label: "Search Kentucky bills",
-      url: "https://apps.legislature.ky.gov/record/26rs/record.html",
-      note: "Official Kentucky session record.",
+      url: "https://legislature.ky.gov/Legislation/Pages/default.aspx",
+      note: "Official Kentucky bills and session records.",
     },
     legislatorLookup: {
       label: "Find Kentucky legislators",
@@ -418,7 +418,7 @@ export const STATE_POLICY_LINKS: Record<string, StatePolicyLinks> = {
   MD: {
     legislature: {
       label: "Maryland General Assembly",
-      url: "https://mgaleg.maryland.gov/",
+      url: "https://mgaleg.maryland.gov/mgawebsite/",
       note: "Official Maryland legislative portal.",
     },
     billSearch: {
@@ -433,7 +433,7 @@ export const STATE_POLICY_LINKS: Record<string, StatePolicyLinks> = {
     },
     calendar: {
       label: "Maryland committee meetings",
-      url: "https://mgaleg.maryland.gov/mgawebsite/Committees/Meetings",
+      url: "https://mgaleg.maryland.gov/mgawebsite/Meetings/Day",
       note: "Official Maryland committee meeting page.",
     },
   },
@@ -472,8 +472,8 @@ export const STATE_POLICY_LINKS: Record<string, StatePolicyLinks> = {
     },
     legislatorLookup: {
       label: "Find Michigan legislators",
-      url: "https://www.legislature.mi.gov/",
-      note: "Official Michigan legislative portal; use member navigation for district offices.",
+      url: "https://www.legislature.mi.gov/Legislature/Legislators",
+      note: "Official Michigan House and Senate directories and district lookups.",
     },
   },
   MN: {
@@ -501,7 +501,7 @@ export const STATE_POLICY_LINKS: Record<string, StatePolicyLinks> = {
     },
     billSearch: {
       label: "Search Mississippi bill status",
-      url: "http://billstatus.ls.state.ms.us/",
+      url: "https://billstatus.ls.state.ms.us/",
       note: "Official Mississippi bill status system.",
     },
     legislatorLookup: {
@@ -535,7 +535,7 @@ export const STATE_POLICY_LINKS: Record<string, StatePolicyLinks> = {
   MT: {
     legislature: {
       label: "Montana Legislature",
-      url: "https://leg.mt.gov/",
+      url: "https://www.legmt.gov/",
       note: "Official Montana legislative portal.",
     },
     billSearch: {
@@ -545,7 +545,7 @@ export const STATE_POLICY_LINKS: Record<string, StatePolicyLinks> = {
     },
     legislatorLookup: {
       label: "Find Montana legislators",
-      url: "https://leg.mt.gov/legislator-lookup/",
+      url: "https://www.arcgis.com/apps/dashboards/b967ac8494774b4d8568bc6ae95a3f60",
       note: "Official Montana legislator lookup.",
     },
   },
@@ -574,8 +574,8 @@ export const STATE_POLICY_LINKS: Record<string, StatePolicyLinks> = {
     },
     billSearch: {
       label: "Search Nevada bills",
-      url: "https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Bills/List",
-      note: "Official Nevada NELIS bill list.",
+      url: "https://www.leg.state.nv.us/App/NELIS/REL/",
+      note: "Select All Bills and Resolutions for the current Nevada session.",
     },
     legislatorLookup: {
       label: "Find Nevada legislators",
@@ -586,17 +586,17 @@ export const STATE_POLICY_LINKS: Record<string, StatePolicyLinks> = {
   NH: {
     legislature: {
       label: "New Hampshire General Court",
-      url: "https://www.gencourt.state.nh.us/",
+      url: "https://gc.nh.gov/",
       note: "Official New Hampshire legislative portal.",
     },
     billSearch: {
       label: "Search New Hampshire bills",
-      url: "https://gc.nh.gov/bill_Status/",
+      url: "https://gc.nh.gov/bill_Status/quickSearch.aspx",
       note: "Official New Hampshire bill status page.",
     },
     legislatorLookup: {
       label: "Find New Hampshire representatives",
-      url: "https://www.gencourt.state.nh.us/house/members/wml.aspx",
+      url: "https://gc.nh.gov/house/members/",
       note: "Official New Hampshire House member lookup.",
     },
   },
@@ -676,13 +676,13 @@ export const STATE_POLICY_LINKS: Record<string, StatePolicyLinks> = {
     },
     billSearch: {
       label: "Search North Dakota legislation",
-      url: "https://ndlegis.gov/",
-      note: "Official North Dakota legislative portal; use assembly bill navigation for current bill status.",
+      url: "https://ndlegis.gov/research-and-archives/bills-and-resolutions",
+      note: "Official North Dakota bills and resolutions by session.",
     },
     legislatorLookup: {
       label: "Find North Dakota legislators",
-      url: "https://ndlegis.gov/",
-      note: "Official North Dakota legislative portal; use member navigation for district offices.",
+      url: "https://ndlegis.gov/legend/constituent/districts/public/find_my_legislator/",
+      note: "Official North Dakota district lookup.",
     },
   },
   OH: {
@@ -710,12 +710,12 @@ export const STATE_POLICY_LINKS: Record<string, StatePolicyLinks> = {
     },
     billSearch: {
       label: "Search Oklahoma legislation",
-      url: "http://www.oklegislature.gov/advancedsearchform.aspx",
+      url: "https://www.oklegislature.gov/advancedsearchform.aspx",
       note: "Official Oklahoma advanced legislative search.",
     },
     legislatorLookup: {
       label: "Find Oklahoma legislators",
-      url: "http://www.oklegislature.gov/FindMyLegislature.aspx",
+      url: "https://www.oklegislature.gov/FindMyLegislature.aspx",
       note: "Official Oklahoma legislator lookup.",
     },
   },
@@ -727,12 +727,12 @@ export const STATE_POLICY_LINKS: Record<string, StatePolicyLinks> = {
     },
     billSearch: {
       label: "Search Oregon bills",
-      url: "https://olis.oregonlegislature.gov/liz/2025R1/Measures/list/",
-      note: "Official Oregon legislative information system bill list.",
+      url: "https://www.oregonlegislature.gov/citizen_engagement/Pages/Find-a-Bill.aspx",
+      note: "Official Oregon guide to finding a bill.",
     },
     legislatorLookup: {
       label: "Find Oregon legislators",
-      url: "https://www.oregonlegislature.gov/FindYourLegislator",
+      url: "https://geo.maps.arcgis.com/apps/instant/lookup/index.html?appid=fd070b56c975456ea2a25f7e3f4289d1",
       note: "Official Oregon legislator lookup.",
     },
   },
@@ -795,7 +795,7 @@ export const STATE_POLICY_LINKS: Record<string, StatePolicyLinks> = {
     },
     billSearch: {
       label: "Search South Dakota bills",
-      url: "https://sdlegislature.gov/Session/Bills/70",
+      url: "https://sdlegislature.gov/Session/Bills",
       note: "Official South Dakota session bill list.",
     },
     legislatorLookup: {
@@ -812,12 +812,12 @@ export const STATE_POLICY_LINKS: Record<string, StatePolicyLinks> = {
     },
     billSearch: {
       label: "Search Tennessee bills",
-      url: "https://wapp.capitol.tn.gov/apps/BillInfo/",
+      url: "https://wapp.capitol.tn.gov/apps/BillSearch/BillSearchAdvanced",
       note: "Official Tennessee bill information system.",
     },
     legislatorLookup: {
       label: "Find Tennessee legislators",
-      url: "https://wapp.capitol.tn.gov/Apps/fmlv3/lookup.aspx",
+      url: "https://wapp.capitol.tn.gov/apps/fml/search",
       note: "Official Tennessee legislator lookup.",
     },
   },
@@ -868,29 +868,29 @@ export const STATE_POLICY_LINKS: Record<string, StatePolicyLinks> = {
     },
     billSearch: {
       label: "Search Vermont bills",
-      url: "https://legislature.vermont.gov/bill/search/2026",
+      url: "https://legislature.vermont.gov/bill",
       note: "Official Vermont bill search.",
     },
     legislatorLookup: {
       label: "Find Vermont legislators",
-      url: "https://legislature.vermont.gov/people/search/2026",
+      url: "https://legislature.vermont.gov/people/search",
       note: "Official Vermont legislator search.",
     },
   },
   VA: {
     legislature: {
       label: "Virginia General Assembly",
-      url: "https://virginiageneralassembly.gov/",
+      url: "https://vga.virginia.gov/",
       note: "Official Virginia legislative portal.",
     },
     billSearch: {
       label: "Search Virginia legislation",
-      url: "https://lis.virginia.gov/cgi-bin/legp604.exe?261+lst+ALL",
-      note: "Official Virginia legislative information system list.",
+      url: "https://lis.virginia.gov/",
+      note: "Official Virginia Legislative Information System.",
     },
     legislatorLookup: {
       label: "Find Virginia legislators",
-      url: "https://whosmy.virginiageneralassembly.gov/",
+      url: "https://whosmy.vga.virginia.gov/",
       note: "Official Virginia legislator lookup.",
     },
   },
@@ -924,8 +924,8 @@ export const STATE_POLICY_LINKS: Record<string, StatePolicyLinks> = {
     },
     legislatorLookup: {
       label: "Find West Virginia districts",
-      url: "https://www.wvlegislature.gov/Districts/maps.cfm",
-      note: "Official West Virginia district map page.",
+      url: "https://www.wvlegislature.gov/redistricting.cfm",
+      note: "Official West Virginia House and Senate district maps.",
     },
   },
   WI: {
@@ -936,8 +936,8 @@ export const STATE_POLICY_LINKS: Record<string, StatePolicyLinks> = {
     },
     billSearch: {
       label: "Search Wisconsin proposals",
-      url: "https://docs.legis.wisconsin.gov/2025/proposals",
-      note: "Official Wisconsin proposal index.",
+      url: "https://docs.legis.wisconsin.gov/",
+      note: "Official Wisconsin legislative documents, including current proposals.",
     },
     legislatorLookup: {
       label: "Find Wisconsin legislators",

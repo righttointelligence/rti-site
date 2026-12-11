@@ -86,9 +86,9 @@ export default function LiveCounter({
   return (
     <div className={`bigstat${bump ? " bump" : ""}`} aria-live="polite">
       <b>{shown.toLocaleString("en-US")}</b>
-      <span className="statlabel">people have taken action</span>
+      <span className="statlabel">actions taken</span>
       <span className="liveline">
-        <span className="livedot" /> live count — every signup and call counts
+        <span className="livedot" /> live count · signups and calls logged
       </span>
     </div>
   );

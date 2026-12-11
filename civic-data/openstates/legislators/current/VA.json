@@ -3,7 +3,7 @@
   "name": "Virginia",
   "sourceUrl": "https://data.openstates.org/people/current/va.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
   "count": 139,
   "upperCount": 40,
   "lowerCount": 99,
@@ -490,6 +490,8 @@
       "district": "35",
       "party": "Republican",
       "email": "delcrunion@house.virginia.gov",
+      "phone": "540-255-0504",
+      "districtPhone": "540-255-0504",
       "links": [
         "https://house.vga.virginia.gov/members/H0321",
         "https://lis.virginia.gov/cgi-bin/legp604.exe?201+mbr+H321",
@@ -835,6 +837,7 @@
         "https://lis.virginia.gov/cgi-bin/legp604.exe?241+mbr+H322",
         "https://virginiageneralassembly.gov/house/members/members.php?id=H0322",
         "https://www.bbtrial.com/attorneys/don-scott",
+        "https://www.linkedin.com/in/don-scott-ab7153127",
         "https://www.linkedin.com/in/don-scott-law-ab7153127"
       ]
     },
@@ -849,7 +852,6 @@
       "phone": "703-239-3155",
       "districtPhone": "703-239-3155",
       "links": [
-        "https://house.vga.virginia.gov/members/H0334",
         "https://lis.virginia.gov/cgi-bin/legp604.exe?221+mbr+H334",
         "https://lis.virginia.gov/cgi-bin/legp604.exe?241+mbr+H334",
         "https://senate.virginia.gov/Senator/memberpage.php?id=S135",
@@ -916,7 +918,8 @@
         "https://justfacts.votesmart.org/candidate/biography/211269/ellen-campbell",
         "https://lis.virginia.gov/cgi-bin/legp604.exe?241+mbr+H350",
         "https://virginiageneralassembly.gov/house/members/members.php?id=H0350",
-        "https://www.linkedin.com/in/ellen-campbell-75114a1b4"
+        "https://www.linkedin.com/in/ellen-campbell-75114a1b4",
+        "https://www.linkedin.com/in/ellen-mclaughlin-75114a1b4"
       ]
     },
     {
@@ -1005,6 +1008,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Garrett_McGuire",
+        "https://en.wikipedia.org/wiki/Garrett_McGuire",
         "https://house.vga.virginia.gov/members/H0405",
         "https://www.linkedin.com/in/garrett-m-b5992b26",
         "https://www.linkedin.com/in/garrett-mcguire-b5992b26"

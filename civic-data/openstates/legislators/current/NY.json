@@ -3,9 +3,9 @@
   "name": "New York",
   "sourceUrl": "https://data.openstates.org/people/current/ny.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
-  "count": 213,
-  "upperCount": 63,
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
+  "count": 212,
+  "upperCount": 62,
   "lowerCount": 150,
   "legislators": [
     {
@@ -414,7 +414,6 @@
       "phone": "607-208-2024",
       "districtPhone": "607-208-2024",
       "links": [
-        "https://assembly.state.ny.us/mem/Anna-Kelles",
         "https://assembly.state.ny.us/mem/Anna-R-Kelles",
         "https://nyassembly.gov/mem/Anna-R-Kelles"
       ],
@@ -536,6 +535,7 @@
         "https://ballotpedia.org/William_Weber_Jr.",
         "https://en.wikipedia.org/wiki/Bill_Weber_(New_York_politician)",
         "https://justfacts.votesmart.org/candidate/191852/bill-weber-jr",
+        "https://www.linkedin.com/in/bill-weber-7b72677",
         "https://www.linkedin.com/in/william-weber-7b72677",
         "https://www.nysenate.gov/senators/bill-weber"
       ]
@@ -605,6 +605,7 @@
         "https://assembly.state.ny.us/mem/Brian-Maher",
         "https://ballotpedia.org/Brian_M._Maher",
         "https://ballotpedia.org/Brian_Maher",
+        "https://ballotpedia.org/Brian_Maher_(New_York)",
         "https://en.wikipedia.org/wiki/Brian_Maher",
         "https://justfacts.votesmart.org/candidate/142708/brian-maher",
         "https://nyassembly.gov/mem/Brian-Maher",
@@ -1317,7 +1318,6 @@
       "phone": "212-828-3953",
       "districtPhone": "212-828-3953",
       "links": [
-        "https://assembly.state.ny.us/mem/Eddie-Gibbs",
         "https://assembly.state.ny.us/mem/Edward-Gibbs",
         "https://nyassembly.gov/mem/Edward-Gibbs"
       ],
@@ -1711,7 +1711,6 @@
       "districtPhone": "518-371-2751",
       "links": [
         "https://assembly.state.ny.us/mem/?sh=email",
-        "https://assembly.state.ny.us/mem/Jake-Ashby",
         "https://www.nysenate.gov/senators/jacob-ashby"
       ],
       "sources": [
@@ -1814,6 +1813,7 @@
         "https://ballotpedia.org/James_G._Skoufis",
         "https://en.wikipedia.org/wiki/James_Skoufis",
         "https://justfacts.votesmart.org/candidate/biography/142704/james-skoufis",
+        "https://www.linkedin.com/in/jamesskoufis",
         "https://www.linkedin.com/in/jskoufis",
         "https://www.nysenate.gov/senators/james-skoufis",
         "https://www.nysenate.gov/senators/james-skoufis/contact"
@@ -1880,8 +1880,7 @@
       "districtPhone": "315-497-0354",
       "links": [
         "https://assembly.state.ny.us/mem/Jeff-Gallahan",
-        "https://nyassembly.gov/mem/Jeff-Gallahan",
-        "https://www.jeffgallahan.me/"
+        "https://nyassembly.gov/mem/Jeff-Gallahan"
       ],
       "sources": [
         "https://assembly.state.ny.us/mem/Jeff-Gallahan",
@@ -2913,6 +2912,7 @@
         "https://justfacts.votesmart.org/candidate/192055/lester-chang",
         "https://lesterchang.com",
         "https://lesterchang.com/about-1",
+        "https://lesterchang.com/meet-lester",
         "https://nyassembly.gov/mem/Lester-Chang"
       ]
     },
@@ -3114,7 +3114,6 @@
       "districtPhone": "518-762-3733",
       "links": [
         "https://assembly.state.ny.us/mem/?sh=email",
-        "https://assembly.state.ny.us/mem/Mark-Walczyk",
         "https://www.nysenate.gov/senators/mark-walczyk"
       ],
       "sources": [
@@ -3331,29 +3330,6 @@
       ]
     },
     {
-      "id": "ocd-person/b0c3d86b-33ca-4001-a9af-b963fabc06c3",
-      "name": "Mike Gianaris",
-      "state": "NY",
-      "chamber": "upper",
-      "district": "12",
-      "party": "Democratic/Working Families",
-      "email": "gianaris@nysenate.gov",
-      "phone": "718-728-0960",
-      "districtPhone": "718-728-0960",
-      "links": [
-        "https://www.nysenate.gov/senators-committees",
-        "https://www.nysenate.gov/senators/michael-gianaris",
-        "https://www.nysenate.gov/senators/michael-gianaris/contact"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Michael_Gianaris",
-        "https://en.wikipedia.org/wiki/Michael_Gianaris",
-        "https://justfacts.votesmart.org/candidate/biography/55455/michael-gianaris",
-        "https://www.nysenate.gov/senators/michael-gianaris",
-        "https://www.nysenate.gov/senators/michael-gianaris/contact"
-      ]
-    },
-    {
       "id": "ocd-person/3e2b0b14-23fb-4b1e-9d9f-48b97662ae1a",
       "name": "Misha Novakhov",
       "state": "NY",
@@ -3551,7 +3527,6 @@
       "districtPhone": "718-822-2049",
       "links": [
         "https://assembly.state.ny.us/mem/?sh=email",
-        "https://assembly.state.ny.us/mem/Nathalia-Fernandez",
         "https://www.nysenate.gov/senators/nathalia-fernandez"
       ],
       "sources": [
@@ -3637,7 +3612,7 @@
       "state": "NY",
       "chamber": "upper",
       "district": "54",
-      "party": "Republican/Conservative/Independence",
+      "party": "Republican/Conservative",
       "email": "helming@nysenate.gov",
       "links": [
         "https://www.nysenate.gov/senators-committees",
@@ -3731,8 +3706,6 @@
       "districtPhone": "518-842-2159",
       "links": [
         "https://assembly.state.ny.us/mem/?sh=email",
-        "https://assembly.state.ny.us/mem/Patricia-Fahy",
-        "https://nyassembly.gov/mem/Patricia-Fahy",
         "https://www.nysenate.gov/senators/patricia-fahy"
       ],
       "sources": [

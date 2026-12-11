@@ -3,10 +3,10 @@
   "name": "Rhode Island",
   "sourceUrl": "https://data.openstates.org/people/current/ri.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
-  "count": 113,
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
+  "count": 112,
   "upperCount": 38,
-  "lowerCount": 75,
+  "lowerCount": 74,
   "legislators": [
     {
       "id": "ocd-person/9dbec823-aab4-40bb-a26a-e51a896dcc1f",
@@ -76,8 +76,7 @@
       "districtPhone": "401-206-1030",
       "links": [
         "https://www.rilegislature.gov/representatives/finkelman/Pages/biography.aspx",
-        "https://www.rilegislature.gov/representatives/finkelman/Pages/Biography.aspx",
-        "https://www.rilegislature.gov/representatives/finkelmana/Pages/biography.aspx"
+        "https://www.rilegislature.gov/representatives/finkelman/Pages/Biography.aspx"
       ],
       "sources": [
         "https://ballotpedia.org/Alex_Finkelman",
@@ -269,8 +268,7 @@
       "districtPhone": "401-426-9389",
       "links": [
         "https://www.rilegislature.gov/representatives/voas/pages/biography.aspx",
-        "https://www.rilegislature.gov/representatives/voas/Pages/Biography.aspx",
-        "https://www.rilegislature.gov/representatives/voasb/pages/biography.aspx"
+        "https://www.rilegislature.gov/representatives/voas/Pages/Biography.aspx"
       ],
       "sources": [
         "https://ballotpedia.org/Brandon_Voas",
@@ -469,8 +467,7 @@
       "phone": "401-222-2447",
       "districtPhone": "401-222-2447",
       "links": [
-        "https://www.rilegislature.gov/representatives/cruz/Pages/Biography.aspx",
-        "https://www.rilegislature.gov/representatives/cruzc/Pages/Biography.aspx"
+        "https://www.rilegislature.gov/representatives/cruz/Pages/Biography.aspx"
       ],
       "sources": [
         "https://ballotpedia.org/Cherie_Cruz",
@@ -637,8 +634,7 @@
       "districtPhone": "401-276-5563",
       "links": [
         "https://www.rilegislature.gov/Senators/tikoian/pages/biography.aspx",
-        "https://www.rilegislature.gov/senators/tikoian/Pages/Biography.aspx",
-        "https://www.rilegislature.gov/Senators/tikoiand/pages/biography.aspx"
+        "https://www.rilegislature.gov/senators/tikoian/Pages/Biography.aspx"
       ],
       "sources": [
         "https://ballotpedia.org/David_Tikoian",
@@ -826,8 +822,7 @@
       "email": "rep-sanchez@rilegislature.gov",
       "links": [
         "https://www.rilegislature.gov/representatives/sanchez/Pages/biography.aspx",
-        "https://www.rilegislature.gov/representatives/Sanchez/Pages/Biography.aspx",
-        "https://www.rilegislature.gov/representatives/sancheze/Pages/biography.aspx"
+        "https://www.rilegislature.gov/representatives/Sanchez/Pages/Biography.aspx"
       ],
       "sources": [
         "https://ballotpedia.org/Enrique_Sanchez",
@@ -1172,8 +1167,7 @@
       "districtPhone": "401-305-0088",
       "links": [
         "https://www.rilegislature.gov/representatives/stewart/pages/biography.aspx",
-        "https://www.rilegislature.gov/representatives/stewart/Pages/Biography.aspx",
-        "https://www.rilegislature.gov/representatives/stewartj/pages/biography.aspx"
+        "https://www.rilegislature.gov/representatives/stewart/Pages/Biography.aspx"
       ],
       "sources": [
         "https://ballotpedia.org/Jennifer_Stewart",
@@ -1196,8 +1190,7 @@
       "party": "Democratic",
       "email": "rep-boylan@rilegislature.gov",
       "links": [
-        "https://www.rilegislature.gov/representatives/boylan/Pages/Biography.aspx",
-        "https://www.rilegislature.gov/representatives/boylanj/Pages/Biography.aspx"
+        "https://www.rilegislature.gov/representatives/boylan/Pages/Biography.aspx"
       ],
       "sources": [
         "https://ballotpedia.org/Jennifer_Boylan",
@@ -1221,7 +1214,6 @@
       "links": [
         "https://www.rilegislature.gov/senators/algiere/default.aspx",
         "https://www.rilegislature.gov/senators/de%20la%20Cruz/Pages/Biography.aspx",
-        "https://www.rilegislature.gov/senators/delacruz/Pages/Biography.aspx",
         "https://www.rilin.state.ri.us/senators/Algiere/"
       ],
       "sources": [
@@ -1337,8 +1329,7 @@
       "districtPhone": "401-597-5565",
       "links": [
         "https://www.rilegislature.gov/representatives/brien/Pages/biography.aspx",
-        "https://www.rilegislature.gov/representatives/brien/Pages/Biography.aspx",
-        "https://www.rilegislature.gov/representatives/brienj/Pages/biography.aspx"
+        "https://www.rilegislature.gov/representatives/brien/Pages/Biography.aspx"
       ],
       "sources": [
         "https://ballotpedia.org/Jon_Brien",
@@ -1499,39 +1490,6 @@
         "https://www.rilegislature.gov/representatives/giraldo/Pages/Biography.aspx",
         "https://www.rilegislature.gov/SiteAssets/MailingLists/Representatives.xls",
         "https://www.rilegislature.gov/SiteAssets/Representatives.xls"
-      ]
-    },
-    {
-      "id": "ocd-person/6e1cd170-ab5c-4095-9fb2-8e92138f6db3",
-      "name": "Julie Casimiro",
-      "state": "RI",
-      "chamber": "lower",
-      "district": "31",
-      "party": "Democratic",
-      "email": "rep-casimiro@rilegislature.gov",
-      "phone": "401-474-7961",
-      "districtPhone": "401-474-7961",
-      "links": [
-        "https://www.rilegislature.gov/representatives/carson/default.aspx",
-        "https://www.rilegislature.gov/representatives/casimiro/default.aspx",
-        "https://www.rilegislature.gov/representatives/Casimiro/default.aspx",
-        "https://www.rilegislature.gov/representatives/casimiro/Pages/Biography.aspx",
-        "https://www.rilin.state.ri.us/representatives/carson/"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Julie_Casimiro",
-        "https://en.wikipedia.org/wiki/Julie_Casimiro",
-        "https://justfacts.votesmart.org/candidate/biography/154597/julie-casimiro",
-        "https://webserver.rilin.state.ri.us/Email/RepEmailListDistrict.asp",
-        "https://www.linkedin.com/in/julie-casimiro-783594b",
-        "https://www.rilegislature.gov/representatives/casimiro/default.aspx",
-        "https://www.rilegislature.gov/representatives/Casimiro/default.aspx",
-        "https://www.rilegislature.gov/representatives/Casimiro/Pages/Biography.aspx",
-        "https://www.rilegislature.gov/representatives/casimiro/Pages/Biography.aspx",
-        "https://www.rilegislature.gov/SiteAssets/MailingLists/Representatives.xls",
-        "https://www.rilegislature.gov/SiteAssets/Representatives.xls",
-        "https://www.rilin.state.ri.us/representatives/Casimiro",
-        "https://www.rilin.state.ri.us/representatives/Casimiro/"
       ]
     },
     {
@@ -1829,8 +1787,7 @@
       "districtPhone": "401-472-4721",
       "links": [
         "https://www.rilegislature.gov/Senators/ujifusa/pages/biography.aspx",
-        "https://www.rilegislature.gov/senators/ujifusa/Pages/Biography.aspx",
-        "https://www.rilegislature.gov/Senators/ujifusal/pages/biography.aspx"
+        "https://www.rilegislature.gov/senators/ujifusa/Pages/Biography.aspx"
       ],
       "sources": [
         "https://ballotpedia.org/Linda_Ujifusa",
@@ -1986,8 +1943,7 @@
       "links": [
         "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "https://www.rilegislature.gov/representatives/shallcross%20smith/default.aspx",
-        "https://www.rilegislature.gov/representatives/shallcross%20smith/Pages/Biography.aspx",
-        "https://www.rilegislature.gov/representatives/shallcrosssmith/default.aspx"
+        "https://www.rilegislature.gov/representatives/shallcross%20smith/Pages/Biography.aspx"
       ],
       "sources": [
         "https://ballotpedia.org/Mary_Ann_Shallcross-Smith",
@@ -2044,8 +2000,7 @@
       "districtPhone": "401-206-0822",
       "links": [
         "https://www.rilegislature.gov/Senators/lamountain/pages/biography.aspx",
-        "https://www.rilegislature.gov/senators/lamountain/Pages/Biography.aspx",
-        "https://www.rilegislature.gov/Senators/lamountainml/pages/biography.aspx"
+        "https://www.rilegislature.gov/senators/lamountain/Pages/Biography.aspx"
       ],
       "sources": [
         "https://ballotpedia.org/Matthew_LaMountain",
@@ -2072,8 +2027,7 @@
       "phone": "401-258-3660",
       "districtPhone": "401-258-3660",
       "links": [
-        "https://www.rilegislature.gov/representatives/dawson/Pages/Biography.aspx",
-        "https://www.rilegislature.gov/representatives/dawsonm/Pages/Biography.aspx"
+        "https://www.rilegislature.gov/representatives/dawson/Pages/Biography.aspx"
       ],
       "sources": [
         "https://ballotpedia.org/Matthew_Dawson_(Rhode_Island)",
@@ -2100,8 +2054,7 @@
       "districtPhone": "401-541-5588",
       "links": [
         "https://www.rilegislature.gov/representatives/cotter/Pages/Biography.aspx",
-        "https://www.rilegislature.gov/representatives/cotter/Pages/default.aspx",
-        "https://www.rilegislature.gov/representatives/cotterm/Pages/Biography.aspx"
+        "https://www.rilegislature.gov/representatives/cotter/Pages/default.aspx"
       ],
       "sources": [
         "https://ballotpedia.org/Megan_Cotter",
@@ -2299,8 +2252,7 @@
       "districtPhone": "401-431-0013",
       "links": [
         "https://www.rilegislature.gov/Senators/lauria/pages/biography.aspx",
-        "https://www.rilegislature.gov/senators/lauria/Pages/Biography.aspx",
-        "https://www.rilegislature.gov/Senators/lauriapj/pages/biography.aspx"
+        "https://www.rilegislature.gov/senators/lauria/Pages/Biography.aspx"
       ],
       "sources": [
         "https://ballotpedia.org/Pamela_Lauria",
@@ -2583,7 +2535,6 @@
       "phone": "401-447-4226",
       "districtPhone": "401-447-4226",
       "links": [
-        "https://www.rilegislature.gov/senators/britor/Pages/Biography.aspx",
         "https://www.rilegislature.gov/senators/britto/Pages/Biography.aspx"
       ],
       "sources": [
@@ -2849,6 +2800,7 @@
         "https://justfacts.votesmart.org/candidate/biography/173754/susan-donovan",
         "https://webserver.rilin.state.ri.us/Email/RepEmailListDistrict.asp",
         "https://www.linkedin.com/in/susan-r-donovan-0353b624",
+        "https://www.linkedin.com/in/susan-r-donovan-68883338",
         "https://www.rilegislature.gov/representatives/donovan/default.aspx",
         "https://www.rilegislature.gov/representatives/Donovan/default.aspx",
         "https://www.rilegislature.gov/representatives/donovan/Pages/Biography.aspx",
@@ -3023,8 +2975,7 @@
       "email": "rep-spears@rilegislature.gov",
       "links": [
         "https://www.rilegislature.gov/representatives/spears/pages/biography.aspx",
-        "https://www.rilegislature.gov/representatives/spears/Pages/Biography.aspx",
-        "https://www.rilegislature.gov/representatives/spearst/pages/biography.aspx"
+        "https://www.rilegislature.gov/representatives/spears/Pages/Biography.aspx"
       ],
       "sources": [
         "https://ballotpedia.org/Tina_Spears",
@@ -3127,8 +3078,7 @@
       "email": "sen-gu@rilegislature.gov",
       "links": [
         "https://www.rilegislature.gov/Senators/gu/Pages/biography.aspx",
-        "https://www.rilegislature.gov/senators/gu/Pages/Biography.aspx",
-        "https://www.rilegislature.gov/Senators/guvi/Pages/biography.aspx"
+        "https://www.rilegislature.gov/senators/gu/Pages/Biography.aspx"
       ],
       "sources": [
         "https://ballotpedia.org/Victoria_Gu",

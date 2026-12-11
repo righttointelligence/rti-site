@@ -7,21 +7,27 @@ export default function Privacy() {
   return (
     <Template idx="→ privacy" title="What we do with your info.">
       <p>
-        <b>When you sign, we store four things:</b> your email, your state, your zip if you chose
-        to give one, and the time you signed. That row is your signature — it's how we prove to
-        lawmakers that real constituents care. That's the whole list. No name, no address, no
-        phone number.
+        <b>When you sign, we store:</b> your email, your state (or your country if you sign from
+        outside the US), your zip if you chose to give one, the time you signed, and a random token
+        we generate. That row is your signature. It's how we prove to lawmakers that real
+        constituents care. No name, no address, no phone number.
       </p>
       <p>
-        <b>What we never collect:</b> IP addresses, location, cookies, analytics, or trackers of
-        any kind. There is no Google Analytics, no pixel, no fingerprinting script on this site.
-        If you use the location button on a call page, your coordinates are used once to find your
-        public state lawmakers and are never stored.
+        <b>When you log a call,</b> we store your state, the kind of action (call, voicemail, or
+        email), and the time. Nothing that identifies you.
       </p>
       <p>
-        <b>One bot check at signing:</b> when you sign, we run Cloudflare Turnstile invisibly to
-        keep bots from faking signatures — it's what keeps the count real. Turnstile is operated
-        by Cloudflare under its{" "}
+        <b>What RTI never stores:</b> your IP address, your location, cookies, analytics, or
+        trackers of any kind. There is no Google Analytics, no pixel, no fingerprinting script on
+        this site. If you use the location button on a call page, your coordinates are used once to
+        find your public state lawmakers and are never saved. When you look up your reps by zip, the
+        zip is used for that one lookup and is not saved on our side.
+      </p>
+      <p>
+        <b>Bot checks when you sign and when you log a call:</b> we run Cloudflare Turnstile
+        invisibly so bots can't fake signatures or calls. That's what keeps the count real. To
+        check a request, our server passes your IP address to Cloudflare along with the Turnstile
+        token, so Cloudflare receives it. Turnstile is operated by Cloudflare under its{" "}
         <a
           href="https://www.cloudflare.com/turnstile-privacy-policy/"
           rel="noreferrer"
@@ -29,7 +35,13 @@ export default function Privacy() {
         >
           Turnstile privacy addendum
         </a>
-        ; we never see or store anything from it beyond pass/fail.
+        . We keep only the pass or fail result, never the IP.
+      </p>
+      <p>
+        <b>What stays on your device:</b> your browser's local storage keeps your zip (if you gave
+        one) and a note that you already signed. That lets the call pages find your offices without
+        asking again, and stops us asking you to sign twice. It stays in your browser. Clear your
+        site data to remove it.
       </p>
       <p>
         <b>What the public sees:</b> counts only. The live counter and the stats page show

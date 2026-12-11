@@ -3,7 +3,7 @@
   "name": "South Dakota",
   "sourceUrl": "https://data.openstates.org/people/current/sd.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
   "count": 105,
   "upperCount": 35,
   "lowerCount": 70,
@@ -662,7 +662,6 @@
       "party": "Republican",
       "email": "les.heinemann@sdlegislature.gov",
       "links": [
-        "https://legis.sd.gov/Legislators/Legislators/MemberDetail.aspx?Member=1019&Session=2016",
         "https://sdlegislature.gov/#/Legislators/Profile/1250/Detail",
         "https://sdlegislature.gov/Legislators/Profile/4694/Detail",
         "https://sdlegislature.gov/Legislators/Profile/4761/Detail"
@@ -2499,7 +2498,6 @@
       "party": "Republican",
       "email": "william.shorma@sdlegislature.gov",
       "links": [
-        "https://legis.sd.gov/Legislators/Legislators/MemberDetail.aspx?Member=1066&Session=2016",
         "https://sdlegislature.gov/Legislators/Profile/4463/Detail",
         "https://sdlegislature.gov/Legislators/Profile/4560/Detail",
         "https://sdlegislature.gov/Legislators/Profile/4666/Detail",

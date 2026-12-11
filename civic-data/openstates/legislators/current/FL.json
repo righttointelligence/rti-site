@@ -3,10 +3,10 @@
   "name": "Florida",
   "sourceUrl": "https://data.openstates.org/people/current/fl.csv",
   "source": "openstates-current-legislator-csv",
-  "fetchedAt": "2026-07-01T03:40:54.496Z",
-  "count": 158,
-  "upperCount": 40,
-  "lowerCount": 118,
+  "fetchedAt": "2026-12-11T00:08:22.669Z",
+  "count": 155,
+  "upperCount": 39,
+  "lowerCount": 116,
   "legislators": [
     {
       "id": "ocd-person/6a3fae94-a613-49f5-acec-355e4a2722d8",
@@ -25,6 +25,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Adam_Anderson",
+        "https://en.wikipedia.org/wiki/Adam_Anderson_(politician)",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4885&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4885",
         "https://www.linkedin.com/in/thedvisor",
@@ -50,6 +51,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Adam_Botana",
+        "https://en.wikipedia.org/wiki/Adam_Botana",
         "https://justfacts.votesmart.org/candidate/biography/194550/adam-botana",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4782&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4782&LegislativeTermId=91",
@@ -77,6 +79,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Alex_Rizo",
+        "https://en.wikipedia.org/wiki/Alex_Rizo",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4796&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4796",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4796",
@@ -124,6 +127,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Allison_Tant",
+        "https://en.wikipedia.org/wiki/Allison_Tant",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4765&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4765",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4765",
@@ -163,8 +167,6 @@
       "district": "13",
       "party": "Democratic",
       "email": "angela.nixon@flhouse.gov",
-      "phone": "904-667-0340",
-      "districtPhone": "904-667-0340",
       "links": [
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4766&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4766",
@@ -175,6 +177,7 @@
       "sources": [
         "https://ballotpedia.org/Angela_Nixon",
         "https://en.wikipedia.org/wiki/Angie_Nixon",
+        "https://justfacts.votesmart.org/candidate/biography/193764/angie-nixon",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4766&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4766",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4766",
@@ -229,6 +232,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Anne_Gerwig",
+        "https://en.wikipedia.org/wiki/Anne_Gerwig",
         "https://justfacts.votesmart.org/candidate/142658/anne-gerwig",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4925",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4925",
@@ -293,7 +297,7 @@
       "chamber": "upper",
       "district": "27",
       "party": "Republican",
-      "email": "albritton.ben@flsenate.gov",
+      "email": "albritton.ben.web@flsenate.gov",
       "phone": "941-575-5717",
       "districtPhone": "941-575-5717",
       "links": [
@@ -333,6 +337,7 @@
       "sources": [
         "https://ballotpedia.org/Berny_Jacques",
         "https://bernyforflorida.com/meet-berny",
+        "https://en.wikipedia.org/wiki/Berny_Jacques",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4886&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4886",
         "https://www.linkedin.com/in/berny-jacques-09219311",
@@ -356,6 +361,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Bill_Conerly",
+        "https://en.wikipedia.org/wiki/Bill_Conerly",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4920",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4920",
         "https://www.linkedin.com/in/bill-conerly-65275513",
@@ -381,6 +387,7 @@
         "https://ballotpedia.org/Bill_Partington",
         "https://en.wikipedia.org/wiki/Bill_Partington",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4912&LegislativeTermId=91",
+        "https://www.billpartington.com/meet-bill.html",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4912",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4912&LegislativeTermId=91",
         "https://www.linkedin.com/in/bill-partington-680553108"
@@ -428,6 +435,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/Brian_Hodgers",
+        "https://en.wikipedia.org/wiki/Brian_Hodgers",
+        "https://justfacts.votesmart.org/candidate/biography/172907/brian-hodgers",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=5064&LegislativeTermId=91",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5064",
         "https://www.linkedin.com/in/brianhodgers"
@@ -479,33 +488,6 @@
       ]
     },
     {
-      "id": "ocd-person/a4a5f92e-62cf-401b-9fc6-9d9a63498d5c",
-      "name": "Bryan Ávila",
-      "state": "FL",
-      "chamber": "upper",
-      "district": "39",
-      "party": "Republican",
-      "email": "avila.bryan.web@flsenate.gov",
-      "phone": "305-364-3073",
-      "districtPhone": "305-364-3073",
-      "links": [
-        "https://flsenate.gov/Senators/2022-2024/S39",
-        "https://www.flsenate.gov/Senators/S39",
-        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4615&LegislativeTermId=88"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Bryan_Avila",
-        "https://en.wikipedia.org/wiki/Bryan_Avila",
-        "https://flsenate.gov/Senators/2022-2024/S39",
-        "https://justfacts.votesmart.org/candidate/biography/138077/bryan-avila",
-        "https://www.flsenate.gov/Senators/S39",
-        "https://www.linkedin.com/in/bryan-avila-fl",
-        "https://www.myfloridahouse.gov/Representatives",
-        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4615&LegislativeTermId=88",
-        "https://www.myfloridahouse.gov/Sections/Representatives/representatives.aspx"
-      ]
-    },
-    {
       "id": "ocd-person/df1d6ab6-b2cd-4a6f-b7cc-aa5a63d8011f",
       "name": "Carlos Smith",
       "state": "FL",
@@ -547,6 +529,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Chad_Johnson_(Florida)",
+        "https://en.wikipedia.org/wiki/Chad_Johnson_(politician)",
         "https://justfacts.votesmart.org/candidate/116376/chad-johnson",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4908&LegislativeTermId=91",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4908",
@@ -571,6 +554,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Chase_Tramont",
+        "https://en.wikipedia.org/wiki/Chase_Tramont",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4867&LegislativeTermId=90",
         "https://www.chasetramont.com/meet-chase",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4867",
@@ -631,6 +615,7 @@
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4799",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4799",
         "https://www.linkedin.com/in/christine-h-30608538",
+        "https://www.linkedin.com/in/christine-hunschofsky-30608538",
         "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4799",
         "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4799&LegislativeTermId=89"
       ]
@@ -784,41 +769,12 @@
       "sources": [
         "https://ballotpedia.org/Danny_Alvarez",
         "https://en.wikipedia.org/wiki/Danny_Alvarez",
+        "https://justfacts.votesmart.org/candidate/biography/209473/daniel-alvarez",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4889&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4889",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4889",
         "https://www.linkedin.com/in/danielalvarezsr",
         "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4889&LegislativeTermId=90"
-      ]
-    },
-    {
-      "id": "ocd-person/ed30b061-bbdc-44f3-8a40-e574646d6cf8",
-      "name": "Daniel Perez",
-      "state": "FL",
-      "chamber": "lower",
-      "district": "116",
-      "party": "Republican",
-      "email": "daniel.perez@flhouse.gov",
-      "phone": "305-463-1230",
-      "districtPhone": "305-463-1230",
-      "links": [
-        "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4690&LegislativeTermId=90",
-        "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4690",
-        "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4690",
-        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4690",
-        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4690&LegislativeTermId=88"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Daniel_Anthony_Perez",
-        "https://en.wikipedia.org/wiki/Daniel_Perez_(politician)",
-        "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4690&LegislativeTermId=90",
-        "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4690",
-        "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4690",
-        "https://www.linkedin.com/in/daniel-perez-2b747253",
-        "https://www.myfloridahouse.gov/Representatives",
-        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4690",
-        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4690&LegislativeTermId=88",
-        "https://www.myfloridahouse.gov/Sections/Representatives/representatives.aspx"
       ]
     },
     {
@@ -864,6 +820,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Danny_Nix",
+        "https://en.wikipedia.org/wiki/Danny_Nix_Jr.",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4921&LegislativeTermId=91",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4921&LegislativeTermId=91",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4921",
@@ -916,6 +873,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/Daryl_Campbell",
+        "https://ballotpedia.org/Daryl_Campbell_(Florida)",
+        "https://en.wikipedia.org/wiki/Daryl_Campbell_(politician)",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4843&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4843",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4843",
@@ -941,6 +900,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/David_Borrero",
+        "https://en.wikipedia.org/wiki/David_Borrero",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4794&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4794",
         "https://www.linkedin.com/in/david-borrero-107371147",
@@ -992,6 +952,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Dean_Black",
+        "https://en.wikipedia.org/wiki/Dean_Black",
         "https://justfacts.votesmart.org/candidate/biography/124330/dean-black",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4865&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4865",
@@ -1050,6 +1011,7 @@
       "sources": [
         "https://ballotpedia.org/Debra_Tendrich",
         "https://en.wikipedia.org/wiki/Debra_Tendrich",
+        "https://justfacts.votesmart.org/candidate/biography/217952/debra-tendrich",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4924&LegislativeTermId=91",
         "https://www.debraforhouse.com/about",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4924",
@@ -1075,6 +1037,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Demi_Busatta_Cabrera",
+        "https://en.wikipedia.org/wiki/Demi_Busatta",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4800&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4800",
         "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4800",
@@ -1140,8 +1103,6 @@
       "district": "108",
       "party": "Democratic",
       "email": "dotie.joseph@flhouse.gov",
-      "phone": "305-564-5060",
-      "districtPhone": "305-564-5060",
       "links": [
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4716&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4716",
@@ -1154,6 +1115,7 @@
         "https://en.wikipedia.org/wiki/Dotie_Joseph",
         "https://justfacts.votesmart.org/candidate/biography/184493/dotie-joseph",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4716&LegislativeTermId=90",
+        "https://ottinotlawpa.com/hon-dotie-joseph-esq",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4716",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4716",
         "https://www.linkedin.com/in/dotiej",
@@ -1180,6 +1142,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Doug_Bankson",
+        "https://en.wikipedia.org/wiki/Doug_Bankson",
         "https://justfacts.votesmart.org/candidate/biography/173235/doug-bankson",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4873&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4873",
@@ -1231,6 +1194,7 @@
       "sources": [
         "https://ballotpedia.org/Emily_Gregory",
         "https://en.wikipedia.org/wiki/Emily_Gregory_(politician)",
+        "https://justfacts.votesmart.org/candidate/biography/230520/emily-gregory",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5069",
         "https://www.linkedin.com/in/emily-gregory-5923a96"
       ]
@@ -1250,6 +1214,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/Erika_Booth",
+        "https://en.wikipedia.org/wiki/Erika_Booth",
+        "https://justfacts.votesmart.org/candidate/biography/212769/erika-booth",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4914&LegislativeTermId=91",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4914",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4914",
@@ -1329,6 +1295,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Felicia_Simone_Robinson",
+        "https://en.wikipedia.org/wiki/Felicia_Robinson",
         "https://justfacts.votesmart.org/candidate/biography/130220/felicia-robinson",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4791&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4791",
@@ -1412,6 +1379,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Gallop_Franklin",
+        "https://en.wikipedia.org/wiki/Gallop_Franklin",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4863&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4863",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4863",
@@ -1464,6 +1432,7 @@
       "sources": [
         "https://ballotpedia.org/Hilary_Holley",
         "https://en.wikipedia.org/wiki/Hilary_Holley",
+        "https://justfacts.votesmart.org/candidate/biography/230661/hilary-holley",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5072",
         "https://www.linkedin.com/in/hilarywholley"
       ]
@@ -1535,7 +1504,9 @@
       ],
       "sources": [
         "https://ballotpedia.org/J.J._Grow",
+        "https://en.wikipedia.org/wiki/J._J._Grow",
         "https://justfacts.votesmart.org/candidate/217872/jj-grow",
+        "https://paineschwartz.com/team/jj-grow",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4909",
         "https://www.linkedin.com/in/jj-grow-41077b14",
         "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4909&LegislativeTermId=91"
@@ -1560,6 +1531,7 @@
       "sources": [
         "https://ballotpedia.org/James_Buchanan_(Florida)",
         "https://en.wikipedia.org/wiki/James_Buchanan_(Florida_politician)",
+        "https://justfacts.votesmart.org/candidate/biography/176798/james-buchanan",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4731&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4731",
         "https://www.myfloridahouse.gov/Representatives",
@@ -1587,6 +1559,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Jim_Mooney",
+        "https://en.wikipedia.org/wiki/Jim_Mooney_(Florida_politician)",
         "https://justfacts.votesmart.org/candidate/biography/194453/james-mooney",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4797&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4797",
@@ -1639,6 +1612,7 @@
       "sources": [
         "https://ballotpedia.org/Jason_Shoaf",
         "https://en.wikipedia.org/wiki/Jason_Shoaf",
+        "https://justfacts.votesmart.org/candidate/biography/186156/jason-shoaf",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4756&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4756",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4756",
@@ -1710,9 +1684,11 @@
       ],
       "sources": [
         "https://ballotpedia.org/Jeff_Holcomb_(Florida)",
+        "https://en.wikipedia.org/wiki/Jeff_Holcomb",
         "https://justfacts.votesmart.org/candidate/biography/158287/jeff-holcomb",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4890&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4890",
+        "https://www.linkedin.com/in/jeff-holcomb-4547238",
         "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4890&LegislativeTermId=90"
       ]
     },
@@ -1756,6 +1732,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/Jennifer_Canady",
+        "https://en.wikipedia.org/wiki/Jennifer_Canady",
+        "https://justfacts.votesmart.org/candidate/biography/209506/jennifer-canady",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4879&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4879",
         "https://www.linkedin.com/in/jennifer-canady-29551a60",
@@ -1778,6 +1756,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Jennifer_Kincart_Jonsson",
+        "https://en.wikipedia.org/wiki/Jennifer_Kincart_Jonsson",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4918",
         "https://www.linkedin.com/in/jennifer-kincart-jonsson1222",
         "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4918&LegislativeTermId=91"
@@ -1801,6 +1780,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/Jennifer_Harris",
+        "https://ballotpedia.org/Jennifer_Rita_Harris",
+        "https://en.wikipedia.org/wiki/Rita_Harris_(politician)",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4877&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4877",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4877",
@@ -1825,8 +1806,11 @@
       ],
       "sources": [
         "https://ballotpedia.org/Jervonte_Edmonds",
+        "https://en.wikipedia.org/wiki/Jervonte_Edmonds",
+        "https://justfacts.votesmart.org/candidate/biography/200763/jervonte-edmonds",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4842&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4842",
+        "https://www.linkedin.com/in/jervonte-edmonds-51b47a52",
         "https://www.linkedin.com/in/jervonte-“tae”-edmonds-51b47a52",
         "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4842&LegislativeTermId=89"
       ]
@@ -1928,6 +1912,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Johanna_Lopez",
+        "https://en.wikipedia.org/wiki/Johanna_L%C3%B3pez",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4875&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4875",
         "https://www.linkedin.com/in/johannaocps",
@@ -1952,6 +1937,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/John_Snyder",
+        "https://en.wikipedia.org/wiki/John_Snyder_(Florida_politician)",
+        "https://justfacts.votesmart.org/candidate/biography/194524/john-snyder",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4787&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4787",
         "https://www.linkedin.com/in/john-snyder-9838494a",
@@ -1976,6 +1963,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Jon_Albert",
+        "https://en.wikipedia.org/wiki/Jon_Albert",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4917&LegislativeTermId=91",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4917",
         "https://www.linkedin.com/in/jon-albert-mba-2430a654",
@@ -2045,6 +2033,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/Juan_Carlos_Porras",
+        "https://en.wikipedia.org/wiki/Juan_Carlos_Porras",
+        "https://justfacts.votesmart.org/candidate/biography/209403/juan-porras",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4898&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4898",
         "https://www.linkedin.com/in/juan-porras-9a1268134",
@@ -2090,6 +2080,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Karen_Gonzalez_Pittman",
+        "https://en.wikipedia.org/wiki/Karen_Gonzalez_Pittman",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4888&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4888",
         "https://www.linkedin.com/in/karen-gonzalez-pittman-92216190",
@@ -2130,19 +2121,22 @@
       "district": "83",
       "party": "Republican",
       "email": "kaylee.tuck@flhouse.gov",
-      "phone": "863-462-5019",
-      "districtPhone": "863-462-5019",
+      "phone": "863-304-9508",
+      "districtPhone": "863-304-9508",
       "links": [
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4776&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4776",
-        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4776"
+        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4776",
+        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4776&LegislativeTermId=89"
       ],
       "sources": [
         "https://ballotpedia.org/Kaylee_Tuck",
+        "https://en.wikipedia.org/wiki/Kaylee_Tuck",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4776&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4776",
         "https://www.linkedin.com/in/kayleetuck",
-        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4776"
+        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4776",
+        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4776&LegislativeTermId=89"
       ]
     },
     {
@@ -2218,34 +2212,14 @@
       ],
       "sources": [
         "https://ballotpedia.org/Kevin_Chambliss",
+        "https://en.wikipedia.org/wiki/Kevin_Chambliss",
+        "https://justfacts.votesmart.org/candidate/115433/kevin-chambliss",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4798&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4798",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4798",
         "https://www.linkedin.com/in/kevin-chambliss-sr-1b09ab26",
         "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4798",
         "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4798&LegislativeTermId=89"
-      ]
-    },
-    {
-      "id": "ocd-person/7cf27467-9070-4d4a-9a45-24bfe980dfb8",
-      "name": "Kevin Steele",
-      "state": "FL",
-      "chamber": "lower",
-      "district": "55",
-      "party": "Republican",
-      "email": "kevin.steele@flhouse.gov",
-      "phone": "727-766-0190",
-      "districtPhone": "727-766-0190",
-      "links": [
-        "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4881&LegislativeTermId=90",
-        "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4881",
-        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4881"
-      ],
-      "sources": [
-        "https://ballotpedia.org/Kevin_Steele",
-        "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4881&LegislativeTermId=90",
-        "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4881",
-        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4881"
       ]
     },
     {
@@ -2263,6 +2237,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Kim_Kendall",
+        "https://en.wikipedia.org/wiki/Kim_Kendall",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4905",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4905",
         "https://www.linkedin.com/in/kim-kendall-bb91a2120",
@@ -2287,6 +2262,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/Kimberly_Berfield",
+        "https://en.wikipedia.org/wiki/Kim_Berfield",
+        "https://justfacts.votesmart.org/candidate/biography/53771/kimberly-berfield",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4210&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4210",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4210",
@@ -2311,6 +2288,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Kimberly_Daniels",
+        "https://ballotpedia.org/Kimberly_Daniels_(Florida)",
         "https://en.wikipedia.org/wiki/Kimberly_Daniels",
         "https://kimberlydaniels.com",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4652&LegislativeTermId=90",
@@ -2336,6 +2314,7 @@
       "sources": [
         "https://ballotpedia.org/Kiyan_Michael",
         "https://electkiyan.com",
+        "https://en.wikipedia.org/wiki/Kiyan_Michael",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4869&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4869",
         "https://www.linkedin.com/in/kiyan-michael-018b815",
@@ -2418,6 +2397,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Lauren_Melo",
+        "https://en.wikipedia.org/wiki/Lauren_Melo",
         "https://justfacts.votesmart.org/candidate/194529/lauren-melo",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4784&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4784",
@@ -2440,14 +2420,19 @@
       "links": [
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4686&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4686",
-        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4686"
+        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4686",
+        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4686&LegislativeTermId=88"
       ],
       "sources": [
         "https://ballotpedia.org/Lawrence_McClure",
         "https://en.wikipedia.org/wiki/Lawrence_McClure",
+        "https://justfacts.votesmart.org/candidate/176697/lawrence-mcclure",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4686&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4686",
-        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4686"
+        "https://www.myfloridahouse.gov/Representatives",
+        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4686",
+        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4686&LegislativeTermId=88",
+        "https://www.myfloridahouse.gov/Sections/Representatives/representatives.aspx"
       ]
     },
     {
@@ -2467,6 +2452,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Leonard_Spencer",
+        "https://en.wikipedia.org/wiki/Leonard_Spencer",
         "https://justfacts.votesmart.org/candidate/217900/leonard-spencer",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4915&LegislativeTermId=91",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4915",
@@ -2486,15 +2472,18 @@
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4778&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4778",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4778",
-        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4778"
+        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4778",
+        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4778&LegislativeTermId=89"
       ],
       "sources": [
         "https://ballotpedia.org/Linda_Chaney",
+        "https://en.wikipedia.org/wiki/Linda_Chaney",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4778&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4778",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4778",
         "https://www.linkedin.com/in/linda-j-chaney-44b02b161",
-        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4778"
+        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4778",
+        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4778&LegislativeTermId=89"
       ]
     },
     {
@@ -2515,6 +2504,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/Lindsay_Cross",
+        "https://en.wikipedia.org/wiki/Lindsay_Cross",
+        "https://justfacts.votesmart.org/candidate/biography/184301/lindsay-cross",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4887&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4887",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4887",
@@ -2539,6 +2530,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Lisa_Dunkley",
+        "https://en.wikipedia.org/wiki/Lisa_Dunkley",
         "https://justfacts.votesmart.org/candidate/biography/209448/lisa-dunkley",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4893&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4893",
@@ -2566,6 +2558,7 @@
         "https://ballotpedia.org/Lori_Berman",
         "https://en.wikipedia.org/wiki/Lori_Berman",
         "https://flsenate.gov/Senators/2022-2024/S26",
+        "https://justfacts.votesmart.org/candidate/biography/117031/lori-berman",
         "https://www.flsenate.gov/Senators",
         "https://www.flsenate.gov/Senators/",
         "https://www.flsenate.gov/Senators/2018-2020/S31",
@@ -2641,6 +2634,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Meg_Weinberger",
+        "https://en.wikipedia.org/wiki/Meg_Weinberger",
         "https://justfacts.votesmart.org/candidate/217966/meg-weinberger",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4926",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4926&LegislativeTermId=91",
@@ -2666,6 +2660,7 @@
         "https://ballotpedia.org/Michael_Gottlieb",
         "https://en.wikipedia.org/wiki/Michael_Gottlieb_(politician)",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4724&LegislativeTermId=90",
+        "https://www.browardcriminallawyer.com/attorney/gottlieb-michael-a",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4724",
         "https://www.linkedin.com/in/michael-gottlieb-b5b61a35",
         "https://www.myfloridahouse.gov/Representatives",
@@ -2689,6 +2684,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Michael_Owen_(Florida)",
+        "https://en.wikipedia.org/wiki/Michael_Owen_(Florida_politician)",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4919",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4919",
         "https://www.linkedin.com/in/michael-owen-01235b37",
@@ -2703,8 +2699,6 @@
       "district": "62",
       "party": "Democratic",
       "email": "michele.rayner@flhouse.gov",
-      "phone": "727-629-6820",
-      "districtPhone": "727-629-6820",
       "links": [
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4781&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4781",
@@ -2742,6 +2736,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Michelle_Salzman",
+        "https://en.wikipedia.org/wiki/Michelle_Salzman",
         "https://justfacts.votesmart.org/candidate/biography/193539/michelle-salzman",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4763&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4763",
@@ -2762,15 +2757,18 @@
       "links": [
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4783&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4783",
-        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4783"
+        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4783",
+        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4783&LegislativeTermId=89"
       ],
       "sources": [
         "https://ballotpedia.org/Mike_Giallombardo",
+        "https://en.wikipedia.org/wiki/Mike_Giallombardo",
         "https://justfacts.votesmart.org/candidate/biography/146155/mike-giallombardo",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4783&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4783",
         "https://www.linkedin.com/in/mike-giallombardo-61405350",
-        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4783"
+        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4783",
+        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4783&LegislativeTermId=89"
       ]
     },
     {
@@ -2792,6 +2790,7 @@
       "sources": [
         "https://ballotpedia.org/Mike_Redondo",
         "https://en.wikipedia.org/wiki/Mike_Redondo",
+        "https://justfacts.votesmart.org/candidate/biography/212780/mike-redondo",
         "https://redondolawfirm.com/about/mike-redondo",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4902",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4902",
@@ -2816,6 +2815,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Mitch_Rosenwald",
+        "https://en.wikipedia.org/wiki/Mitch_Rosenwald",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4927&LegislativeTermId=91",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4927",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4927&LegislativeTermId=91",
@@ -2846,7 +2846,8 @@
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4913",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4913&LegislativeTermId=91",
         "https://www.linkedin.com/in/monique-miller-44a971",
-        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4913&LegislativeTermId=91"
+        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4913&LegislativeTermId=91",
+        "https://www.repmoniquemiller.com"
       ]
     },
     {
@@ -2865,6 +2866,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Nan_Cobb",
+        "https://en.wikipedia.org/wiki/Nan_Cobb",
         "https://justfacts.votesmart.org/candidate/217878/nan-cobb",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4910",
         "https://www.linkedin.com/in/nan-cobb-95294711",
@@ -2887,6 +2889,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Nathan_Boyles",
+        "https://en.wikipedia.org/wiki/Nathan_Boyles",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=5063",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5063",
         "https://www.linkedin.com/in/nathan-boyles-ba1b08199"
@@ -2935,6 +2938,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/Omar_Blanco",
+        "https://en.wikipedia.org/wiki/Omar_Blanco",
+        "https://justfacts.votesmart.org/candidate/biography/191307/omar-blanco",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4929",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4929",
         "https://www.linkedin.com/in/omar-blanco-0b236055",
@@ -2949,8 +2954,6 @@
       "district": "47",
       "party": "Republican",
       "email": "paula.stark@flhouse.gov",
-      "phone": "407-548-1930",
-      "districtPhone": "407-548-1930",
       "links": [
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4878&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4878",
@@ -2960,6 +2963,7 @@
       "sources": [
         "https://ballotpedia.org/Paula_Stark",
         "https://en.wikipedia.org/wiki/Paula_Stark",
+        "https://justfacts.votesmart.org/candidate/biography/209509/paula-stark",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4878&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4878",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4878",
@@ -2984,6 +2988,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Peggy_Gossett-Seidman",
+        "https://en.wikipedia.org/wiki/Peggy_Gossett-Seidman",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4891&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4891",
         "https://www.linkedin.com/in/peggy-gossett-seidman-86a2b8161",
@@ -3008,9 +3013,11 @@
       "sources": [
         "https://ballotpedia.org/Philip_Griffitts",
         "https://en.wikipedia.org/wiki/Philip_Griffitts",
+        "https://justfacts.votesmart.org/candidate/biography/209336/griff-griffitts-jr",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4862&LegislativeTermId=90",
         "https://votegriff.com/meet-griff",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4862",
+        "https://www.linkedin.com/in/philip-griffitts-57983676",
         "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4862"
       ]
     },
@@ -3052,6 +3059,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/Rachel_Plakon",
+        "https://en.wikipedia.org/wiki/Rachel_Plakon",
+        "https://justfacts.votesmart.org/candidate/biography/209420/rachel-plakon",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4871&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4871",
         "https://www.linkedin.com/in/rachelsaunders5778",
@@ -3132,6 +3141,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Richard_Gentry",
+        "https://en.wikipedia.org/wiki/Richard_Gentry_(Florida_politician)",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4911",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4911&LegislativeTermId=91",
         "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4911&SessionId=105"
@@ -3175,6 +3185,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/Robert_Brackett",
+        "https://en.wikipedia.org/wiki/Robbie_Brackett",
+        "https://justfacts.votesmart.org/candidate/biography/209396/robert-brackett",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4870&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4870",
         "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4870&LegislativeTermId=90"
@@ -3198,6 +3210,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Alex_Andrade",
+        "https://ballotpedia.org/Alex_Andrade_(Florida)",
         "https://en.wikipedia.org/wiki/Alex_Andrade_(politician)",
         "https://justfacts.votesmart.org/candidate/biography/184315/alex-andrade",
         "https://mhw-law.com/alex-andrade",
@@ -3249,14 +3262,18 @@
       "districtPhone": "954-872-1770",
       "links": [
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4793&LegislativeTermId=90",
+        "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4793&LegislativeTermId=91",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4793",
         "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4793",
         "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4793&LegislativeTermId=89"
       ],
       "sources": [
         "https://ballotpedia.org/Robin_Bartleman",
+        "https://en.wikipedia.org/wiki/Robin_Bartleman",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4793&LegislativeTermId=90",
+        "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4793&LegislativeTermId=91",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4793",
+        "https://www.linkedin.com/in/robin-bartleman-16b5a2218",
         "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4793",
         "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4793&LegislativeTermId=89"
       ]
@@ -3305,6 +3322,7 @@
       "sources": [
         "https://ballotpedia.org/Ryan_Chamberlin",
         "https://en.wikipedia.org/wiki/Ryan_Chamberlin",
+        "https://justfacts.votesmart.org/candidate/biography/191308/ryan-chamberlin",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4901&LegislativeTermId=90",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4901&LegislativeTermId=91",
         "https://ryanchamberlin.com",
@@ -3333,10 +3351,12 @@
       ],
       "sources": [
         "https://ballotpedia.org/Sam_Garrison",
+        "https://en.wikipedia.org/wiki/Sam_Garrison_(politician)",
         "https://justfacts.votesmart.org/candidate/biography/193775/sam-garrison",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4767&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4767",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4767",
+        "https://www.linkedin.com/in/sam-garrison-2078a5289",
         "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4767",
         "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4767&LegislativeTermId=89"
       ]
@@ -3357,6 +3377,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Sam_Greco",
+        "https://en.wikipedia.org/wiki/Sam_Greco_(politician)",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4906",
         "https://www.linkedin.com/in/samuel-greco",
         "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4906&LegislativeTermId=91"
@@ -3399,6 +3420,7 @@
       "sources": [
         "https://ballotpedia.org/Shane_Abbott",
         "https://en.wikipedia.org/wiki/Shane_Abbott",
+        "https://justfacts.votesmart.org/candidate/biography/209333/shane-abbott",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4864&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4864",
         "https://www.linkedin.com/in/shane-abbott-b4a93655",
@@ -3470,8 +3492,6 @@
       "district": "64",
       "party": "Republican",
       "email": "susan.valdes@flhouse.gov",
-      "phone": "813-726-1070",
-      "districtPhone": "813-726-1070",
       "links": [
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4752&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4752",
@@ -3508,6 +3528,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/Susan_Plasencia",
+        "https://en.wikipedia.org/wiki/Susan_Plasencia",
+        "https://justfacts.votesmart.org/candidate/biography/209422/susan-plasencia",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4872&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4872",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4872",
@@ -3531,6 +3553,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Taylor_Yarkosky",
+        "https://en.wikipedia.org/wiki/Taylor_Yarkosky",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4868&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4868",
         "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4868",
@@ -3580,6 +3603,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/T._Patt_Maney",
+        "https://en.wikipedia.org/wiki/Patt_Maney",
+        "https://justfacts.votesmart.org/candidate/biography/193745/patt-maney",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4764&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4764",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4764",
@@ -3604,6 +3629,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/Tiffany_Esposito",
+        "https://en.wikipedia.org/wiki/Tiffany_Esposito",
+        "https://justfacts.votesmart.org/candidate/biography/209468/tiffany-esposito",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4892&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4892",
         "https://www.linkedin.com/in/tiffanyesposito",
@@ -3653,9 +3680,11 @@
       "sources": [
         "https://ballotpedia.org/Toby_Overdorf",
         "https://en.wikipedia.org/wiki/Toby_Overdorf",
+        "https://justfacts.votesmart.org/candidate/biography/184464/tobin-overdorf",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4728&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4728",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4728",
+        "https://www.linkedin.com/in/toby-overdorf-8767238",
         "https://www.myfloridahouse.gov/Representatives",
         "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4728",
         "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4728&LegislativeTermId=88",
@@ -3709,6 +3738,7 @@
       ],
       "sources": [
         "https://ballotpedia.org/Tom_Fabricio",
+        "https://en.wikipedia.org/wiki/Tom_Fabricio",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4792&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4792",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4792",
@@ -3809,7 +3839,9 @@
       ],
       "sources": [
         "https://ballotpedia.org/Vanessa_Oliver",
+        "https://en.wikipedia.org/wiki/Vanessa_Oliver",
         "https://justfacts.votesmart.org/candidate/217937/vanessa-oliver",
+        "https://justfacts.votesmart.org/candidate/biography/217937/vanessa-oliver",
         "https://militaryheritagemuseum.org/meet-vanessa-oliver",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4922",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4922&LegislativeTermId=91",
@@ -3835,6 +3867,7 @@
       "sources": [
         "https://ballotpedia.org/Wallace_Aristide",
         "https://en.wikipedia.org/wiki/Wallace_Aristide",
+        "https://justfacts.votesmart.org/candidate/biography/217975/wallace-aristide",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4928",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4928",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4928&LegislativeTermId=91",
@@ -3861,6 +3894,8 @@
       ],
       "sources": [
         "https://ballotpedia.org/Webster_Barnaby",
+        "https://en.wikipedia.org/wiki/Webster_Barnaby",
+        "https://justfacts.votesmart.org/candidate/biography/194567/webster-barnaby",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4770&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4770",
         "https://www.linkedin.com/in/webster-barnaby-87951943",
@@ -3876,8 +3911,6 @@
       "district": "71",
       "party": "Republican",
       "email": "will.robinson@flhouse.gov",
-      "phone": "941-242-8430",
-      "districtPhone": "941-242-8430",
       "links": [
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4733&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4733",
@@ -3910,15 +3943,21 @@
       "links": [
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4712&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4712",
-        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4712"
+        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4712",
+        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4712&LegislativeTermId=88"
       ],
       "sources": [
         "https://ballotpedia.org/Wyman_Duggan",
         "https://en.wikipedia.org/wiki/Wyman_Duggan",
+        "https://justfacts.votesmart.org/candidate/biography/138214/wyman-duggan",
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4712&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4712",
         "https://www.linkedin.com/in/wyman-duggan-68481a2a",
+        "https://www.myfloridahouse.gov/Representatives",
         "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4712",
+        "https://www.myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4712&LegislativeTermId=88",
+        "https://www.myfloridahouse.gov/Sections/Representatives/representatives.aspx",
+        "https://www.rtlaw.com/attorney-profile/wyman-r-duggan-shareholder",
         "https://www.rtlaw.com/profile/attorneys/wyman-r-duggan-shareholder"
       ]
     },
@@ -3940,6 +3979,7 @@
       "sources": [
         "https://ballotpedia.org/Yvette_Benarroch",
         "https://en.wikipedia.org/wiki/Yvette_Benarroch",
+        "https://justfacts.votesmart.org/candidate/biography/217944/yvette-bennaroch",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4923",
         "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4923",
         "https://www.linkedin.com/in/yvette-benarroch-1a6b3378",
@@ -3954,8 +3994,6 @@
       "district": "21",
       "party": "Democratic",
       "email": "yvonne.hinson@flhouse.gov",
-      "phone": "352-663-1140",
-      "districtPhone": "352-663-1140",
       "links": [
         "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4768&LegislativeTermId=90",
         "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4768",

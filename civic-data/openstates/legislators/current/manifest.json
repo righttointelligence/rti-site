@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-07-01T03:40:54.496Z",
+  "generatedAt": "2026-12-11T00:08:22.669Z",
   "source": "Open States current legislator CSV bulk data",
   "sourcePattern": "https://data.openstates.org/people/current/[ABBR].csv",
   "stateCount": 50,
-  "totalLegislators": 7359,
+  "totalLegislators": 7323,
   "states": [
     {
       "abbr": "AL",
@@ -32,17 +32,17 @@
     {
       "abbr": "AR",
       "name": "Arkansas",
-      "count": 134,
-      "upperCount": 35,
+      "count": 132,
+      "upperCount": 33,
       "lowerCount": 99,
       "sourceUrl": "https://data.openstates.org/people/current/ar.csv"
     },
     {
       "abbr": "CA",
       "name": "California",
-      "count": 120,
-      "upperCount": 40,
-      "lowerCount": 80,
+      "count": 118,
+      "upperCount": 39,
+      "lowerCount": 79,
       "sourceUrl": "https://data.openstates.org/people/current/ca.csv"
     },
     {
@@ -72,17 +72,17 @@
     {
       "abbr": "FL",
       "name": "Florida",
-      "count": 158,
-      "upperCount": 40,
-      "lowerCount": 118,
+      "count": 155,
+      "upperCount": 39,
+      "lowerCount": 116,
       "sourceUrl": "https://data.openstates.org/people/current/fl.csv"
     },
     {
       "abbr": "GA",
       "name": "Georgia",
-      "count": 233,
-      "upperCount": 54,
-      "lowerCount": 179,
+      "count": 236,
+      "upperCount": 56,
+      "lowerCount": 180,
       "sourceUrl": "https://data.openstates.org/people/current/ga.csv"
     },
     {
@@ -104,8 +104,8 @@
     {
       "abbr": "IL",
       "name": "Illinois",
-      "count": 176,
-      "upperCount": 58,
+      "count": 177,
+      "upperCount": 59,
       "lowerCount": 118,
       "sourceUrl": "https://data.openstates.org/people/current/il.csv"
     },
@@ -120,9 +120,9 @@
     {
       "abbr": "IA",
       "name": "Iowa",
-      "count": 150,
-      "upperCount": 50,
-      "lowerCount": 100,
+      "count": 148,
+      "upperCount": 49,
+      "lowerCount": 99,
       "sourceUrl": "https://data.openstates.org/people/current/ia.csv"
     },
     {
@@ -144,17 +144,17 @@
     {
       "abbr": "LA",
       "name": "Louisiana",
-      "count": 144,
-      "upperCount": 39,
-      "lowerCount": 105,
+      "count": 141,
+      "upperCount": 38,
+      "lowerCount": 103,
       "sourceUrl": "https://data.openstates.org/people/current/la.csv"
     },
     {
       "abbr": "ME",
       "name": "Maine",
-      "count": 187,
+      "count": 188,
       "upperCount": 35,
-      "lowerCount": 152,
+      "lowerCount": 153,
       "sourceUrl": "https://data.openstates.org/people/current/me.csv"
     },
     {
@@ -168,9 +168,9 @@
     {
       "abbr": "MA",
       "name": "Massachusetts",
-      "count": 198,
+      "count": 197,
       "upperCount": 40,
-      "lowerCount": 158,
+      "lowerCount": 157,
       "sourceUrl": "https://data.openstates.org/people/current/ma.csv"
     },
     {
@@ -184,25 +184,25 @@
     {
       "abbr": "MN",
       "name": "Minnesota",
-      "count": 201,
+      "count": 200,
       "upperCount": 67,
-      "lowerCount": 134,
+      "lowerCount": 133,
       "sourceUrl": "https://data.openstates.org/people/current/mn.csv"
     },
     {
       "abbr": "MS",
       "name": "Mississippi",
-      "count": 174,
-      "upperCount": 52,
-      "lowerCount": 122,
+      "count": 171,
+      "upperCount": 51,
+      "lowerCount": 120,
       "sourceUrl": "https://data.openstates.org/people/current/ms.csv"
     },
     {
       "abbr": "MO",
       "name": "Missouri",
-      "count": 192,
-      "upperCount": 34,
-      "lowerCount": 158,
+      "count": 188,
+      "upperCount": 33,
+      "lowerCount": 155,
       "sourceUrl": "https://data.openstates.org/people/current/mo.csv"
     },
     {
@@ -232,9 +232,9 @@
     {
       "abbr": "NH",
       "name": "New Hampshire",
-      "count": 415,
+      "count": 406,
       "upperCount": 24,
-      "lowerCount": 391,
+      "lowerCount": 382,
       "sourceUrl": "https://data.openstates.org/people/current/nh.csv"
     },
     {
@@ -248,16 +248,16 @@
     {
       "abbr": "NM",
       "name": "New Mexico",
-      "count": 112,
+      "count": 109,
       "upperCount": 42,
-      "lowerCount": 70,
+      "lowerCount": 67,
       "sourceUrl": "https://data.openstates.org/people/current/nm.csv"
     },
     {
       "abbr": "NY",
       "name": "New York",
-      "count": 213,
-      "upperCount": 63,
+      "count": 212,
+      "upperCount": 62,
       "lowerCount": 150,
       "sourceUrl": "https://data.openstates.org/people/current/ny.csv"
     },
@@ -272,24 +272,24 @@
     {
       "abbr": "ND",
       "name": "North Dakota",
-      "count": 140,
+      "count": 141,
       "upperCount": 47,
-      "lowerCount": 93,
+      "lowerCount": 94,
       "sourceUrl": "https://data.openstates.org/people/current/nd.csv"
     },
     {
       "abbr": "OH",
       "name": "Ohio",
-      "count": 132,
-      "upperCount": 33,
-      "lowerCount": 99,
+      "count": 130,
+      "upperCount": 32,
+      "lowerCount": 98,
       "sourceUrl": "https://data.openstates.org/people/current/oh.csv"
     },
     {
       "abbr": "OK",
       "name": "Oklahoma",
-      "count": 147,
-      "upperCount": 48,
+      "count": 146,
+      "upperCount": 47,
       "lowerCount": 99,
       "sourceUrl": "https://data.openstates.org/people/current/ok.csv"
     },
@@ -304,17 +304,17 @@
     {
       "abbr": "PA",
       "name": "Pennsylvania",
-      "count": 252,
+      "count": 253,
       "upperCount": 50,
-      "lowerCount": 202,
+      "lowerCount": 203,
       "sourceUrl": "https://data.openstates.org/people/current/pa.csv"
     },
     {
       "abbr": "RI",
       "name": "Rhode Island",
-      "count": 113,
+      "count": 112,
       "upperCount": 38,
-      "lowerCount": 75,
+      "lowerCount": 74,
       "sourceUrl": "https://data.openstates.org/people/current/ri.csv"
     },
     {
@@ -336,25 +336,25 @@
     {
       "abbr": "TN",
       "name": "Tennessee",
-      "count": 132,
+      "count": 131,
       "upperCount": 33,
-      "lowerCount": 99,
+      "lowerCount": 98,
       "sourceUrl": "https://data.openstates.org/people/current/tn.csv"
     },
     {
       "abbr": "TX",
       "name": "Texas",
-      "count": 181,
-      "upperCount": 31,
-      "lowerCount": 150,
+      "count": 178,
+      "upperCount": 30,
+      "lowerCount": 148,
       "sourceUrl": "https://data.openstates.org/people/current/tx.csv"
     },
     {
       "abbr": "UT",
       "name": "Utah",
-      "count": 104,
+      "count": 103,
       "upperCount": 29,
-      "lowerCount": 75,
+      "lowerCount": 74,
       "sourceUrl": "https://data.openstates.org/people/current/ut.csv"
     },
     {

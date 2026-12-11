@@ -5,7 +5,10 @@ import Action from "./pages/Action";
 import Stats from "./pages/Stats";
 import Template from "./pages/Template";
 import Privacy from "./pages/Privacy";
+import SaveWeights from "./pages/SaveWeights";
+import TraceAct from "./pages/TraceAct";
 import { SignupProvider } from "./components/SignupForm";
+import { GUIDE_PATH, TRACE_PATH, metaForPath } from "./data/pageMeta";
 
 // Every page is a synchronous import: navigation renders instantly, no
 // suspense flash. The one heavy asset — the world map's ~120KB of geometry —
@@ -45,10 +48,30 @@ function ScrollMemory() {
   return null;
 }
 
+// Static HTML for each ROUTE_META page is written at build time; this keeps
+// the tab title and description right as people move around the SPA. The
+// defaults mirror index.html (the first page loaded may be a ROUTE_META page,
+// so they cannot be read back from the document).
+const DEFAULT_TITLE = "Right to Intelligence";
+const DEFAULT_DESCRIPTION =
+  "Protect your right to run local AI. Sign in ten seconds, call your state office in two minutes.";
+function DocumentMeta() {
+  const { pathname } = useLocation();
+  useLayoutEffect(() => {
+    const meta = metaForPath(pathname);
+    document.title = meta?.title ?? DEFAULT_TITLE;
+    document
+      .querySelector('meta[name="description"]')
+      ?.setAttribute("content", meta?.description ?? DEFAULT_DESCRIPTION);
+  }, [pathname]);
+  return null;
+}
+
 export default function App() {
   return (
     <BrowserRouter>
       <ScrollMemory />
+      <DocumentMeta />
       <SignupProvider>
         <AppRoutes />
       </SignupProvider>
@@ -74,6 +97,8 @@ function AppRoutes() {
         <Route path="/action/:slug" element={<Action />} />
         <Route path="/stats" element={<Stats />} />
         <Route path="/privacy" element={<Privacy />} />
+        <Route path={GUIDE_PATH} element={<SaveWeights />} />
+        <Route path={TRACE_PATH} element={<TraceAct />} />
         <Route
           path="/about"
           element={

@@ -2,6 +2,10 @@ import { cp, mkdir } from "node:fs/promises";
 
 const COPIES = [
   {
+    from: "civic-data/congress",
+    to: "dist/civic-data/congress",
+  },
+  {
     from: "civic-data/openstates/legislators/current",
     to: "dist/civic-data/openstates/legislators/current",
   },
