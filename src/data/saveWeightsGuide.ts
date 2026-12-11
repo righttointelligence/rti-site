@@ -84,7 +84,7 @@ export type TorrentIndex = {
 };
 
 export const GUIDE_HERO = {
-  eyebrow: "→ field guide · verified dec 10, 2026",
+  eyebrow: "→ field guide · verified dec 11, 2026",
   title: "Save the weights.",
   lede: "You do not need a $400 drive to start preserving open-weight AI. Keeping a verified copy of a model you are licensed to use is ordinary personal archiving, just like keeping a Linux ISO. Start with what you can afford (even $35-$52), pick the strongest permissive training bases, verify SHA-256 hashes, run offline once, and get ready to seed later.",
   principleBox:
@@ -120,14 +120,16 @@ export const PRIORITY_BASE_PICKS: PriorityBasePick[] = [
   },
   {
     rank: "03",
-    model: "Qwen3.8-27B + Qwen3.5 Base Pair",
-    repoId: "Qwen/Qwen3.8-27B & Qwen/Qwen3.5-35B-A3B-Base",
-    released: "2026-08-05 / 2026-02-24",
-    license: "Apache 2.0",
-    originalSizeGb: "55.59 GB + 71.93 GB (+ 19.33 GB for Qwen3.5-9B-Base)",
-    precision: "BF16",
+    model: "GLM-5.3-Flash (Newest GLM Flash)",
+    repoId: "zai-org/GLM-5.3-Flash",
+    released: "2026-08-25",
+    license: "MIT",
+    originalSizeGb: "328.37 GB (BF16: 642.68 GB)",
+    precision: "Official FP8 (321B total, 18B active)",
     whyBase:
-      "Qwen3.8-27B (55.59 GB) is the top dense Apache 2.0 coding and reasoning model (86.0% SWE-bench Verified). Pairing it with Qwen3.5-35B-A3B-Base (71.93 GB) and Qwen3.5-9B-Base (19.33 GB) gives you clean pre-SFT base weights ready for future training.",
+      "The latest GLM Flash release from Z.ai (pure MIT license, 92.0% SWE-bench Verified, 18B active parameters). Completes the core three-family 1 TB archive alongside DeepSeek-V4.1-Flash-1017 and Qwen4-35B-A3B.",
+    versionNote:
+      "zai-org/GLM-5.3-Flash (328.37 GB FP8, MIT) is the latest official GLM Flash checkpoint and fits on a 1 TB drive. Full BF16 (zai-org/GLM-5.3-Flash-BF16, 642.68 GB, MIT) is in the 8 TB tier. Note: the non-Flash GLM-5.3 repo uses a custom license, while GLM-5.3-Flash is pure MIT.",
   },
   {
     rank: "04",
@@ -172,49 +174,48 @@ export const BUDGET_TIERS: BudgetTier[] = [
   {
     id: "tier-1tb",
     badge: "1 TB · $68-$120",
-    title: "1 TB Drive: DeepSeek V4.1 Flash + Newest Qwen",
+    title: "1 TB Drive: Tight Fit for All Three (Use FP8 Qwen)",
     budgetRange: "$67.49-$119.99 (Dec 10, 2026)",
-    usableCapacity: "~931 GB usable",
+    usableCapacity: "~931 GiB (~1,000 GB decimal before formatting overhead)",
     whatItBuys:
-      "Budget 1 TB portable USB HDDs run $67.49-$79.99 on Amazon today; major-brand Seagate Portable 1 TB (STGX1000400) runs $119.80. One 1 TB drive holds BOTH DeepSeek-V4.1-Flash-1017 (510.31 GB MIT) AND the entire newest Qwen4 / Qwen3.8 / Qwen3.5 / Gemma 4 / gpt-oss starter stack in original weights.",
+      "Budget 1 TB portable USB HDDs run $67.49-$79.99 on Amazon; major-brand Seagate Portable 1 TB (STGX1000400) runs $119.80. Fitting all three critical families on 1 TB is tight: use official FP8 Qwen4 (60.20 GB) instead of BF16 Qwen4 (113.68 GB) so all three land at 898.88 GB (~101 GB / ~94 GiB spare before filesystem overhead).",
     priceSource: {
       label: "TrackPin & BitBenchData Amazon Tracker (Dec 10, 2026)",
       url: "https://trackpin.co/black-friday/external-hard-drives",
       date: "2026-12-10",
     },
-    totalSavedGb: "914.55 GB (879.37 GB originals + 35.18 GB Qwen4 Q4 GGUF)",
+    totalSavedGb: "898.88 GB (~837.14 GiB; ~101 GB / ~94 GiB spare before filesystem overhead)",
     models: [
-      { repo: "deepseek-ai/DeepSeek-V4.1-Flash-1017 (Native FP8/FP4, MIT)", sizeGb: "510.31 GB", why: "#1 priority frontier flash training & agent base (LiveBench 81.1)" },
-      { repo: "Qwen/Qwen4-35B-A3B (BF16, Apache 2.0)", sizeGb: "113.68 GB", why: "Newest Dec 3 Qwen4 MoE (1M context, 3B active)" },
-      { repo: "Qwen/Qwen3.5-35B-A3B-Base (BF16, Apache 2.0)", sizeGb: "71.93 GB", why: "Pre-SFT MoE training base" },
-      { repo: "openai/gpt-oss-120b (root MXFP4 only, Apache 2.0)", sizeGb: "65.25 GB", why: "US-origin 120B MoE" },
-      { repo: "Qwen/Qwen3.8-27B (BF16, Apache 2.0)", sizeGb: "55.59 GB", why: "Top dense 27B coding model" },
-      { repo: "Qwen/Qwen3.5-9B-Base + Qwen3.5-9B (BF16, Apache 2.0)", sizeGb: "38.66 GB", why: "Small dense Base + Instruct pair" },
-      { repo: "google/gemma-4-12B-it (BF16, Apache 2.0)", sizeGb: "23.95 GB", why: "US-origin multimodal 12B" },
-      { repo: "unsloth/Qwen4-35B-A3B-GGUF (UD-Q4_K_M)", sizeGb: "35.18 GB", why: "Immediate local runner copy" },
+      { repo: "deepseek-ai/DeepSeek-V4.1-Flash-1017 (Native FP8/FP4, MIT)", sizeGb: "510.31 GB", why: "Latest DeepSeek Flash base (Oct 17, 2026; LiveBench 81.1, 16B active)" },
+      { repo: "Qwen/Qwen4-35B-A3B-FP8 (Official FP8, Apache 2.0)", sizeGb: "60.20 GB", why: "Latest Qwen4 release in official FP8 (Dec 3, 2026; saves 53.48 GB vs BF16)" },
+      { repo: "zai-org/GLM-5.3-Flash (Official FP8, MIT)", sizeGb: "328.37 GB", why: "Latest GLM Flash coder (Aug 25, 2026; 92.0% SWE-bench Verified, 18B active)" },
     ],
     smartTip:
-      "Value alert on Dec 10, 2026: Seagate 1 TB is $119.80 while Seagate 2 TB is $129.99. If you are buying a major brand, spend the extra $10 for 2 TB and double your archive.",
+      "Full BF16 Qwen/Qwen4-35B-A3B (113.68 GB) brings the three-model total to 952.36 GB (~48 GB spare before filesystem overhead: very tight on 1 TB). With FP8 Qwen4 you also have room for a ready-to-run Qwen4 Q4 GGUF (35.18 GB). If buying a major brand, Seagate 2 TB ($129.99) costs only $10 more than Seagate 1 TB ($119.80) and fits all three comfortably in full BF16.",
   },
   {
     id: "tier-2tb",
     badge: "2 TB · $121-$133",
-    title: "2 TB Drive: Best-Value Everyday Archive",
+    title: "2 TB Drive: Comfortable Fit for All Three + Room for More",
     budgetRange: "$120.58-$132.90 (Dec 10, 2026)",
-    usableCapacity: "~1,862 GiB (~2,000 GB decimal)",
+    usableCapacity: "~1,862 GiB (~2,000 GB decimal before formatting overhead)",
     whatItBuys:
-      "Seagate Portable 2 TB (STGX2000400, $129.99), WD My Passport 2 TB ($129.90), WD Elements 2 TB ($131.50-$132.90), or UnionSine 2 TB ($120.58). Only $10 more than brand-name 1 TB drives today.",
+      "Seagate Portable 2 TB (STGX2000400, $129.99), WD My Passport 2 TB ($129.90), WD Elements 2 TB ($131.50-$132.90), or UnionSine 2 TB ($120.58). Only $10 more than brand-name 1 TB drives, and holds DeepSeek-V4.1-Flash-1017, full BF16 Qwen4-35B-A3B, and GLM-5.3-Flash comfortably with room for Qwen3.8, Qwen3.5 bases, Gemma 4, gpt-oss, and ready-to-run GGUFs.",
     priceSource: {
       label: "Amazon Best Sellers & TrackPin (Dec 10, 2026)",
       url: "https://us.amazon.com/Best-Sellers-External-Hard-Drives/zgbs/pc/595048",
       date: "2026-12-10",
     },
-    totalSavedGb: "1,792.39 GB (~1.67 TiB; ~200 GB decimal free before formatting)",
+    totalSavedGb: "1,792.39 GB (~1.63 TiB / 1,669.29 GiB; ~193 GiB spare before filesystem overhead)",
     models: [
-      { repo: "Everything in the 1 TB Tier (DeepSeek-V4.1-Flash-1017 + Qwen4 + Qwen3.8 + Qwen3.5 + Gemma 4 + gpt-oss)", sizeGb: "879.37 GB", why: "Core permissive frontier + local foundation" },
-      { repo: "zai-org/GLM-5.3-Flash (Official FP8, MIT)", sizeGb: "328.37 GB", why: "321B / 18B active MIT coder (92.0% SWE-bench Verified)" },
+      { repo: "deepseek-ai/DeepSeek-V4.1-Flash-1017 (Native FP8/FP4, MIT)", sizeGb: "510.31 GB", why: "Latest DeepSeek Flash base (Oct 17, 2026)" },
+      { repo: "Qwen/Qwen4-35B-A3B (BF16, Apache 2.0)", sizeGb: "113.68 GB", why: "Latest Qwen4 MoE in full BF16 (Dec 3, 2026; 1M context, multimodal)" },
+      { repo: "zai-org/GLM-5.3-Flash (Official FP8, MIT)", sizeGb: "328.37 GB", why: "Latest GLM Flash 321B/18B coder (92.0% SWE-bench Verified)" },
       { repo: "Qwen/Qwen3.5-122B-A10B (BF16, Apache 2.0)", sizeGb: "250.20 GB", why: "Full BF16 workstation MoE for clean SFT/LoRA" },
-      { repo: "google/gemma-4-31B + gemma-4-31B-it (BF16, Apache 2.0)", sizeGb: "125.16 GB", why: "US-origin 31B multimodal Base + Instruct pair" },
+      { repo: "Qwen/Qwen3.5-35B-A3B-Base + Qwen3.5-9B Base & Instruct (BF16, Apache 2.0)", sizeGb: "110.59 GB", why: "Pre-SFT Qwen base checkpoints for future training (71.93 + 38.66 GB)" },
+      { repo: "Qwen/Qwen3.8-27B (BF16, Apache 2.0)", sizeGb: "55.59 GB", why: "Top dense 27B coding model (86.0% SWE-bench Verified)" },
+      { repo: "google/gemma-4-31B + gemma-4-31B-it + gemma-4-12B-it (BF16, Apache 2.0)", sizeGb: "149.11 GB", why: "US-origin multimodal Base + Instruct models (125.16 + 23.95 GB)" },
+      { repo: "openai/gpt-oss-120b (root MXFP4 only, Apache 2.0)", sizeGb: "65.25 GB", why: "US-origin 120B MoE (exclude original/ & metal/)" },
       { repo: "mistralai/Mistral-Small-3.2-24B-Instruct-2506 (excl. consolidated*, Apache 2.0)", sizeGb: "48.02 GB", why: "EU-origin 24B workhorse" },
       { repo: "thinkingmachines/Inkling-2-Mini (NVFP4, Apache 2.0)", sizeGb: "20.19 GB", why: "US-origin 26B/3.4B active coder (79.2% SWE-bench)" },
       { repo: "Ready-to-run Q4 GGUF Pack (Qwen4 + Qwen3.8-27B + Gemma-4-12B + Qwen3.5-9B + Qwen3.5-122B)", sizeGb: "141.08 GB", why: "Run every major size offline immediately" },

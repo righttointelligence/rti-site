@@ -85,8 +85,9 @@ export default function TraceAct() {
               licensed to use protects your work today, whatever happens next.
             </p>
             <p className="docbody">
-              A starter 500 GB drive costs about $35 to $52. A 1 TB drive, about $68 to $120, holds
-              both DeepSeek-V4.1-Flash and the newest Qwen4 models.
+              A starter 500 GB drive costs about $35 to $52. A 1 TB drive ($68 to $120) is a tight
+              fit for DeepSeek-V4.1-Flash-1017, Qwen4-35B-A3B-FP8, and GLM-5.3-Flash; a 2 TB drive
+              ($121 to $133) fits all three comfortably with room for more.
             </p>
             <div className="docacts">
               <Link className="cta" to={GUIDE_PATH}>

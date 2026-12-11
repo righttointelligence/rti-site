@@ -254,7 +254,7 @@ function BudgetPicker() {
               onClick={() => setTierId(t.id)}
             >
               <b>{t.badge}</b>
-              {t.id === TOP_PICK && <span className="toppick">top pick · DeepSeek V4.1 + Qwen4</span>}
+              {t.id === TOP_PICK && <span className="toppick">top pick · DeepSeek + Qwen4 + GLM-Flash</span>}
             </button>
           ))}
         </div>
